@@ -1,4 +1,4 @@
-const CACHE_NAME = 'roleta-perks-v2';
+const CACHE_NAME = 'roleta-perks-v3';
 const ASSETS = [
   './',
   './index.html',

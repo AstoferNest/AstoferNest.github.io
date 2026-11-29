@@ -230,6 +230,9 @@
 (function () {
     // ---------- Parâmetros ----------
     const q = new URLSearchParams(location.search);
+    const language = q.get('lang') || 'pt';
+    const label = (pt, en, es) => language === 'es' ? es || en || pt : language === 'en' ? en || pt : pt;
+    document.documentElement.lang = label('pt-BR', 'en', 'es');
     const ROLE = q.get('role') === 'killer' ? 'killer' : 'survivor';
     const MODE = q.get('mode') === 'classes' ? 'classes' : 'normal';
     const SPIN = q.get('spin') !== '0';
@@ -288,9 +291,13 @@
 
         const names = [...new Set(pk.perks.map(p => cleanChar(p.character)).filter(n => n.toLowerCase() !== GENERAL_NAME))]
             .sort((a, b) => a.localeCompare(b));
-        data.chars = names.map(n => ({ name: n, rel: 'personagens/' + charPhotoSlug(n) + '.png' }));
+        data.chars = names.map(n => {
+            const row = pk.perks.find(p => cleanChar(p.character) === n);
+            const en = row?.character_en?.replace(/^Teachable perk (of|from) /i, '');
+            return { name: label(n, en, row?.character_es), namePt: n, rel: 'personagens/' + charPhotoSlug(n) + '.png' };
+        });
         data.perks = pk.perks.map(p => ({
-            name: p.perk_name,
+            name: label(p.perk_name, p.perk_name_en, p.perk_name_es),
             classe: p.classe_rpg || '',
             rel: type + '/iconperks-' + perkSlug(p.perk_name) + '.png'
         }));
@@ -305,16 +312,19 @@
             if (!tipos.length) return null;
             const item = pick(data.itemsSurv[pick(tipos)]);
             return {
-                name: item.nome, rel: 'itens/surv/' + fmt(item.nome) + '.png',
-                addons: shuffle(item.complementos).slice(0, 2).map(a => ({ name: a, rel: 'itens/surv/complementos/' + fmt(a) + '.png' }))
+                name: label(item.nome, item.nome_en, item.nome_es), rel: 'itens/surv/' + fmt(item.nome) + '.png',
+                addons: shuffle(item.complementos.map((a, i) => ({ name: label(a, item.complementos_en?.[i], item.complementos_es?.[i]), rel: 'itens/surv/complementos/' + fmt(a) + '.png' }))).slice(0, 2)
             };
         }
-        const entry = data.itemsKill[character.name.toLowerCase().trim()];
+        const entry = data.itemsKill[character.namePt.toLowerCase().trim()];
         const poder = entry && entry[0];
         if (!poder) return null;
         return {
-            name: poder.nome, rel: 'itens/kill/poderes/' + fmt(poder.nome) + '.png',
-            addons: shuffle(poder.complementos).slice(0, 2).map(a => ({ name: a, rel: 'itens/kill/' + fmt(character.name) + '/' + fmt(a) + '.png' }))
+            name: label(poder.nome, poder.nome_en, poder.nome_es), rel: 'itens/kill/poderes/' + fmt(poder.nome) + '.png',
+            addons: shuffle(poder.complementos.map((a, i) => {
+                const translations = poder.complementos_traducoes?.[i]?.traducoes;
+                return { name: label(translations?.['pt-BR']?.nome || a, translations?.en?.nome || poder.complementos_en?.[i], translations?.es?.nome), rel: 'itens/kill/' + fmt(character.namePt) + '/' + fmt(a) + '.png' };
+            })).slice(0, 2)
         };
     }
 
@@ -354,7 +364,7 @@
             <div class="ov-char">
                 <div class="ov-char-img">${imgTag('personagens/fundo_pdbd.png')}${imgTag(b.character.rel)}</div>
                 <div class="ov-char-name">${esc(b.character.name)}</div>
-                <div class="ov-role-tag">${ROLE.toUpperCase()}</div>
+                <div class="ov-role-tag">${ROLE === "killer" ? label("KILLER", "KILLER", "ASESINO") : label("SURVIVOR", "SURVIVOR", "SUPERVIVIENTE")}</div>
             </div>
             <div class="ov-sep"></div>
             <div class="ov-perks">
@@ -365,7 +375,7 @@
                     const frameCls = cls ? 'ov-perk-frame has-class' : 'ov-perk-frame';
                     const frameStyle = cls ? `--cc:${color}` : '';
                     const chipHtml = cls
-                        ? `<span class="ov-class-chip" style="--cc:${color};color:${ink}">${esc(cls)}</span>`
+                        ? `<span class="ov-class-chip" style="--cc:${color};color:${ink}">${esc(label(cls, cls, ({ Healer:"Sanador", Tank:"Tanque", Suporte:"Apoyo", Objetivo:"Objetivo", Assassino:"Asesino", Controlador:"Controlador", Batedor:"Explorador" })[cls]))}</span>`
                         : '';
                     return `
                     <div class="ov-perk">
@@ -427,7 +437,7 @@
         console.error(e);
         const el = document.getElementById('err');
         el.style.display = 'block';
-        el.textContent = 'Não foi possível carregar os dados: ' + e.message + '. Abra por http:// e mantenha a pasta json/ ao lado deste arquivo.';
+        el.textContent = label('Não foi possível carregar os dados.', 'Could not load the data.', 'No se pudieron cargar los datos.') + ' ' + e.message;
     });
 })();
 </script>
