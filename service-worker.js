@@ -1,13 +1,10 @@
-const CACHE_NAME = 'roleta-perks-v8';
+const CACHE_NAME = 'roleta-perks-v9';
 const ASSETS = [
   './',
   './index.html',
   './overlay.html',
   './manifest.json',
   './css/randomizer.css',
-  './css/classes.css',
-  './css/builds.css',
-  './css/theme-pro.css',
   './js/app/roulette-data.js',
   './js/app/roulette-rules.js',
   './js/app/randomizer.js',
