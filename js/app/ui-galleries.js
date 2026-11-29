@@ -53,22 +53,37 @@ document.addEventListener('DOMContentLoaded', () => {
     if (s) s.addEventListener('input', e => { perkGalleryText = e.target.value; renderPerkGallery(); });
 });
 
+let addonGalleryRole = 'killer';
+
 function renderAddonGallery() {
     const grid = $('addonGalleryGrid');
     const query = norm($('agSearch').value);
     const matches = ({ namePt, nameEn, nameEs, localizedNamePt }) =>
         [namePt, nameEn, nameEs, localizedNamePt].some(name => norm(name).includes(query));
-    const rows = initialData.killers.flatMap(killer => {
-        const prefix = 'itens/kill/' + fmt(killer.namePt) + '/';
-        const addons = addonPairs(getKillerPower(killer) || {}).map(pair => addonEntry(pair, prefix));
-        const visible = matches(killer) ? addons : addons.filter(matches);
-        return visible.length ? [{ killer, addons: visible }] : [];
-    }).sort((a, b) => nm(a.killer).localeCompare(nm(b.killer), languageCodes[currentLang]));
+    const survivor = addonGalleryRole === 'survivor';
+    for (const [id, active] of [['agKillerBtn', !survivor], ['agSurvivorBtn', survivor]]) {
+        const button = $(id);
+        button.classList.toggle('active', active);
+        button.setAttribute('aria-pressed', String(active));
+    }
+    const groups = survivor
+        ? Object.entries(itemsData.surv).flatMap(([type, items]) => items.map(item => ({
+            label: { namePt: item.nome, nameEn: item.nome_en, nameEs: item.nome_es, rel: item.imagem, icon: ITEM_TYPE_ICON[type] },
+            source: item, prefix: 'itens/surv/complementos/'
+        })))
+        : initialData.killers.map(killer => ({
+            label: killer, source: getKillerPower(killer), prefix: 'itens/kill/' + fmt(killer.namePt) + '/'
+        }));
+    const rows = groups.flatMap(({ label, source, prefix }) => {
+        const addons = addonPairs(source || {}).map(pair => addonEntry(pair, prefix));
+        const visible = matches(label) ? addons : addons.filter(matches);
+        return visible.length ? [{ label, addons: visible }] : [];
+    }).sort((a, b) => nm(a.label).localeCompare(nm(b.label), languageCodes[currentLang]));
 
     $('agStatus').textContent = _L(
-        `${rows.length} killers com resultados`,
-        `${rows.length} killers with results`,
-        `${rows.length} asesinos con resultados`
+        `${rows.length} grupos com resultados`,
+        `${rows.length} groups with results`,
+        `${rows.length} grupos con resultados`
     );
     if (!rows.length) {
         grid.innerHTML = `<p class="bd-hint">${_L('Nenhum add-on encontrado.', 'No add-ons found.', 'No se encontraron accesorios.')}</p>`;
@@ -76,11 +91,11 @@ function renderAddonGallery() {
     }
 
     const entries = [];
-    grid.innerHTML = rows.map(({ killer, addons }) => `
+    grid.innerHTML = rows.map(({ label, addons }) => `
         <section class="addon-gallery-row">
             <div class="addon-gallery-portrait">
-                ${imgTag(entryImgs(killer), 'addon-gallery-portrait-image', killer.icon || 'fa-skull', 'text-3xl')}
-                <h3>${esc(nm(killer))}</h3>
+                ${imgTag(entryImgs(label), survivor ? 'addon-gallery-portrait-image is-item' : 'addon-gallery-portrait-image', label.icon || 'fa-skull', 'text-3xl')}
+                <h3>${esc(nm(label))}</h3>
             </div>
             <div class="addon-gallery-icons">
                 ${addons.map(addon => {
@@ -98,6 +113,12 @@ function renderAddonGallery() {
 
 document.addEventListener('DOMContentLoaded', () => {
     $('agSearch').addEventListener('input', renderAddonGallery);
+    for (const [button, role] of [['agKillerBtn', 'killer'], ['agSurvivorBtn', 'survivor']]) {
+        $(button).addEventListener('click', () => {
+            addonGalleryRole = role;
+            renderAddonGallery();
+        });
+    }
 });
 
 /* ===== Tooltip de perk (hover) ===== */
@@ -185,7 +206,7 @@ document.addEventListener('DOMContentLoaded', () => {
     document.addEventListener('mouseover', e => {
         const el = e.target.closest && e.target.closest('[data-perk], [data-addon-tooltip], [data-item-tooltip]');
         if (!el) return;
-        if (el !== cur) show(el);
+        if (el !== cur || !tip.classList.contains('show')) show(el);
         place(e);
     });
     document.addEventListener('mouseout', e => {
@@ -194,9 +215,10 @@ document.addEventListener('DOMContentLoaded', () => {
         else hide();
     });
     document.addEventListener('mousemove', e => {
-        if (!cur) return;
-        if (!cur.isConnected) return hide();   // a roleta redesenha os perks enquanto gira
-        if (!cur.itemDetails) place(e);
+        if (cur && !cur.isConnected) hide();
+        const addon = e.target.closest?.('[data-addon-tooltip]');
+        if (addon?.addonDetails && addon !== cur) show(addon);
+        if (cur && !cur.itemDetails) place(e);
     });
     tip.addEventListener('mouseenter', () => clearTimeout(dismissTimer));
     tip.addEventListener('mouseleave', e => { if (cur && !cur.contains(e.relatedTarget)) hide(); });
