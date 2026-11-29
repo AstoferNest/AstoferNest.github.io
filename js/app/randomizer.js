@@ -3,7 +3,8 @@ let currentLang = localStorage.getItem('dbd_lang');
 if (!Object.hasOwn(languageCodes, currentLang)) currentLang = 'pt';
 let currentTheme = localStorage.getItem('dbd_theme') || 'dark';
 let currentRole = 'survivor'; // 'survivor' or 'killer'
-let currentViewMode = 'icon'; // 'icon' or 'list'
+let poolSection = 'characters';
+let poolRole = null;
 
 let excludedCharacters = new Set();
 let excludedPerks = new Set();
@@ -296,7 +297,16 @@ const i18n = {
         navRandomizer: "Modo Roleta",
         navFeatured: "Builds Destaque",
         navBuilder: "Criar Build",
-        navPool: "Acervo de Conteúdo",
+        navPool: "Acervo",
+        navRolls: "Roletas",
+        navViewer: "Visualizador",
+        navBuilds: "Builds",
+        poolCharactersLabel: "Personagens",
+        poolPerksLabel: "Perks",
+        poolCloseLabel: "Fechar",
+        lblPoolTitle: "Acervo do sorteio",
+        btnSelectAll: "Ativar todos",
+        btnDeselectAll: "Desativar todos",
         navPerks: "Todos os Perks",
         navAddons: "Add-ons por Killer",
         agTitle: "Add-ons por Killer",
@@ -319,14 +329,7 @@ const i18n = {
         btnExportBuild: "Exportar",
         lblPerksHeader: "Vantagens (Perks Equipadas)",
         lblItemTitle: "Item / Poder",
-        txtTip: "Acesse a aba 'Acervo de Conteúdo' para desativar itens específicos.",
-        lblPoolTitle: "Acervo de Conteúdo & Filtros",
-        lblPoolSub: "Clique nos retratos ou vantagens para ativar/desativar (itens cinzas com '✕' não entrarão no sorteio).",
-        txtModeIcon: "Ícones / Retratos",
-        txtModeList: "Lista Simplificada",
-        btnSelectAll: "Todos",
-        btnDeselectAll: "Nenhum",
-        lblPoolCharacters: "Personagens Ativos",
+        txtTip: "Abra o Acervo para desativar personagens ou perks.",
         txtSavedBuildsTitle: "Builds Salvas",
         txtSavedBuildsSub: "Sua coleção de combinações favoritas armazenadas localmente.",
         btnExportJson: "Exportar JSON",
@@ -413,7 +416,16 @@ const i18n = {
         navRandomizer: "Randomization Mode",
         navFeatured: "Featured Builds",
         navBuilder: "Create Build",
-        navPool: "Content Pool",
+        navPool: "Pool",
+        navRolls: "Roulette",
+        navViewer: "Viewer",
+        navBuilds: "Builds",
+        poolCharactersLabel: "Characters",
+        poolPerksLabel: "Perks",
+        poolCloseLabel: "Close",
+        lblPoolTitle: "Roulette pool",
+        btnSelectAll: "Enable all",
+        btnDeselectAll: "Disable all",
         navPerks: "All Perks",
         navAddons: "Add-ons by Killer",
         agTitle: "Add-ons by Killer",
@@ -436,14 +448,7 @@ const i18n = {
         btnExportBuild: "Export Build",
         lblPerksHeader: "Equipped Perks",
         lblItemTitle: "Item / Power",
-        txtTip: "Go to 'Content Pool' tab to disable specific characters or perks.",
-        lblPoolTitle: "Content Pool & Filters",
-        lblPoolSub: "Click portraits or perks to enable/disable them (gray items with '✕' won't be rolled).",
-        txtModeIcon: "Icons / Portraits",
-        txtModeList: "Simplified List",
-        btnSelectAll: "Select All",
-        btnDeselectAll: "Clear All",
-        lblPoolCharacters: "Active Characters",
+        txtTip: "Open the pool to disable characters or perks.",
         txtSavedBuildsTitle: "Saved Builds",
         txtSavedBuildsSub: "Your collection of favorite loadouts stored locally.",
         btnExportJson: "Export JSON",
@@ -526,7 +531,16 @@ const i18n = {
         navRandomizer: "Ruleta",
         navFeatured: "Configuraciones destacadas",
         navBuilder: "Crear configuración",
-        navPool: "Contenido",
+        navPool: "Selección",
+        navRolls: "Ruletas",
+        navViewer: "Visor",
+        navBuilds: "Configuraciones",
+        poolCharactersLabel: "Personajes",
+        poolPerksLabel: "Habilidades",
+        poolCloseLabel: "Cerrar",
+        lblPoolTitle: "Selección del sorteo",
+        btnSelectAll: "Activar todos",
+        btnDeselectAll: "Desactivar todos",
         navPerks: "Todas las habilidades",
         navAddons: "Accesorios por asesino",
         agTitle: "Accesorios por asesino",
@@ -549,14 +563,7 @@ const i18n = {
         btnExportBuild: "Exportar configuración",
         lblPerksHeader: "Habilidades equipadas",
         lblItemTitle: "Objeto / Poder",
-        txtTip: "En la pestaña Contenido puedes desactivar personajes o habilidades.",
-        lblPoolTitle: "Contenido y filtros",
-        lblPoolSub: "Haz clic en retratos o habilidades para activarlos o desactivarlos. Los elementos grises con ✕ quedan fuera del sorteo.",
-        txtModeIcon: "Iconos / Retratos",
-        txtModeList: "Lista simplificada",
-        btnSelectAll: "Seleccionar todo",
-        btnDeselectAll: "Deseleccionar todo",
-        lblPoolCharacters: "Personajes activos",
+        txtTip: "Abre la selección para desactivar personajes o habilidades.",
         txtSavedBuildsTitle: "Configuraciones guardadas",
         txtSavedBuildsSub: "Tus configuraciones favoritas guardadas en este navegador.",
         btnExportJson: "Exportar JSON",
@@ -908,6 +915,7 @@ function updateLanguageUI() {
     for (const [id, labels] of Object.entries(placeholders)) {
         const field = $(id);
         if (field) field.placeholder = _L(...labels);
+        if (field && id === 'inputSearch') field.setAttribute('aria-label', field.placeholder);
     }
     applyThumbI18n();
 }
@@ -1032,7 +1040,7 @@ document.addEventListener('DOMContentLoaded', () => {
     $('agSearch').addEventListener('input', renderAddonGallery);
 });
 
-const TABS = ['main', 'daily', 'squad', 'featured', 'builder', 'pool', 'perks', 'addons', 'saved', 'thumb'];
+const TABS = ['main', 'daily', 'squad', 'featured', 'builder', 'perks', 'addons', 'saved', 'thumb'];
 const TAB_BTN_OFF = "dbd-tab";
 const TAB_BTN_ON = "dbd-tab is-active";
 
@@ -1055,8 +1063,49 @@ function switchTab(tab) {
     currentTab = tab;
     if (tab === 'addons') renderAddonGallery();
     updateTagDrawerForTab();
+    updateNavGroups();
     syncTabA11y();
 }
+
+function updateNavGroups() {
+    document.querySelectorAll('.dbd-nav-group').forEach(group => {
+        const selected = !!group.querySelector('.dbd-tab.is-active');
+        const summary = group.querySelector('summary');
+        summary.classList.toggle('is-active', selected);
+        if (group.open && group.contains(document.activeElement)) summary.focus();
+        group.open = false;
+    });
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+    const nav = $('mainNav');
+    const submenus = [...nav.querySelectorAll('.dbd-nav-group')];
+    for (const group of submenus) group.addEventListener('toggle', () => {
+        if (group.open) submenus.filter(other => other !== group).forEach(other => { other.open = false; });
+    });
+    document.addEventListener('click', event => {
+        for (const group of submenus) if (!group.contains(event.target)) group.open = false;
+    });
+    nav.addEventListener('keydown', event => {
+        const group = event.target.closest('.dbd-nav-group[open]');
+        if (event.key === 'Escape' && group) {
+            group.open = false;
+            group.querySelector('summary').focus();
+            event.preventDefault();
+        }
+    });
+    $('characterPoolContainer').addEventListener('click', event => {
+        const entry = event.target.closest('[data-pool-entry]');
+        if (entry) togglePoolEntry(entry.dataset.poolEntry);
+    });
+    $('poolDialog').addEventListener('close', () => { poolRole = null; });
+    $('poolDialog').querySelector('[role="tablist"]').addEventListener('keydown', event => {
+        if (!['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(event.key)) return;
+        event.preventDefault();
+        setPoolSection(event.key === 'Home' ? 'characters' : event.key === 'End' ? 'perks'
+            : poolSection === 'characters' ? 'perks' : 'characters');
+    });
+});
 
 function resetResultDisplay() {
     const defaultIcons = ['fa-shield-halved', 'fa-bolt', 'fa-heart-pulse', 'fa-eye'];
@@ -1110,137 +1159,94 @@ function setRole(role) {
     populateThumbSelectors();
 }
 
-function setViewMode(mode) {
-    currentViewMode = mode;
-    const iconBtn = document.getElementById('viewIconBtn');
-    const listBtn = document.getElementById('viewListBtn');
+function getActiveCharacters(role = currentRole) {
+    const baseList = role === 'survivor' ? initialData.survivors : initialData.killers;
+    const customList = customEntries.filter(e => e.category === 'character' && e.role === role);
+    return [...baseList, ...customList];
+}
 
-    if (mode === 'icon') {
-        iconBtn.className = "px-3 py-1 rounded text-xs font-bold bg-dbd-panel text-white flex items-center gap-1.5 shadow";
-        listBtn.className = "px-3 py-1 rounded text-xs font-bold text-dbd-muted hover:text-white flex items-center gap-1.5";
-    } else {
-        listBtn.className = "px-3 py-1 rounded text-xs font-bold bg-dbd-panel text-white flex items-center gap-1.5 shadow";
-        iconBtn.className = "px-3 py-1 rounded text-xs font-bold text-dbd-muted hover:text-white flex items-center gap-1.5";
-    }
+function getActivePerks(role = currentRole) {
+    const baseList = role === 'survivor' ? initialData.survivorPerks : initialData.killerPerks;
+    const customList = customEntries.filter(e => e.category === 'perk' && e.role === role);
+    return [...baseList, ...customList];
+}
+
+function openPool(role = currentRole) {
+    const dialog = $('poolDialog');
+    if (dialog.open) return;
+    poolRole = role;
+    poolSection = 'characters';
+    $('inputSearch').value = '';
+    $('poolFeedback').textContent = '';
+    dialog.showModal();
     renderPool();
 }
 
-function getActiveCharacters() {
-    const baseList = currentRole === 'survivor' ? initialData.survivors : initialData.killers;
-    const customList = customEntries.filter(e => e.category === 'character' && e.role === currentRole);
-    return [...baseList, ...customList];
-}
-
-function getActivePerks() {
-    const baseList = currentRole === 'survivor' ? initialData.survivorPerks : initialData.killerPerks;
-    const customList = customEntries.filter(e => e.category === 'perk' && e.role === currentRole);
-    return [...baseList, ...customList];
-}
-
-function getGeneralPerks() {
-    const ids = new Set(getActiveCharacters().map(c => c.id));
-    return getActivePerks().filter(p => !p.ownerId || p.ownerId === 'geral' || !ids.has(p.ownerId));
-}
-
-function getPoolEntries() {
-    const perks = getActivePerks();
-    const general = new Set(getGeneralPerks().map(p => p.id));
-    const list = getActiveCharacters().map(c => ({ char: c, perks: perks.filter(p => p.ownerId === c.id && !general.has(p.id)) }));
-    const gen = getGeneralPerks();
-    if (gen.length) list.push({ char: { id: 'geral', namePt: 'Perks Gerais', nameEn: 'General Perks', nameEs: 'Habilidades generales', icon: 'fa-globe', general: true }, perks: gen });
-    return list;
+function setPoolSection(section) {
+    poolSection = section;
+    $('poolPanel').scrollTop = 0;
+    $('inputSearch').value = '';
+    $('poolFeedback').textContent = '';
+    renderPool();
+    $(section === 'characters' ? 'poolCharactersTab' : 'poolPerksTab').focus();
 }
 
 function renderPool() {
-    const chars = getActiveCharacters();
-    const perksAll = getActivePerks();
-    const charContainer = document.getElementById('characterPoolContainer');
-    charContainer.innerHTML = '';
-
-    const activeCharCount = chars.filter(c => !excludedCharacters.has(c.id)).length;
-    document.getElementById('charCountTag').innerText = `${activeCharCount} / ${chars.length}`;
-    const activePerkCount = perksAll.filter(p => !excludedPerks.has(p.id)).length;
-    const pct = perksAll.length ? Math.round(activePerkCount / perksAll.length * 100) : 0;
-    document.getElementById('txtPoolStatus').innerText = _L(`${pct}% dos Perks Ativos (${activePerkCount})`, `${pct}% of Perks Active (${activePerkCount})`, `${pct} % de habilidades activas (${activePerkCount})`);
-
-    getPoolEntries().forEach(({ char, perks: charPerks }) => {
-        const isCharExcluded = char.general ? charPerks.every(p => excludedPerks.has(p.id)) : excludedCharacters.has(char.id);
-        const charName = nm(char);
-        const toggleCall = char.general ? 'toggleGeneral()' : `toggleCharacterExclusion('${char.id}')`;
-
-        const card = document.createElement('div');
-        card.className = `bg-neutral-950 p-4 rounded-xl border border-neutral-800 space-y-3 relative group transition hover:border-neutral-700 flex flex-col ${isCharExcluded ? 'grayed-out' : ''}`;
-        card.dataset.search = (char.namePt + ' ' + char.nameEn + ' ' + charPerks.map(p => [p.namePt, p.nameEn, p.nameEs].filter(Boolean).join(' ')).join(' ')).toLowerCase().normalize('NFD').replace(/\p{Diacritic}/gu, '');
-
-        const perksGridHtml = charPerks.map(perk => {
-            const isPerkExcluded = excludedPerks.has(perk.id);
-            const perkName = nm(perk);
-            return `
-                <div onclick="event.stopPropagation(); togglePerkExclusion('${perk.id}')"
-                     class="group/perk flex flex-col items-center w-[4.75rem] cursor-pointer" data-perk="${esc(perk.id)}">
-                    <div class="perk-diamond perk-diamond-sm ${isPerkExcluded ? 'is-empty' : ''}">
-                        <div class="perk-diamond-inner">
-                            ${imgTag(entryImgs(perk), 'w-full h-full object-contain', perk.icon || 'fa-shield', 'text-purple-200 text-xl')}
-                        </div>
-                    </div>
-                    <span class="text-[10px] font-bold text-neutral-300 text-center leading-tight line-clamp-2 mt-0.5">${perkName}</span>
-                </div>`;
-        }).join('');
-
-        if (currentViewMode === 'icon') {
-            card.innerHTML = `
-                <div onclick="${toggleCall}" class="cursor-pointer flex flex-col items-center gap-2 border-b border-neutral-800 pb-4">
-                    <div class="char-card w-24 flex items-center justify-center text-dbd-cyan${ptbCls(char)}">
-                        ${imgTag(entryImgs(char), 'w-full h-full object-contain', char.icon || 'fa-user', 'text-5xl text-dbd-cyan')}
-                    </div>
-                    <div class="text-center">
-                        <h4 class="text-xs font-black text-white uppercase tracking-wide">${charName}</h4>
-                        <span class="text-[10px] text-dbd-cyan font-semibold uppercase">${char.general ? 'Perks' : currentRole}</span>
-                    </div>
-                </div>
-                <div class="flex flex-wrap justify-center gap-x-1 gap-y-2 pt-1">
-                    ${perksGridHtml || '<span class="text-[10px] text-neutral-600 italic">Nenhum perk vinculado</span>'}
-                </div>`;
-        } else {
-            card.innerHTML = `
-                <div onclick="${toggleCall}" class="cursor-pointer flex items-center justify-between">
-                    <div class="flex items-center gap-2">
-                        <i class="fa-solid ${char.icon || 'fa-user'} text-dbd-cyan text-xs"></i>
-                        <span class="text-xs font-bold text-white">${charName}</span>
-                    </div>
-                    <span class="text-[10px] text-neutral-500 font-mono">${charPerks.length} Perks</span>
-                </div>`;
-        }
-        if (isPtb(char)) {
-            card.classList.add('ptb-card');
-            card.insertAdjacentHTML('afterbegin', '<span class="ptb-tag">PTB</span>');
-        }        
-        charContainer.appendChild(card);
-    });
-
+    const perks = getActivePerks();
+    const active = perks.filter(p => !excludedPerks.has(p.id)).length;
+    const pct = perks.length ? Math.round(active / perks.length * 100) : 0;
+    $('txtPoolStatus').textContent = _L(`${pct}% dos Perks Ativos (${active})`, `${pct}% of Perks Active (${active})`, `${pct} % de habilidades activas (${active})`);
     renderTagChips();
+    if (!$('poolDialog').open) return;
 
-    if (document.getElementById('inputSearch').value) filterPoolBySearch();
+    const role = poolRole || currentRole;
+    const characters = poolSection === 'characters';
+    const set = characters ? excludedCharacters : excludedPerks;
+    const entries = characters ? getActiveCharacters(role) : getActivePerks(role);
+    const grid = $('characterPoolContainer');
+    const focusId = grid.contains(document.activeElement) ? document.activeElement.dataset.poolEntry : null;
+    const panel = $('poolPanel');
+    const scroll = panel.scrollTop;
+    const query = norm($('inputSearch').value);
+    const filter = entry => [entry.namePt, entry.nameEn, entry.nameEs].some(name => norm(name).includes(query));
+    const visible = entries.filter(filter).sort((a, b) => nm(a).localeCompare(nm(b), languageCodes[currentLang]));
+
+    $('poolRoleLabel').textContent = role === 'killer' ? _L('Assassinos', 'Killers', 'Asesinos') : _L('Sobreviventes', 'Survivors', 'Supervivientes');
+    $('poolHint').textContent = characters
+        ? _L('Clique no retrato para ativar ou desativar o personagem e todas as perks dele.', 'Select a portrait to enable or disable the character and all their perks.', 'Selecciona un retrato para activar o desactivar el personaje y todas sus habilidades.')
+        : _L('Clique em uma perk para incluí-la ou tirá-la do sorteio. As cinzas estão desativadas.', 'Select a perk to include or exclude it. Gray perks are disabled.', 'Selecciona una habilidad para incluirla o excluirla. Las habilidades grises están desactivadas.');
+    ['poolCharactersTab', 'poolPerksTab'].forEach((id, i) => {
+        const selected = characters === (i === 0);
+        $(id).setAttribute('aria-selected', String(selected));
+        $(id).tabIndex = selected ? 0 : -1;
+    });
+    panel.setAttribute('aria-labelledby', characters ? 'poolCharactersTab' : 'poolPerksTab');
+    $('charCountTag').textContent = _L('Ativos', 'Enabled', 'Activos') + ' ' + entries.filter(e => !set.has(e.id)).length + ' / ' + entries.length;
+
+    grid.innerHTML = visible.length ? visible.map(entry => {
+        const off = set.has(entry.id);
+        const image = imgTag(entryImgs(entry), 'pool-entry-image', entry.icon || (characters ? 'fa-user' : 'fa-gem'), 'text-lg');
+        return `<button type="button" class="pool-entry${off ? ' is-excluded' : ''}" data-pool-entry="${esc(entry.id)}" aria-pressed="${!off}">
+            <span class="pool-entry-art ${characters ? 'pool-portrait' : 'pool-perk'}">${image}</span>
+            <span class="pool-entry-label">${esc(nm(entry))}</span>${off ? '<span class="pool-entry-x" aria-hidden="true">×</span>' : ''}
+        </button>`;
+    }).join('') : `<p class="pool-hint">${_L('Nenhum resultado.', 'No results.', 'No hay resultados.')}</p>`;
+    if (focusId) [...grid.children].find(el => el.dataset.poolEntry === focusId)?.focus({ preventScroll: true });
+    panel.scrollTop = scroll;
 }
 
-function toggleGeneral() {
-    const gen = getGeneralPerks();
-    const allExcluded = gen.every(p => excludedPerks.has(p.id));
-    gen.forEach(p => allExcluded ? excludedPerks.delete(p.id) : excludedPerks.add(p.id));
-    renderPool();
-}
-
-function toggleCharacterExclusion(id) {
-    if (excludedCharacters.has(id)) {
-        excludedCharacters.delete(id);
-    } else {
-        excludedCharacters.add(id);
-    }
-    renderPool();
-}
-
-function togglePerkExclusion(id) {
-    if (excludedPerks.has(id)) {
+function togglePoolEntry(id) {
+    const role = poolRole || currentRole;
+    if (poolSection === 'characters') {
+        const enable = excludedCharacters.has(id);
+        if (enable) excludedCharacters.delete(id);
+        else excludedCharacters.add(id);
+        for (const perk of getActivePerks(role)) {
+            if (perk.ownerId !== id) continue;
+            if (enable) excludedPerks.delete(perk.id);
+            else excludedPerks.add(perk.id);
+        }
+    } else if (excludedPerks.has(id)) {
         excludedPerks.delete(id);
     } else {
         excludedPerks.add(id);
@@ -1249,15 +1255,23 @@ function togglePerkExclusion(id) {
 }
 
 function toggleAllPool(enable) {
-    const chars = getActiveCharacters();
-    const perks = getActivePerks();
-
-    if (enable) {
-        excludedCharacters.clear();
-        excludedPerks.clear();
+    const role = poolRole || currentRole;
+    if (poolSection === 'characters') {
+        const chars = getActiveCharacters(role);
+        const owners = new Set(chars.map(c => c.id));
+        for (const id of owners) {
+            if (enable) excludedCharacters.delete(id);
+            else excludedCharacters.add(id);
+        }
+        getActivePerks(role).filter(perk => owners.has(perk.ownerId)).forEach(perk => {
+            if (enable) excludedPerks.delete(perk.id);
+            else excludedPerks.add(perk.id);
+        });
     } else {
-        chars.forEach(c => excludedCharacters.add(c.id));
-        perks.forEach(p => excludedPerks.add(p.id));
+        for (const perk of getActivePerks(role)) {
+            if (enable) excludedPerks.delete(perk.id);
+            else excludedPerks.add(perk.id);
+        }
     }
     renderPool();
 }
@@ -1270,14 +1284,6 @@ function resetFilters() {
     document.getElementById('inputSearch').value = '';
     renderPool();
     showToast("Filtros resetados com sucesso!", "info");
-}
-
-function filterPoolBySearch() {
-    const term = document.getElementById('inputSearch').value.toLowerCase().normalize('NFD').replace(/\p{Diacritic}/gu, '');
-    Array.from(document.getElementById('characterPoolContainer').children).forEach(card => {
-        if (card.dataset.search === undefined) return;
-        card.style.display = card.dataset.search.includes(term) ? 'block' : 'none';
-    });
 }
 
 function playBeepSound(freq = 440) {
@@ -2564,15 +2570,20 @@ function clearHistory() {
 /* ==========================================================================
    SALVAR / LIMPAR ACERVO (filtros do Seletor de Conteúdo)
    ========================================================================== */
+function reportPoolStatus(message, type) {
+    if ($('poolDialog').open) $('poolFeedback').textContent = message;
+    else showToast(message, type);
+}
+
 function savePoolFilters() {
     try {
         localStorage.setItem(POOL_KEY, JSON.stringify({
             chars: [...excludedCharacters],
             perks: [...excludedPerks]
         }));
-        showToast(_L('Acervo salvo neste navegador!', 'Pool saved in this browser!', "¡Selección guardada en este navegador!"), 'success');
+        reportPoolStatus(_L('Acervo salvo neste navegador!', 'Pool saved in this browser!', "¡Selección guardada en este navegador!"), 'success');
     } catch (e) {
-        showToast(_L('Não foi possível salvar o acervo.', 'Could not save the pool.', "No se pudo guardar la selección."), 'error');
+        reportPoolStatus(_L('Não foi possível salvar o acervo.', 'Could not save the pool.', "No se pudo guardar la selección."), 'error');
     }
 }
 
@@ -2592,7 +2603,7 @@ function clearPoolFilters() {
     excludedPerks.clear();
     $('inputSearch').value = '';
     renderPool();
-    showToast(_L('Acervo salvo apagado e tudo reativado!', 'Saved pool deleted, everything re-enabled!', "¡Selección eliminada y contenido reactivado!"), 'info');
+    reportPoolStatus(_L('Acervo salvo apagado e tudo reativado!', 'Saved pool deleted, everything re-enabled!', "¡Selección eliminada y contenido reactivado!"), 'info');
 }
 
 
@@ -5588,11 +5599,12 @@ function initKeyboardShortcuts() {
         if (e.pointerType !== 'mouse') return;
         const b = e.target.closest && e.target.closest(
             'button.dbd-action-btn, button.dbd-spin-btn, button.bd-lock, button.bd-reroll, button.dbd-seg-btn, button.dbd-tab');
-        if (b) setTimeout(() => { if (document.activeElement === b) b.blur(); }, 0);
+        if (b && !b.closest('dialog') && !b.hasAttribute('aria-haspopup')) setTimeout(() => { if (document.activeElement === b) b.blur(); }, 0);
     });
 
     document.addEventListener('keydown', e => {
         if (e.defaultPrevented || e.ctrlKey || e.metaKey || e.altKey || e.repeat) return;
+        if ($('poolDialog').open) return;
         const key = e.key || '';
         const help = $('bdShortcutsModal');
         const helpOpen = !!help && !help.classList.contains('hidden');
@@ -5649,13 +5661,13 @@ function announceBuild(res) {
 function syncTabA11y() {
     document.querySelectorAll('.dbd-nav .dbd-tab').forEach(b => {
         const m = /^tab(.+)Btn$/.exec(b.id || '');
-        b.setAttribute('role', 'tab');
-        b.setAttribute('aria-selected', b.classList.contains('is-active') ? 'true' : 'false');
+        if (b.classList.contains('is-active')) b.setAttribute('aria-current', 'page');
+        else b.removeAttribute('aria-current');
         if (!m) return;
         const pane = document.getElementById('tab' + m[1]);
         if (pane) {
             b.setAttribute('aria-controls', pane.id);
-            pane.setAttribute('role', 'tabpanel');
+            pane.setAttribute('role', 'region');
             pane.setAttribute('aria-labelledby', b.id);
         }
     });
@@ -5710,7 +5722,7 @@ function initA11y() {
     const nav = $('mainNav');
     if (nav) nav.addEventListener('keydown', e => {
         if (!['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(e.key)) return;
-        const tabs = [...nav.querySelectorAll('[role="tab"]')];
+        const tabs = [...nav.querySelectorAll('.dbd-tab, .dbd-nav-trigger')].filter(el => el.getClientRects().length);
         const i = tabs.indexOf(document.activeElement);
         if (i < 0) return;
         e.preventDefault();

@@ -96,6 +96,7 @@
     // ---------- Textos ----------
     const LABELS = {
         crNav: ['Roleta de Classes', 'Class Roulette', "Ruleta de clases"],
+        crPoolLbl: ['Acervo', 'Pool', 'Selección'],
         crLblChar: ['Randomizar Personagem', 'Randomize Character', "Sortear personaje"],
         crLblItems: ['Item / Poder + Addons', 'Item / Power + Add-ons', "Objeto / Poder y accesorios"],
         crLblSound: ['Efeito Sonoro de Roleta', 'Roulette Sound Effect', "Sonido de la ruleta"],
@@ -170,6 +171,9 @@
             </div>
 
             <div class="flex items-center gap-3 ml-auto">
+                <button type="button" id="crPoolBtn" class="dbd-action-btn" aria-haspopup="dialog">
+                    <i class="fa-solid fa-filter" aria-hidden="true"></i> <span id="crPoolLbl">Acervo</span>
+                </button>
                 <button id="crBtnSpin" type="button" class="dbd-spin-btn">
                     <i class="fa-solid fa-dice-five"></i> <span id="crLblSpin">GIRAR ROLETA DE CLASSES</span>
                 </button>
@@ -829,6 +833,7 @@
 
         $('crRoleSurvBtn').addEventListener('click', () => setCrRole('survivor'));
         $('crRoleKillBtn').addEventListener('click', () => setCrRole('killer'));
+        $('crPoolBtn').addEventListener('click', () => openPool(crRole));
         $('crBtnSpin').addEventListener('click', spin);
         $('crSave').addEventListener('click', saveBuild);
         $('crImage').addEventListener('click', shareImage);
