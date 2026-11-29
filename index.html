@@ -69,7 +69,7 @@
                     <i class="fa-solid fa-gem"></i> <span id="navPerks">Todos os Perks</span>
                 </button>
                         <button type="button" onclick="switchTab('addons')" id="tabAddonsBtn" class="dbd-tab">
-                    <i class="fa-solid fa-puzzle-piece" aria-hidden="true"></i> <span id="navAddons">Add-ons por Killer</span>
+                    <i class="fa-solid fa-puzzle-piece" aria-hidden="true"></i> <span id="navAddons">Add-ons</span>
                 </button>
                     </div>
                 </details>
@@ -943,12 +943,16 @@
         <div id="tabAddons" class="hidden">
             <div class="bg-dbd-card p-4 sm:p-6 rounded-xl border border-neutral-800 space-y-4 shadow-2xl">
                 <div class="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-800 pb-4">
-                    <h2 id="agTitle" class="text-lg font-black text-white uppercase tracking-wider">Add-ons por Killer</h2>
+                    <h2 id="agTitle" class="text-lg font-black text-white uppercase tracking-wider">Add-ons</h2>
                     <label>
                         <span id="agSearchLabel" class="sr-only">Buscar killer ou add-on</span>
                         <input id="agSearch" type="search" autocomplete="off" aria-labelledby="agSearchLabel"
                             placeholder="Buscar killer ou add-on" class="bd-field">
                     </label>
+                </div>
+                <div class="flex flex-wrap gap-2">
+                    <button type="button" id="agKillerBtn" class="bd-role kill active" aria-pressed="true"><span id="agKillerLabel">Assassinos</span></button>
+                    <button type="button" id="agSurvivorBtn" class="bd-role surv" aria-pressed="false"><span id="agSurvivorLabel">Sobreviventes</span></button>
                 </div>
                 <p id="agStatus" class="sr-only" role="status"></p>
                 <div id="addonGalleryGrid" class="addon-gallery"></div>
