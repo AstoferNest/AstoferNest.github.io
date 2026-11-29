@@ -198,6 +198,7 @@ function renderSquad(spinning = false) {
     const defaultIcons = ['fa-shield-halved', 'fa-bolt', 'fa-heart-pulse', 'fa-eye'];
     const hasResult = Array.isArray(currentSquadResult) && currentSquadResult.length === 4;
 
+    const addonDetails = [];
     const cells = [0, 1, 2, 3].map(sIdx => {
         const member = hasResult ? currentSquadResult[sIdx] : null;
         const lk = squadLocks[sIdx] || { char: false, perks: [false, false, false, false], item: false };
@@ -240,11 +241,12 @@ function renderSquad(spinning = false) {
         const addons = member && Array.isArray(item.addons) ? item.addons.slice(0, 2) : [];
 
         const addonsHtml = [0, 1].map(aIdx => {
-            const a = addons[aIdx];
+            const a = addonDetailsFor(addons[aIdx], member?.character, item, 'survivor');
+            addonDetails.push(a);
             const aName = a ? esc(nm(a)) : `Add-on ${aIdx + 1}`;
             return `
-                <div class="sq-addon-slot" title="${aName}">
-                    <div class="sq-addon-box ">
+                <div class="sq-addon-slot" title="${a && descriptionFor(a) ? '' : aName}">
+                    <div class="sq-addon-box" data-addon-tooltip>
                         ${a
                             ? imgTag(entryImgs(a), 'w-full h-full object-contain', 'fa-puzzle-piece', 'text-xs text-neutral-400')
                             : '<i class="fa-solid fa-puzzle-piece text-xs text-neutral-500"></i>'}
@@ -313,6 +315,7 @@ function renderSquad(spinning = false) {
     });
 
     wrap.innerHTML = cells.join('');
+    wrap.querySelectorAll('[data-addon-tooltip]').forEach((box, i) => bindAddonDetails(box, addonDetails[i]));
     wrap.querySelectorAll('[data-item-tooltip]').forEach((box, i) => {
         const item = (!spinning || squadLocks[i]?.item) ? currentSquadResult[i]?.item : null;
         bindItemDetails(box, item, 'survivor');

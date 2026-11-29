@@ -188,11 +188,22 @@ function addonEntry(pair, prefix) {
     };
 }
 
-function addonDetailsFor(addon, character) {
-    if (!addon || addon.descEs || !character) return addon;
-    const pair = addonPairs(getKillerPower(character) || {}).find(a =>
+function addonDetailsFor(addon, character, item, role) {
+    if (!addon || addon.descEs) return addon;
+    const source = role === 'survivor'
+        ? (findSurvItem(item?.id)?.found || findSurvItem(item?.namePt)?.found)
+        : getKillerPower(character);
+    const pair = addonPairs(source || {}).find(a =>
         (addon.id && a.id === addon.id) || norm(a.pt) === norm(addon.namePt));
     return pair ? { ...addon, ...addonEntry(pair, ''), rel: pair.rel || addon.rel } : addon;
+}
+
+function bindAddonDetails(element, addon) {
+    element.addonDetails = addon;
+    const hasDescription = Boolean(addon && descriptionFor(addon));
+    element.tabIndex = hasDescription ? 0 : -1;
+    if (hasDescription) element.setAttribute('aria-label', nm(addon));
+    else element.removeAttribute('aria-label');
 }
 
 function itemDetailsFor(item, role, character) {
@@ -437,8 +448,7 @@ function resetResultDisplay() {
 
     [1, 2].forEach(n => {
         $(`displayAddonName${n}`).innerText = `${_L('Complemento', 'Add-on', 'Accesorio')} ${n}`;
-        $(`displayAddon${n}`).addonDetails = null;
-        $(`displayAddon${n}`).tabIndex = -1;
+        bindAddonDetails($(`displayAddon${n}`), null);
         $(`displayAddon${n}`).title = `${_L('Complemento', 'Add-on', 'Accesorio')} ${n}`;
         setImg($(`displayAddonImg${n}`), [], 'fa-puzzle-piece', 'text-lg');
     });
@@ -727,13 +737,12 @@ function renderResultDisplay(result, isSpinningAnim = false, parts = { char: tru
     document.getElementById('displayItemIcon').classList.toggle('hidden', itemCands.length > 0);
 
     [1, 2].forEach(n => {
-        const addon = addonDetailsFor((item.addons || [])[n - 1], result.character);
+        const addon = addonDetailsFor((item.addons || [])[n - 1], result.character, item, result.role);
         const box = document.getElementById(`displayAddon${n}`);
         const img = document.getElementById(`displayAddonImg${n}`);
         const nameEl = document.getElementById(`displayAddonName${n}`);
         if (nameEl) nameEl.innerText = addon ? (nm(addon)) : `${_L('Complemento', 'Add-on', 'Accesorio')} ${n}`;
-        box.addonDetails = addon;
-        box.tabIndex = addon && descriptionFor(addon) ? 0 : -1;
+        bindAddonDetails(box, addon);
         if (addon) {
             box.title = descriptionFor(addon) ? '' : nm(addon);
             setImg(img, entryImgs(addon), 'fa-puzzle-piece', 'text-xl text-neutral-400');

@@ -208,7 +208,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
     document.addEventListener('focusout', e => { if (e.target === cur) hide(); });
     document.addEventListener('click', e => {
-        const button = e.target.closest?.('.addon-gallery-button, [data-item-tooltip]');
+        const button = e.target.closest?.('[data-addon-tooltip], [data-item-tooltip]');
         if (!button) { if (cur?.itemDetails && !tip.contains(e.target)) hide(); return; }
         show(button);
         const rect = button.getBoundingClientRect();

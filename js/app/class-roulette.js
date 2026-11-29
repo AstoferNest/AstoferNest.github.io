@@ -384,10 +384,9 @@
             $('crItemName').textContent = res ? nm(item) : t('Nenhum', 'None', "Ninguno");
             setImg($('crItemImg'), res ? entryImgs(item) : [], item.icon || 'fa-toolbox', 'text-4xl text-dbd-cyan');
             [1, 2].forEach(n => {
-                const a = addonDetailsFor((item.addons || [])[n - 1], res?.character);
+                const a = addonDetailsFor((item.addons || [])[n - 1], res?.character, item, res?.role);
                 const box = $('crAddon' + n), nameEl = $('crAddonName' + n);
-                box.addonDetails = a;
-                box.tabIndex = a && descriptionFor(a) ? 0 : -1;
+                bindAddonDetails(box, a);
                 nameEl.textContent = a ? nm(a) : t('Complemento', 'Add-on', 'Accesorio') + ' ' + n;
                 box.title = a && descriptionFor(a) ? '' : a ? nm(a) : t('Complemento', 'Add-on', 'Accesorio') + ' ' + n;
                 setImg($('crAddonImg' + n), a ? entryImgs(a) : [], 'fa-puzzle-piece', 'text-xl text-neutral-400');
