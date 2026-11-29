@@ -3,79 +3,286 @@
     {
       "nome": "Chave Quebrada",
       "nome_en": "Broken Key",
-      "complementos": [
-        "Pingente da Amizade",
-        "Apito Estridente",
-        "Enfeite Trançado",
-        "Aliança de Casamento Única",
-        "Âmbar Sangrento"
-      ],
-      "complementos_en": [
-        "Friendship Charm",
-        "Shrill Whistle",
-        "Braided Bauble",
-        "Unique Wedding Ring",
-        "Blood Amber"
-      ],
       "nome_es": "Llave rota",
-      "complementos_es": [
-        "Amuleto de amistad",
-        "Silbato estridente",
-        "Aro trenzado",
-        "Anillo de boda único",
-        "Ámbar de Sangre"
+      "id": "item_chaves_chavequebrada",
+      "slug_legado": "chavequebrada",
+      "imagem": "itens/surv/chavequebrada.png",
+      "addons": [
+        {
+          "id": "item_chaves_chavequebrada_addon_pingentedaamizade",
+          "nome_original": "Pingente da Amizade",
+          "slug_legado": "pingentedaamizade",
+          "imagem": "itens/surv/complementos/pingentedaamizade.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Pingente da Amizade"
+            },
+            "en": {
+              "nome": "Friendship Charm"
+            },
+            "es": {
+              "nome": "Amuleto de amistad"
+            }
+          }
+        },
+        {
+          "id": "item_chaves_chavequebrada_addon_apitoestridente",
+          "nome_original": "Apito Estridente",
+          "slug_legado": "apitoestridente",
+          "imagem": "itens/surv/complementos/apitoestridente.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Apito Estridente"
+            },
+            "en": {
+              "nome": "Shrill Whistle"
+            },
+            "es": {
+              "nome": "Silbato estridente"
+            }
+          }
+        },
+        {
+          "id": "item_chaves_chavequebrada_addon_enfeitetrancado",
+          "nome_original": "Enfeite Trançado",
+          "slug_legado": "enfeitetrancado",
+          "imagem": "itens/surv/complementos/enfeitetrancado.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Enfeite Trançado"
+            },
+            "en": {
+              "nome": "Braided Bauble"
+            },
+            "es": {
+              "nome": "Aro trenzado"
+            }
+          }
+        },
+        {
+          "id": "item_chaves_chavequebrada_addon_aliancadecasamentounica",
+          "nome_original": "Aliança de Casamento Única",
+          "slug_legado": "aliancadecasamentounica",
+          "imagem": "itens/surv/complementos/aliancadecasamentounica.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Aliança de Casamento Única"
+            },
+            "en": {
+              "nome": "Unique Wedding Ring"
+            },
+            "es": {
+              "nome": "Anillo de boda único"
+            }
+          }
+        },
+        {
+          "id": "item_chaves_chavequebrada_addon_ambarsangrento",
+          "nome_original": "Âmbar Sangrento",
+          "slug_legado": "ambarsangrento",
+          "imagem": "itens/surv/complementos/ambarsangrento.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Âmbar Sangrento"
+            },
+            "en": {
+              "nome": "Blood Amber"
+            },
+            "es": {
+              "nome": "Ámbar de Sangre"
+            }
+          }
+        }
       ]
     },
     {
       "nome": "Chave Comum",
       "nome_en": "Dull Key",
-      "complementos": [
-        "Pingente da Amizade",
-        "Apito Estridente",
-        "Enfeite Trançado",
-        "Aliança de Casamento Única",
-        "Âmbar Sangrento"
-      ],
-      "complementos_en": [
-        "Friendship Charm",
-        "Shrill Whistle",
-        "Braided Bauble",
-        "Unique Wedding Ring",
-        "Blood Amber"
-      ],
       "nome_es": "Llave deslustrada",
-      "complementos_es": [
-        "Amuleto de amistad",
-        "Silbato estridente",
-        "Aro trenzado",
-        "Anillo de boda único",
-        "Ámbar de Sangre"
+      "id": "item_chaves_chavecomum",
+      "slug_legado": "chavecomum",
+      "imagem": "itens/surv/chavecomum.png",
+      "addons": [
+        {
+          "id": "item_chaves_chavecomum_addon_pingentedaamizade",
+          "nome_original": "Pingente da Amizade",
+          "slug_legado": "pingentedaamizade",
+          "imagem": "itens/surv/complementos/pingentedaamizade.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Pingente da Amizade"
+            },
+            "en": {
+              "nome": "Friendship Charm"
+            },
+            "es": {
+              "nome": "Amuleto de amistad"
+            }
+          }
+        },
+        {
+          "id": "item_chaves_chavecomum_addon_apitoestridente",
+          "nome_original": "Apito Estridente",
+          "slug_legado": "apitoestridente",
+          "imagem": "itens/surv/complementos/apitoestridente.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Apito Estridente"
+            },
+            "en": {
+              "nome": "Shrill Whistle"
+            },
+            "es": {
+              "nome": "Silbato estridente"
+            }
+          }
+        },
+        {
+          "id": "item_chaves_chavecomum_addon_enfeitetrancado",
+          "nome_original": "Enfeite Trançado",
+          "slug_legado": "enfeitetrancado",
+          "imagem": "itens/surv/complementos/enfeitetrancado.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Enfeite Trançado"
+            },
+            "en": {
+              "nome": "Braided Bauble"
+            },
+            "es": {
+              "nome": "Aro trenzado"
+            }
+          }
+        },
+        {
+          "id": "item_chaves_chavecomum_addon_aliancadecasamentounica",
+          "nome_original": "Aliança de Casamento Única",
+          "slug_legado": "aliancadecasamentounica",
+          "imagem": "itens/surv/complementos/aliancadecasamentounica.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Aliança de Casamento Única"
+            },
+            "en": {
+              "nome": "Unique Wedding Ring"
+            },
+            "es": {
+              "nome": "Anillo de boda único"
+            }
+          }
+        },
+        {
+          "id": "item_chaves_chavecomum_addon_ambarsangrento",
+          "nome_original": "Âmbar Sangrento",
+          "slug_legado": "ambarsangrento",
+          "imagem": "itens/surv/complementos/ambarsangrento.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Âmbar Sangrento"
+            },
+            "en": {
+              "nome": "Blood Amber"
+            },
+            "es": {
+              "nome": "Ámbar de Sangre"
+            }
+          }
+        }
       ]
     },
     {
       "nome": "Chave-Mestra",
       "nome_en": "Skeleton Key",
-      "complementos": [
-        "Pingente da Amizade",
-        "Apito Estridente",
-        "Enfeite Trançado",
-        "Aliança de Casamento Única",
-        "Âmbar Sangrento"
-      ],
-      "complementos_en": [
-        "Friendship Charm",
-        "Shrill Whistle",
-        "Braided Bauble",
-        "Unique Wedding Ring",
-        "Blood Amber"
-      ],
       "nome_es": "Llave esqueleto",
-      "complementos_es": [
-        "Amuleto de amistad",
-        "Silbato estridente",
-        "Aro trenzado",
-        "Anillo de boda único",
-        "Ámbar de Sangre"
+      "id": "item_chaves_chavemestra",
+      "slug_legado": "chavemestra",
+      "imagem": "itens/surv/chavemestra.png",
+      "addons": [
+        {
+          "id": "item_chaves_chavemestra_addon_pingentedaamizade",
+          "nome_original": "Pingente da Amizade",
+          "slug_legado": "pingentedaamizade",
+          "imagem": "itens/surv/complementos/pingentedaamizade.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Pingente da Amizade"
+            },
+            "en": {
+              "nome": "Friendship Charm"
+            },
+            "es": {
+              "nome": "Amuleto de amistad"
+            }
+          }
+        },
+        {
+          "id": "item_chaves_chavemestra_addon_apitoestridente",
+          "nome_original": "Apito Estridente",
+          "slug_legado": "apitoestridente",
+          "imagem": "itens/surv/complementos/apitoestridente.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Apito Estridente"
+            },
+            "en": {
+              "nome": "Shrill Whistle"
+            },
+            "es": {
+              "nome": "Silbato estridente"
+            }
+          }
+        },
+        {
+          "id": "item_chaves_chavemestra_addon_enfeitetrancado",
+          "nome_original": "Enfeite Trançado",
+          "slug_legado": "enfeitetrancado",
+          "imagem": "itens/surv/complementos/enfeitetrancado.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Enfeite Trançado"
+            },
+            "en": {
+              "nome": "Braided Bauble"
+            },
+            "es": {
+              "nome": "Aro trenzado"
+            }
+          }
+        },
+        {
+          "id": "item_chaves_chavemestra_addon_aliancadecasamentounica",
+          "nome_original": "Aliança de Casamento Única",
+          "slug_legado": "aliancadecasamentounica",
+          "imagem": "itens/surv/complementos/aliancadecasamentounica.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Aliança de Casamento Única"
+            },
+            "en": {
+              "nome": "Unique Wedding Ring"
+            },
+            "es": {
+              "nome": "Anillo de boda único"
+            }
+          }
+        },
+        {
+          "id": "item_chaves_chavemestra_addon_ambarsangrento",
+          "nome_original": "Âmbar Sangrento",
+          "slug_legado": "ambarsangrento",
+          "imagem": "itens/surv/complementos/ambarsangrento.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Âmbar Sangrento"
+            },
+            "en": {
+              "nome": "Blood Amber"
+            },
+            "es": {
+              "nome": "Ámbar de Sangre"
+            }
+          }
+        }
       ]
     }
   ],
@@ -83,154 +290,694 @@
     {
       "nome": "Lanterna",
       "nome_en": "Flashlight",
-      "complementos": [
-        "Bateria",
-        "Cabo de Couro",
-        "Lâmpada",
-        "Lentes Largas",
-        "Lente de Foco",
-        "Bateria Pesada",
-        "Filamento de Amperagem Baixa",
-        "Apoio Emborrachado",
-        "Óptica RIT",
-        "Lâmpada de Halogênio",
-        "Bateria de Longa Duração",
-        "Lente de Safira Superior",
-        "Lâmpada Esquisita"
-      ],
-      "complementos_en": [
-        "Battery",
-        "Leather Grip",
-        "Power Bulb",
-        "Wide Lens",
-        "Focus Lens",
-        "Heavy Duty Battery",
-        "Low Amp Filament",
-        "Rubber Grip",
-        "TIR Optic",
-        "Intense Halogen",
-        "Long Life Battery",
-        "High-End Sapphire Lens",
-        "Odd Bulb",
-        "Broken Bulb"
-      ],
       "nome_es": "Linterna",
-      "complementos_es": [
-        "Pila",
-        "Mango de cuero",
-        "Bombilla de alta potencia",
-        "Lente ancha",
-        "Lente de enfoque",
-        "Pila de gran autonomía",
-        "Filamento de Bajo Amperaje",
-        "Mango de goma",
-        "Lentes TIR",
-        "Halógeno potente",
-        "Pila de larga duración",
-        "Lente de zafiro de calidad superior",
-        "Bombilla rara"
+      "id": "item_lanternas_lanterna",
+      "slug_legado": "lanterna",
+      "imagem": "itens/surv/lanterna.png",
+      "addons": [
+        {
+          "id": "item_lanternas_lanterna_addon_bateria",
+          "nome_original": "Bateria",
+          "slug_legado": "bateria",
+          "imagem": "itens/surv/complementos/bateria.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Bateria"
+            },
+            "en": {
+              "nome": "Battery"
+            },
+            "es": {
+              "nome": "Pila"
+            }
+          }
+        },
+        {
+          "id": "item_lanternas_lanterna_addon_cabodecouro",
+          "nome_original": "Cabo de Couro",
+          "slug_legado": "cabodecouro",
+          "imagem": "itens/surv/complementos/cabodecouro.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Cabo de Couro"
+            },
+            "en": {
+              "nome": "Leather Grip"
+            },
+            "es": {
+              "nome": "Mango de cuero"
+            }
+          }
+        },
+        {
+          "id": "item_lanternas_lanterna_addon_lampada",
+          "nome_original": "Lâmpada",
+          "slug_legado": "lampada",
+          "imagem": "itens/surv/complementos/lampada.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Lâmpada"
+            },
+            "en": {
+              "nome": "Power Bulb"
+            },
+            "es": {
+              "nome": "Bombilla de alta potencia"
+            }
+          }
+        },
+        {
+          "id": "item_lanternas_lanterna_addon_lenteslargas",
+          "nome_original": "Lentes Largas",
+          "slug_legado": "lenteslargas",
+          "imagem": "itens/surv/complementos/lenteslargas.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Lentes Largas"
+            },
+            "en": {
+              "nome": "Wide Lens"
+            },
+            "es": {
+              "nome": "Lente ancha"
+            }
+          }
+        },
+        {
+          "id": "item_lanternas_lanterna_addon_lentedefoco",
+          "nome_original": "Lente de Foco",
+          "slug_legado": "lentedefoco",
+          "imagem": "itens/surv/complementos/lentedefoco.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Lente de Foco"
+            },
+            "en": {
+              "nome": "Focus Lens"
+            },
+            "es": {
+              "nome": "Lente de enfoque"
+            }
+          }
+        },
+        {
+          "id": "item_lanternas_lanterna_addon_bateriapesada",
+          "nome_original": "Bateria Pesada",
+          "slug_legado": "bateriapesada",
+          "imagem": "itens/surv/complementos/bateriapesada.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Bateria Pesada"
+            },
+            "en": {
+              "nome": "Heavy Duty Battery"
+            },
+            "es": {
+              "nome": "Pila de gran autonomía"
+            }
+          }
+        },
+        {
+          "id": "item_lanternas_lanterna_addon_filamentodeamperagembaixa",
+          "nome_original": "Filamento de Amperagem Baixa",
+          "slug_legado": "filamentodeamperagembaixa",
+          "imagem": "itens/surv/complementos/filamentodeamperagembaixa.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Filamento de Amperagem Baixa"
+            },
+            "en": {
+              "nome": "Low Amp Filament"
+            },
+            "es": {
+              "nome": "Filamento de Bajo Amperaje"
+            }
+          }
+        },
+        {
+          "id": "item_lanternas_lanterna_addon_apoioemborrachado",
+          "nome_original": "Apoio Emborrachado",
+          "slug_legado": "apoioemborrachado",
+          "imagem": "itens/surv/complementos/apoioemborrachado.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Apoio Emborrachado"
+            },
+            "en": {
+              "nome": "Rubber Grip"
+            },
+            "es": {
+              "nome": "Mango de goma"
+            }
+          }
+        },
+        {
+          "id": "item_lanternas_lanterna_addon_opticarit",
+          "nome_original": "Óptica RIT",
+          "slug_legado": "opticarit",
+          "imagem": "itens/surv/complementos/opticarit.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Óptica RIT"
+            },
+            "en": {
+              "nome": "TIR Optic"
+            },
+            "es": {
+              "nome": "Lentes TIR"
+            }
+          }
+        },
+        {
+          "id": "item_lanternas_lanterna_addon_lampadadehalogenio",
+          "nome_original": "Lâmpada de Halogênio",
+          "slug_legado": "lampadadehalogenio",
+          "imagem": "itens/surv/complementos/lampadadehalogenio.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Lâmpada de Halogênio"
+            },
+            "en": {
+              "nome": "Intense Halogen"
+            },
+            "es": {
+              "nome": "Halógeno potente"
+            }
+          }
+        },
+        {
+          "id": "item_lanternas_lanterna_addon_bateriadelongaduracao",
+          "nome_original": "Bateria de Longa Duração",
+          "slug_legado": "bateriadelongaduracao",
+          "imagem": "itens/surv/complementos/bateriadelongaduracao.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Bateria de Longa Duração"
+            },
+            "en": {
+              "nome": "Long Life Battery"
+            },
+            "es": {
+              "nome": "Pila de larga duración"
+            }
+          }
+        },
+        {
+          "id": "item_lanternas_lanterna_addon_lentedesafirasuperior",
+          "nome_original": "Lente de Safira Superior",
+          "slug_legado": "lentedesafirasuperior",
+          "imagem": "itens/surv/complementos/lentedesafirasuperior.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Lente de Safira Superior"
+            },
+            "en": {
+              "nome": "High-End Sapphire Lens"
+            },
+            "es": {
+              "nome": "Lente de zafiro de calidad superior"
+            }
+          }
+        },
+        {
+          "id": "item_lanternas_lanterna_addon_lampadaesquisita",
+          "nome_original": "Lâmpada Esquisita",
+          "slug_legado": "lampadaesquisita",
+          "imagem": "itens/surv/complementos/lampadaesquisita.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Lâmpada Esquisita"
+            },
+            "en": {
+              "nome": "Odd Bulb"
+            },
+            "es": {
+              "nome": "Bombilla rara"
+            }
+          }
+        }
       ]
     },
     {
       "nome": "Lanterna Esportiva",
       "nome_en": "Sport Flashlight",
-      "complementos": [
-        "Bateria",
-        "Cabo de Couro",
-        "Lâmpada",
-        "Lentes Largas",
-        "Lente de Foco",
-        "Bateria Pesada",
-        "Filamento de Amperagem Baixa",
-        "Apoio Emborrachado",
-        "Óptica RIT",
-        "Lâmpada de Halogênio",
-        "Bateria de Longa Duração",
-        "Lente de Safira Superior",
-        "Lâmpada Esquisita"
-      ],
-      "complementos_en": [
-        "Battery",
-        "Leather Grip",
-        "Power Bulb",
-        "Wide Lens",
-        "Focus Lens",
-        "Heavy Duty Battery",
-        "Low Amp Filament",
-        "Rubber Grip",
-        "TIR Optic",
-        "Intense Halogen",
-        "Long Life Battery",
-        "High-End Sapphire Lens",
-        "Odd Bulb",
-        "Broken Bulb"
-      ],
       "nome_es": "Linterna deportiva",
-      "complementos_es": [
-        "Pila",
-        "Mango de cuero",
-        "Bombilla de alta potencia",
-        "Lente ancha",
-        "Lente de enfoque",
-        "Pila de gran autonomía",
-        "Filamento de Bajo Amperaje",
-        "Mango de goma",
-        "Lentes TIR",
-        "Halógeno potente",
-        "Pila de larga duración",
-        "Lente de zafiro de calidad superior",
-        "Bombilla rara"
+      "id": "item_lanternas_lanternaesportiva",
+      "slug_legado": "lanternaesportiva",
+      "imagem": "itens/surv/lanternaesportiva.png",
+      "addons": [
+        {
+          "id": "item_lanternas_lanternaesportiva_addon_bateria",
+          "nome_original": "Bateria",
+          "slug_legado": "bateria",
+          "imagem": "itens/surv/complementos/bateria.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Bateria"
+            },
+            "en": {
+              "nome": "Battery"
+            },
+            "es": {
+              "nome": "Pila"
+            }
+          }
+        },
+        {
+          "id": "item_lanternas_lanternaesportiva_addon_cabodecouro",
+          "nome_original": "Cabo de Couro",
+          "slug_legado": "cabodecouro",
+          "imagem": "itens/surv/complementos/cabodecouro.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Cabo de Couro"
+            },
+            "en": {
+              "nome": "Leather Grip"
+            },
+            "es": {
+              "nome": "Mango de cuero"
+            }
+          }
+        },
+        {
+          "id": "item_lanternas_lanternaesportiva_addon_lampada",
+          "nome_original": "Lâmpada",
+          "slug_legado": "lampada",
+          "imagem": "itens/surv/complementos/lampada.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Lâmpada"
+            },
+            "en": {
+              "nome": "Power Bulb"
+            },
+            "es": {
+              "nome": "Bombilla de alta potencia"
+            }
+          }
+        },
+        {
+          "id": "item_lanternas_lanternaesportiva_addon_lenteslargas",
+          "nome_original": "Lentes Largas",
+          "slug_legado": "lenteslargas",
+          "imagem": "itens/surv/complementos/lenteslargas.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Lentes Largas"
+            },
+            "en": {
+              "nome": "Wide Lens"
+            },
+            "es": {
+              "nome": "Lente ancha"
+            }
+          }
+        },
+        {
+          "id": "item_lanternas_lanternaesportiva_addon_lentedefoco",
+          "nome_original": "Lente de Foco",
+          "slug_legado": "lentedefoco",
+          "imagem": "itens/surv/complementos/lentedefoco.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Lente de Foco"
+            },
+            "en": {
+              "nome": "Focus Lens"
+            },
+            "es": {
+              "nome": "Lente de enfoque"
+            }
+          }
+        },
+        {
+          "id": "item_lanternas_lanternaesportiva_addon_bateriapesada",
+          "nome_original": "Bateria Pesada",
+          "slug_legado": "bateriapesada",
+          "imagem": "itens/surv/complementos/bateriapesada.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Bateria Pesada"
+            },
+            "en": {
+              "nome": "Heavy Duty Battery"
+            },
+            "es": {
+              "nome": "Pila de gran autonomía"
+            }
+          }
+        },
+        {
+          "id": "item_lanternas_lanternaesportiva_addon_filamentodeamperagembaixa",
+          "nome_original": "Filamento de Amperagem Baixa",
+          "slug_legado": "filamentodeamperagembaixa",
+          "imagem": "itens/surv/complementos/filamentodeamperagembaixa.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Filamento de Amperagem Baixa"
+            },
+            "en": {
+              "nome": "Low Amp Filament"
+            },
+            "es": {
+              "nome": "Filamento de Bajo Amperaje"
+            }
+          }
+        },
+        {
+          "id": "item_lanternas_lanternaesportiva_addon_apoioemborrachado",
+          "nome_original": "Apoio Emborrachado",
+          "slug_legado": "apoioemborrachado",
+          "imagem": "itens/surv/complementos/apoioemborrachado.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Apoio Emborrachado"
+            },
+            "en": {
+              "nome": "Rubber Grip"
+            },
+            "es": {
+              "nome": "Mango de goma"
+            }
+          }
+        },
+        {
+          "id": "item_lanternas_lanternaesportiva_addon_opticarit",
+          "nome_original": "Óptica RIT",
+          "slug_legado": "opticarit",
+          "imagem": "itens/surv/complementos/opticarit.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Óptica RIT"
+            },
+            "en": {
+              "nome": "TIR Optic"
+            },
+            "es": {
+              "nome": "Lentes TIR"
+            }
+          }
+        },
+        {
+          "id": "item_lanternas_lanternaesportiva_addon_lampadadehalogenio",
+          "nome_original": "Lâmpada de Halogênio",
+          "slug_legado": "lampadadehalogenio",
+          "imagem": "itens/surv/complementos/lampadadehalogenio.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Lâmpada de Halogênio"
+            },
+            "en": {
+              "nome": "Intense Halogen"
+            },
+            "es": {
+              "nome": "Halógeno potente"
+            }
+          }
+        },
+        {
+          "id": "item_lanternas_lanternaesportiva_addon_bateriadelongaduracao",
+          "nome_original": "Bateria de Longa Duração",
+          "slug_legado": "bateriadelongaduracao",
+          "imagem": "itens/surv/complementos/bateriadelongaduracao.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Bateria de Longa Duração"
+            },
+            "en": {
+              "nome": "Long Life Battery"
+            },
+            "es": {
+              "nome": "Pila de larga duración"
+            }
+          }
+        },
+        {
+          "id": "item_lanternas_lanternaesportiva_addon_lentedesafirasuperior",
+          "nome_original": "Lente de Safira Superior",
+          "slug_legado": "lentedesafirasuperior",
+          "imagem": "itens/surv/complementos/lentedesafirasuperior.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Lente de Safira Superior"
+            },
+            "en": {
+              "nome": "High-End Sapphire Lens"
+            },
+            "es": {
+              "nome": "Lente de zafiro de calidad superior"
+            }
+          }
+        },
+        {
+          "id": "item_lanternas_lanternaesportiva_addon_lampadaesquisita",
+          "nome_original": "Lâmpada Esquisita",
+          "slug_legado": "lampadaesquisita",
+          "imagem": "itens/surv/complementos/lampadaesquisita.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Lâmpada Esquisita"
+            },
+            "en": {
+              "nome": "Odd Bulb"
+            },
+            "es": {
+              "nome": "Bombilla rara"
+            }
+          }
+        }
       ]
     },
     {
       "nome": "Lanterna Utilitaria",
       "nome_en": "Utility Flashlight",
-      "complementos": [
-        "Bateria",
-        "Cabo de Couro",
-        "Lâmpada",
-        "Lentes Largas",
-        "Lente de Foco",
-        "Bateria Pesada",
-        "Filamento de Amperagem Baixa",
-        "Apoio Emborrachado",
-        "Óptica RIT",
-        "Lâmpada de Halogênio",
-        "Bateria de Longa Duração",
-        "Lente de Safira Superior",
-        "Lâmpada Esquisita"
-      ],
-      "complementos_en": [
-        "Battery",
-        "Leather Grip",
-        "Power Bulb",
-        "Wide Lens",
-        "Focus Lens",
-        "Heavy Duty Battery",
-        "Low Amp Filament",
-        "Rubber Grip",
-        "TIR Optic",
-        "Intense Halogen",
-        "Long Life Battery",
-        "High-End Sapphire Lens",
-        "Odd Bulb",
-        "Broken Bulb"
-      ],
       "nome_es": "Linterna multiusos",
-      "complementos_es": [
-        "Pila",
-        "Mango de cuero",
-        "Bombilla de alta potencia",
-        "Lente ancha",
-        "Lente de enfoque",
-        "Pila de gran autonomía",
-        "Filamento de Bajo Amperaje",
-        "Mango de goma",
-        "Lentes TIR",
-        "Halógeno potente",
-        "Pila de larga duración",
-        "Lente de zafiro de calidad superior",
-        "Bombilla rara"
+      "id": "item_lanternas_lanternautilitaria",
+      "slug_legado": "lanternautilitaria",
+      "imagem": "itens/surv/lanternautilitaria.png",
+      "addons": [
+        {
+          "id": "item_lanternas_lanternautilitaria_addon_bateria",
+          "nome_original": "Bateria",
+          "slug_legado": "bateria",
+          "imagem": "itens/surv/complementos/bateria.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Bateria"
+            },
+            "en": {
+              "nome": "Battery"
+            },
+            "es": {
+              "nome": "Pila"
+            }
+          }
+        },
+        {
+          "id": "item_lanternas_lanternautilitaria_addon_cabodecouro",
+          "nome_original": "Cabo de Couro",
+          "slug_legado": "cabodecouro",
+          "imagem": "itens/surv/complementos/cabodecouro.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Cabo de Couro"
+            },
+            "en": {
+              "nome": "Leather Grip"
+            },
+            "es": {
+              "nome": "Mango de cuero"
+            }
+          }
+        },
+        {
+          "id": "item_lanternas_lanternautilitaria_addon_lampada",
+          "nome_original": "Lâmpada",
+          "slug_legado": "lampada",
+          "imagem": "itens/surv/complementos/lampada.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Lâmpada"
+            },
+            "en": {
+              "nome": "Power Bulb"
+            },
+            "es": {
+              "nome": "Bombilla de alta potencia"
+            }
+          }
+        },
+        {
+          "id": "item_lanternas_lanternautilitaria_addon_lenteslargas",
+          "nome_original": "Lentes Largas",
+          "slug_legado": "lenteslargas",
+          "imagem": "itens/surv/complementos/lenteslargas.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Lentes Largas"
+            },
+            "en": {
+              "nome": "Wide Lens"
+            },
+            "es": {
+              "nome": "Lente ancha"
+            }
+          }
+        },
+        {
+          "id": "item_lanternas_lanternautilitaria_addon_lentedefoco",
+          "nome_original": "Lente de Foco",
+          "slug_legado": "lentedefoco",
+          "imagem": "itens/surv/complementos/lentedefoco.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Lente de Foco"
+            },
+            "en": {
+              "nome": "Focus Lens"
+            },
+            "es": {
+              "nome": "Lente de enfoque"
+            }
+          }
+        },
+        {
+          "id": "item_lanternas_lanternautilitaria_addon_bateriapesada",
+          "nome_original": "Bateria Pesada",
+          "slug_legado": "bateriapesada",
+          "imagem": "itens/surv/complementos/bateriapesada.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Bateria Pesada"
+            },
+            "en": {
+              "nome": "Heavy Duty Battery"
+            },
+            "es": {
+              "nome": "Pila de gran autonomía"
+            }
+          }
+        },
+        {
+          "id": "item_lanternas_lanternautilitaria_addon_filamentodeamperagembaixa",
+          "nome_original": "Filamento de Amperagem Baixa",
+          "slug_legado": "filamentodeamperagembaixa",
+          "imagem": "itens/surv/complementos/filamentodeamperagembaixa.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Filamento de Amperagem Baixa"
+            },
+            "en": {
+              "nome": "Low Amp Filament"
+            },
+            "es": {
+              "nome": "Filamento de Bajo Amperaje"
+            }
+          }
+        },
+        {
+          "id": "item_lanternas_lanternautilitaria_addon_apoioemborrachado",
+          "nome_original": "Apoio Emborrachado",
+          "slug_legado": "apoioemborrachado",
+          "imagem": "itens/surv/complementos/apoioemborrachado.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Apoio Emborrachado"
+            },
+            "en": {
+              "nome": "Rubber Grip"
+            },
+            "es": {
+              "nome": "Mango de goma"
+            }
+          }
+        },
+        {
+          "id": "item_lanternas_lanternautilitaria_addon_opticarit",
+          "nome_original": "Óptica RIT",
+          "slug_legado": "opticarit",
+          "imagem": "itens/surv/complementos/opticarit.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Óptica RIT"
+            },
+            "en": {
+              "nome": "TIR Optic"
+            },
+            "es": {
+              "nome": "Lentes TIR"
+            }
+          }
+        },
+        {
+          "id": "item_lanternas_lanternautilitaria_addon_lampadadehalogenio",
+          "nome_original": "Lâmpada de Halogênio",
+          "slug_legado": "lampadadehalogenio",
+          "imagem": "itens/surv/complementos/lampadadehalogenio.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Lâmpada de Halogênio"
+            },
+            "en": {
+              "nome": "Intense Halogen"
+            },
+            "es": {
+              "nome": "Halógeno potente"
+            }
+          }
+        },
+        {
+          "id": "item_lanternas_lanternautilitaria_addon_bateriadelongaduracao",
+          "nome_original": "Bateria de Longa Duração",
+          "slug_legado": "bateriadelongaduracao",
+          "imagem": "itens/surv/complementos/bateriadelongaduracao.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Bateria de Longa Duração"
+            },
+            "en": {
+              "nome": "Long Life Battery"
+            },
+            "es": {
+              "nome": "Pila de larga duración"
+            }
+          }
+        },
+        {
+          "id": "item_lanternas_lanternautilitaria_addon_lentedesafirasuperior",
+          "nome_original": "Lente de Safira Superior",
+          "slug_legado": "lentedesafirasuperior",
+          "imagem": "itens/surv/complementos/lentedesafirasuperior.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Lente de Safira Superior"
+            },
+            "en": {
+              "nome": "High-End Sapphire Lens"
+            },
+            "es": {
+              "nome": "Lente de zafiro de calidad superior"
+            }
+          }
+        },
+        {
+          "id": "item_lanternas_lanternautilitaria_addon_lampadaesquisita",
+          "nome_original": "Lâmpada Esquisita",
+          "slug_legado": "lampadaesquisita",
+          "imagem": "itens/surv/complementos/lampadaesquisita.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Lâmpada Esquisita"
+            },
+            "en": {
+              "nome": "Odd Bulb"
+            },
+            "es": {
+              "nome": "Bombilla rara"
+            }
+          }
+        }
       ]
     }
   ],
@@ -238,79 +985,286 @@
     {
       "nome": "Mapa Críptico",
       "nome_en": "Cryptic Map",
-      "complementos": [
-        "Tinta Brilhante",
-        "Bússola Retorcida",
-        "Fita Gasta",
-        "Pederneira Afiada",
-        "Carimbo Carmesim"
-      ],
-      "complementos_en": [
-        "Glowing Ink",
-        "Gnarled Compass",
-        "Battered Tape",
-        "Sharpened Flint",
-        "Crimson Stamp"
-      ],
       "nome_es": "Mapa críptico",
-      "complementos_es": [
-        "Tinta radiante",
-        "Brújula retorcida",
-        "Cinta adhesiva destrozada",
-        "Pedernal afilado",
-        "Sello carmesí"
+      "id": "item_mapas_mapacriptico",
+      "slug_legado": "mapacriptico",
+      "imagem": "itens/surv/mapacriptico.png",
+      "addons": [
+        {
+          "id": "item_mapas_mapacriptico_addon_tintabrilhante",
+          "nome_original": "Tinta Brilhante",
+          "slug_legado": "tintabrilhante",
+          "imagem": "itens/surv/complementos/tintabrilhante.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Tinta Brilhante"
+            },
+            "en": {
+              "nome": "Glowing Ink"
+            },
+            "es": {
+              "nome": "Tinta radiante"
+            }
+          }
+        },
+        {
+          "id": "item_mapas_mapacriptico_addon_bussolaretorcida",
+          "nome_original": "Bússola Retorcida",
+          "slug_legado": "bussolaretorcida",
+          "imagem": "itens/surv/complementos/bussolaretorcida.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Bússola Retorcida"
+            },
+            "en": {
+              "nome": "Gnarled Compass"
+            },
+            "es": {
+              "nome": "Brújula retorcida"
+            }
+          }
+        },
+        {
+          "id": "item_mapas_mapacriptico_addon_fitagasta",
+          "nome_original": "Fita Gasta",
+          "slug_legado": "fitagasta",
+          "imagem": "itens/surv/complementos/fitagasta.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Fita Gasta"
+            },
+            "en": {
+              "nome": "Battered Tape"
+            },
+            "es": {
+              "nome": "Cinta adhesiva destrozada"
+            }
+          }
+        },
+        {
+          "id": "item_mapas_mapacriptico_addon_pederneiraafiada",
+          "nome_original": "Pederneira Afiada",
+          "slug_legado": "pederneiraafiada",
+          "imagem": "itens/surv/complementos/pederneiraafiada.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Pederneira Afiada"
+            },
+            "en": {
+              "nome": "Sharpened Flint"
+            },
+            "es": {
+              "nome": "Pedernal afilado"
+            }
+          }
+        },
+        {
+          "id": "item_mapas_mapacriptico_addon_carimbocarmesim",
+          "nome_original": "Carimbo Carmesim",
+          "slug_legado": "carimbocarmesim",
+          "imagem": "itens/surv/complementos/carimbocarmesim.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Carimbo Carmesim"
+            },
+            "en": {
+              "nome": "Crimson Stamp"
+            },
+            "es": {
+              "nome": "Sello carmesí"
+            }
+          }
+        }
       ]
     },
     {
       "nome": "Mapa Rabiscado",
       "nome_en": "Scribbled Map",
-      "complementos": [
-        "Tinta Brilhante",
-        "Bússola Retorcida",
-        "Fita Gasta",
-        "Pederneira Afiada",
-        "Carimbo Carmesim"
-      ],
-      "complementos_en": [
-        "Glowing Ink",
-        "Gnarled Compass",
-        "Battered Tape",
-        "Sharpened Flint",
-        "Crimson Stamp"
-      ],
       "nome_es": "Mapa garabateado",
-      "complementos_es": [
-        "Tinta radiante",
-        "Brújula retorcida",
-        "Cinta adhesiva destrozada",
-        "Pedernal afilado",
-        "Sello carmesí"
+      "id": "item_mapas_maparabiscado",
+      "slug_legado": "maparabiscado",
+      "imagem": "itens/surv/maparabiscado.png",
+      "addons": [
+        {
+          "id": "item_mapas_maparabiscado_addon_tintabrilhante",
+          "nome_original": "Tinta Brilhante",
+          "slug_legado": "tintabrilhante",
+          "imagem": "itens/surv/complementos/tintabrilhante.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Tinta Brilhante"
+            },
+            "en": {
+              "nome": "Glowing Ink"
+            },
+            "es": {
+              "nome": "Tinta radiante"
+            }
+          }
+        },
+        {
+          "id": "item_mapas_maparabiscado_addon_bussolaretorcida",
+          "nome_original": "Bússola Retorcida",
+          "slug_legado": "bussolaretorcida",
+          "imagem": "itens/surv/complementos/bussolaretorcida.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Bússola Retorcida"
+            },
+            "en": {
+              "nome": "Gnarled Compass"
+            },
+            "es": {
+              "nome": "Brújula retorcida"
+            }
+          }
+        },
+        {
+          "id": "item_mapas_maparabiscado_addon_fitagasta",
+          "nome_original": "Fita Gasta",
+          "slug_legado": "fitagasta",
+          "imagem": "itens/surv/complementos/fitagasta.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Fita Gasta"
+            },
+            "en": {
+              "nome": "Battered Tape"
+            },
+            "es": {
+              "nome": "Cinta adhesiva destrozada"
+            }
+          }
+        },
+        {
+          "id": "item_mapas_maparabiscado_addon_pederneiraafiada",
+          "nome_original": "Pederneira Afiada",
+          "slug_legado": "pederneiraafiada",
+          "imagem": "itens/surv/complementos/pederneiraafiada.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Pederneira Afiada"
+            },
+            "en": {
+              "nome": "Sharpened Flint"
+            },
+            "es": {
+              "nome": "Pedernal afilado"
+            }
+          }
+        },
+        {
+          "id": "item_mapas_maparabiscado_addon_carimbocarmesim",
+          "nome_original": "Carimbo Carmesim",
+          "slug_legado": "carimbocarmesim",
+          "imagem": "itens/surv/complementos/carimbocarmesim.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Carimbo Carmesim"
+            },
+            "en": {
+              "nome": "Crimson Stamp"
+            },
+            "es": {
+              "nome": "Sello carmesí"
+            }
+          }
+        }
       ]
     },
     {
       "nome": "Mapa Anotado",
       "nome_en": "Annotated Map",
-      "complementos": [
-        "Tinta Brilhante",
-        "Bússola Retorcida",
-        "Fita Gasta",
-        "Pederneira Afiada",
-        "Carimbo Carmesim"
-      ],
-      "complementos_en": [
-        "Glowing Ink",
-        "Gnarled Compass",
-        "Battered Tape",
-        "Sharpened Flint",
-        "Crimson Stamp"
-      ],
       "nome_es": "Mapa anotado",
-      "complementos_es": [
-        "Tinta radiante",
-        "Brújula retorcida",
-        "Cinta adhesiva destrozada",
-        "Pedernal afilado",
-        "Sello carmesí"
+      "id": "item_mapas_mapaanotado",
+      "slug_legado": "mapaanotado",
+      "imagem": "itens/surv/mapaanotado.png",
+      "addons": [
+        {
+          "id": "item_mapas_mapaanotado_addon_tintabrilhante",
+          "nome_original": "Tinta Brilhante",
+          "slug_legado": "tintabrilhante",
+          "imagem": "itens/surv/complementos/tintabrilhante.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Tinta Brilhante"
+            },
+            "en": {
+              "nome": "Glowing Ink"
+            },
+            "es": {
+              "nome": "Tinta radiante"
+            }
+          }
+        },
+        {
+          "id": "item_mapas_mapaanotado_addon_bussolaretorcida",
+          "nome_original": "Bússola Retorcida",
+          "slug_legado": "bussolaretorcida",
+          "imagem": "itens/surv/complementos/bussolaretorcida.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Bússola Retorcida"
+            },
+            "en": {
+              "nome": "Gnarled Compass"
+            },
+            "es": {
+              "nome": "Brújula retorcida"
+            }
+          }
+        },
+        {
+          "id": "item_mapas_mapaanotado_addon_fitagasta",
+          "nome_original": "Fita Gasta",
+          "slug_legado": "fitagasta",
+          "imagem": "itens/surv/complementos/fitagasta.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Fita Gasta"
+            },
+            "en": {
+              "nome": "Battered Tape"
+            },
+            "es": {
+              "nome": "Cinta adhesiva destrozada"
+            }
+          }
+        },
+        {
+          "id": "item_mapas_mapaanotado_addon_pederneiraafiada",
+          "nome_original": "Pederneira Afiada",
+          "slug_legado": "pederneiraafiada",
+          "imagem": "itens/surv/complementos/pederneiraafiada.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Pederneira Afiada"
+            },
+            "en": {
+              "nome": "Sharpened Flint"
+            },
+            "es": {
+              "nome": "Pedernal afilado"
+            }
+          }
+        },
+        {
+          "id": "item_mapas_mapaanotado_addon_carimbocarmesim",
+          "nome_original": "Carimbo Carmesim",
+          "slug_legado": "carimbocarmesim",
+          "imagem": "itens/surv/complementos/carimbocarmesim.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Carimbo Carmesim"
+            },
+            "en": {
+              "nome": "Crimson Stamp"
+            },
+            "es": {
+              "nome": "Sello carmesí"
+            }
+          }
+        }
       ]
     }
   ],
@@ -318,201 +1272,925 @@
     {
       "nome": "Kit Médico de Acampamento",
       "nome_en": "Camping Aid Kit",
-      "complementos": [
-        "Ataduras",
-        "Bandagem Borboleta",
-        "Luvas de Borracha",
-        "Tesouras Médicas",
-        "Linha e Agulha",
-        "Tecido Autoaderente",
-        "Esponja",
-        "Rolo de Gaze",
-        "Sutura Cirúrgica",
-        "Compressa Abdominal",
-        "Agente Hemostático",
-        "Seringa Anti-Hemorrágica",
-        "Compressas de Gel"
-      ],
-      "complementos_en": [
-        "Bandages",
-        "Butterfly Tape",
-        "Rubber Gloves",
-        "Medical Scissors",
-        "Needle & Thread",
-        "Self Adherent Wrap",
-        "Sponge",
-        "Gauze Roll",
-        "Surgical Suture",
-        "Abdominal Dressing",
-        "Styptic Agent",
-        "Anti-Exhaustion Syringe",
-        "Gel Dressings"
-      ],
       "nome_es": "Botiquín de primeros auxilios de acampada",
-      "complementos_es": [
-        "Vendajes",
-        "Sutura Adhesiva",
-        "Guantes de Goma",
-        "Tijeras Médicas",
-        "Aguja e hilo",
-        "Venda adhesiva",
-        "Esponja",
-        "Rollo de gasa",
-        "Sutura quirúrgica",
-        "Apósito abdominal",
-        "Astringente",
-        "Jeringa antiagotamiento",
-        "Apósitos de hidrogel"
+      "id": "item_kitmedico_kitmedicodeacampamento",
+      "slug_legado": "kitmedicodeacampamento",
+      "imagem": "itens/surv/kitmedicodeacampamento.png",
+      "addons": [
+        {
+          "id": "item_kitmedico_kitmedicodeacampamento_addon_ataduras",
+          "nome_original": "Ataduras",
+          "slug_legado": "ataduras",
+          "imagem": "itens/surv/complementos/ataduras.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Ataduras"
+            },
+            "en": {
+              "nome": "Bandages"
+            },
+            "es": {
+              "nome": "Vendajes"
+            }
+          }
+        },
+        {
+          "id": "item_kitmedico_kitmedicodeacampamento_addon_bandagemborboleta",
+          "nome_original": "Bandagem Borboleta",
+          "slug_legado": "bandagemborboleta",
+          "imagem": "itens/surv/complementos/bandagemborboleta.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Bandagem Borboleta"
+            },
+            "en": {
+              "nome": "Butterfly Tape"
+            },
+            "es": {
+              "nome": "Sutura Adhesiva"
+            }
+          }
+        },
+        {
+          "id": "item_kitmedico_kitmedicodeacampamento_addon_luvasdeborracha",
+          "nome_original": "Luvas de Borracha",
+          "slug_legado": "luvasdeborracha",
+          "imagem": "itens/surv/complementos/luvasdeborracha.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Luvas de Borracha"
+            },
+            "en": {
+              "nome": "Rubber Gloves"
+            },
+            "es": {
+              "nome": "Guantes de Goma"
+            }
+          }
+        },
+        {
+          "id": "item_kitmedico_kitmedicodeacampamento_addon_tesourasmedicas",
+          "nome_original": "Tesouras Médicas",
+          "slug_legado": "tesourasmedicas",
+          "imagem": "itens/surv/complementos/tesourasmedicas.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Tesouras Médicas"
+            },
+            "en": {
+              "nome": "Medical Scissors"
+            },
+            "es": {
+              "nome": "Tijeras Médicas"
+            }
+          }
+        },
+        {
+          "id": "item_kitmedico_kitmedicodeacampamento_addon_linhaeagulha",
+          "nome_original": "Linha e Agulha",
+          "slug_legado": "linhaeagulha",
+          "imagem": "itens/surv/complementos/linhaeagulha.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Linha e Agulha"
+            },
+            "en": {
+              "nome": "Needle & Thread"
+            },
+            "es": {
+              "nome": "Aguja e hilo"
+            }
+          }
+        },
+        {
+          "id": "item_kitmedico_kitmedicodeacampamento_addon_tecidoautoaderente",
+          "nome_original": "Tecido Autoaderente",
+          "slug_legado": "tecidoautoaderente",
+          "imagem": "itens/surv/complementos/tecidoautoaderente.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Tecido Autoaderente"
+            },
+            "en": {
+              "nome": "Self Adherent Wrap"
+            },
+            "es": {
+              "nome": "Venda adhesiva"
+            }
+          }
+        },
+        {
+          "id": "item_kitmedico_kitmedicodeacampamento_addon_esponja",
+          "nome_original": "Esponja",
+          "slug_legado": "esponja",
+          "imagem": "itens/surv/complementos/esponja.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Esponja"
+            },
+            "en": {
+              "nome": "Sponge"
+            },
+            "es": {
+              "nome": "Esponja"
+            }
+          }
+        },
+        {
+          "id": "item_kitmedico_kitmedicodeacampamento_addon_rolodegaze",
+          "nome_original": "Rolo de Gaze",
+          "slug_legado": "rolodegaze",
+          "imagem": "itens/surv/complementos/rolodegaze.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Rolo de Gaze"
+            },
+            "en": {
+              "nome": "Gauze Roll"
+            },
+            "es": {
+              "nome": "Rollo de gasa"
+            }
+          }
+        },
+        {
+          "id": "item_kitmedico_kitmedicodeacampamento_addon_suturacirurgica",
+          "nome_original": "Sutura Cirúrgica",
+          "slug_legado": "suturacirurgica",
+          "imagem": "itens/surv/complementos/suturacirurgica.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Sutura Cirúrgica"
+            },
+            "en": {
+              "nome": "Surgical Suture"
+            },
+            "es": {
+              "nome": "Sutura quirúrgica"
+            }
+          }
+        },
+        {
+          "id": "item_kitmedico_kitmedicodeacampamento_addon_compressaabdominal",
+          "nome_original": "Compressa Abdominal",
+          "slug_legado": "compressaabdominal",
+          "imagem": "itens/surv/complementos/compressaabdominal.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Compressa Abdominal"
+            },
+            "en": {
+              "nome": "Abdominal Dressing"
+            },
+            "es": {
+              "nome": "Apósito abdominal"
+            }
+          }
+        },
+        {
+          "id": "item_kitmedico_kitmedicodeacampamento_addon_agentehemostatico",
+          "nome_original": "Agente Hemostático",
+          "slug_legado": "agentehemostatico",
+          "imagem": "itens/surv/complementos/agentehemostatico.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Agente Hemostático"
+            },
+            "en": {
+              "nome": "Styptic Agent"
+            },
+            "es": {
+              "nome": "Astringente"
+            }
+          }
+        },
+        {
+          "id": "item_kitmedico_kitmedicodeacampamento_addon_seringaantihemorragica",
+          "nome_original": "Seringa Anti-Hemorrágica",
+          "slug_legado": "seringaantihemorragica",
+          "imagem": "itens/surv/complementos/seringaantihemorragica.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Seringa Anti-Hemorrágica"
+            },
+            "en": {
+              "nome": "Anti-Exhaustion Syringe"
+            },
+            "es": {
+              "nome": "Jeringa antiagotamiento"
+            }
+          }
+        },
+        {
+          "id": "item_kitmedico_kitmedicodeacampamento_addon_compressasdegel",
+          "nome_original": "Compressas de Gel",
+          "slug_legado": "compressasdegel",
+          "imagem": "itens/surv/complementos/compressasdegel.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Compressas de Gel"
+            },
+            "en": {
+              "nome": "Gel Dressings"
+            },
+            "es": {
+              "nome": "Apósitos de hidrogel"
+            }
+          }
+        }
       ]
     },
     {
       "nome": "Kit de Primeiros Socorros",
       "nome_en": "First Aid Kit",
-      "complementos": [
-        "Ataduras",
-        "Bandagem Borboleta",
-        "Luvas de Borracha",
-        "Tesouras Médicas",
-        "Linha e Agulha",
-        "Tecido Autoaderente",
-        "Esponja",
-        "Rolo de Gaze",
-        "Sutura Cirúrgica",
-        "Compressa Abdominal",
-        "Agente Hemostático",
-        "Seringa Anti-Hemorrágica",
-        "Compressas de Gel"
-      ],
-      "complementos_en": [
-        "Bandages",
-        "Butterfly Tape",
-        "Rubber Gloves",
-        "Medical Scissors",
-        "Needle & Thread",
-        "Self Adherent Wrap",
-        "Sponge",
-        "Gauze Roll",
-        "Surgical Suture",
-        "Abdominal Dressing",
-        "Styptic Agent",
-        "Anti-Exhaustion Syringe",
-        "Gel Dressings"
-      ],
       "nome_es": "Botiquín de primeros auxilios",
-      "complementos_es": [
-        "Vendajes",
-        "Sutura Adhesiva",
-        "Guantes de Goma",
-        "Tijeras Médicas",
-        "Aguja e hilo",
-        "Venda adhesiva",
-        "Esponja",
-        "Rollo de gasa",
-        "Sutura quirúrgica",
-        "Apósito abdominal",
-        "Astringente",
-        "Jeringa antiagotamiento",
-        "Apósitos de hidrogel"
+      "id": "item_kitmedico_kitdeprimeirossocorros",
+      "slug_legado": "kitdeprimeirossocorros",
+      "imagem": "itens/surv/kitdeprimeirossocorros.png",
+      "addons": [
+        {
+          "id": "item_kitmedico_kitdeprimeirossocorros_addon_ataduras",
+          "nome_original": "Ataduras",
+          "slug_legado": "ataduras",
+          "imagem": "itens/surv/complementos/ataduras.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Ataduras"
+            },
+            "en": {
+              "nome": "Bandages"
+            },
+            "es": {
+              "nome": "Vendajes"
+            }
+          }
+        },
+        {
+          "id": "item_kitmedico_kitdeprimeirossocorros_addon_bandagemborboleta",
+          "nome_original": "Bandagem Borboleta",
+          "slug_legado": "bandagemborboleta",
+          "imagem": "itens/surv/complementos/bandagemborboleta.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Bandagem Borboleta"
+            },
+            "en": {
+              "nome": "Butterfly Tape"
+            },
+            "es": {
+              "nome": "Sutura Adhesiva"
+            }
+          }
+        },
+        {
+          "id": "item_kitmedico_kitdeprimeirossocorros_addon_luvasdeborracha",
+          "nome_original": "Luvas de Borracha",
+          "slug_legado": "luvasdeborracha",
+          "imagem": "itens/surv/complementos/luvasdeborracha.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Luvas de Borracha"
+            },
+            "en": {
+              "nome": "Rubber Gloves"
+            },
+            "es": {
+              "nome": "Guantes de Goma"
+            }
+          }
+        },
+        {
+          "id": "item_kitmedico_kitdeprimeirossocorros_addon_tesourasmedicas",
+          "nome_original": "Tesouras Médicas",
+          "slug_legado": "tesourasmedicas",
+          "imagem": "itens/surv/complementos/tesourasmedicas.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Tesouras Médicas"
+            },
+            "en": {
+              "nome": "Medical Scissors"
+            },
+            "es": {
+              "nome": "Tijeras Médicas"
+            }
+          }
+        },
+        {
+          "id": "item_kitmedico_kitdeprimeirossocorros_addon_linhaeagulha",
+          "nome_original": "Linha e Agulha",
+          "slug_legado": "linhaeagulha",
+          "imagem": "itens/surv/complementos/linhaeagulha.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Linha e Agulha"
+            },
+            "en": {
+              "nome": "Needle & Thread"
+            },
+            "es": {
+              "nome": "Aguja e hilo"
+            }
+          }
+        },
+        {
+          "id": "item_kitmedico_kitdeprimeirossocorros_addon_tecidoautoaderente",
+          "nome_original": "Tecido Autoaderente",
+          "slug_legado": "tecidoautoaderente",
+          "imagem": "itens/surv/complementos/tecidoautoaderente.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Tecido Autoaderente"
+            },
+            "en": {
+              "nome": "Self Adherent Wrap"
+            },
+            "es": {
+              "nome": "Venda adhesiva"
+            }
+          }
+        },
+        {
+          "id": "item_kitmedico_kitdeprimeirossocorros_addon_esponja",
+          "nome_original": "Esponja",
+          "slug_legado": "esponja",
+          "imagem": "itens/surv/complementos/esponja.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Esponja"
+            },
+            "en": {
+              "nome": "Sponge"
+            },
+            "es": {
+              "nome": "Esponja"
+            }
+          }
+        },
+        {
+          "id": "item_kitmedico_kitdeprimeirossocorros_addon_rolodegaze",
+          "nome_original": "Rolo de Gaze",
+          "slug_legado": "rolodegaze",
+          "imagem": "itens/surv/complementos/rolodegaze.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Rolo de Gaze"
+            },
+            "en": {
+              "nome": "Gauze Roll"
+            },
+            "es": {
+              "nome": "Rollo de gasa"
+            }
+          }
+        },
+        {
+          "id": "item_kitmedico_kitdeprimeirossocorros_addon_suturacirurgica",
+          "nome_original": "Sutura Cirúrgica",
+          "slug_legado": "suturacirurgica",
+          "imagem": "itens/surv/complementos/suturacirurgica.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Sutura Cirúrgica"
+            },
+            "en": {
+              "nome": "Surgical Suture"
+            },
+            "es": {
+              "nome": "Sutura quirúrgica"
+            }
+          }
+        },
+        {
+          "id": "item_kitmedico_kitdeprimeirossocorros_addon_compressaabdominal",
+          "nome_original": "Compressa Abdominal",
+          "slug_legado": "compressaabdominal",
+          "imagem": "itens/surv/complementos/compressaabdominal.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Compressa Abdominal"
+            },
+            "en": {
+              "nome": "Abdominal Dressing"
+            },
+            "es": {
+              "nome": "Apósito abdominal"
+            }
+          }
+        },
+        {
+          "id": "item_kitmedico_kitdeprimeirossocorros_addon_agentehemostatico",
+          "nome_original": "Agente Hemostático",
+          "slug_legado": "agentehemostatico",
+          "imagem": "itens/surv/complementos/agentehemostatico.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Agente Hemostático"
+            },
+            "en": {
+              "nome": "Styptic Agent"
+            },
+            "es": {
+              "nome": "Astringente"
+            }
+          }
+        },
+        {
+          "id": "item_kitmedico_kitdeprimeirossocorros_addon_seringaantihemorragica",
+          "nome_original": "Seringa Anti-Hemorrágica",
+          "slug_legado": "seringaantihemorragica",
+          "imagem": "itens/surv/complementos/seringaantihemorragica.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Seringa Anti-Hemorrágica"
+            },
+            "en": {
+              "nome": "Anti-Exhaustion Syringe"
+            },
+            "es": {
+              "nome": "Jeringa antiagotamiento"
+            }
+          }
+        },
+        {
+          "id": "item_kitmedico_kitdeprimeirossocorros_addon_compressasdegel",
+          "nome_original": "Compressas de Gel",
+          "slug_legado": "compressasdegel",
+          "imagem": "itens/surv/complementos/compressasdegel.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Compressas de Gel"
+            },
+            "en": {
+              "nome": "Gel Dressings"
+            },
+            "es": {
+              "nome": "Apósitos de hidrogel"
+            }
+          }
+        }
       ]
     },
     {
       "nome": "Kit Médico Emergencial",
       "nome_en": "Emergency Med-Kit",
-      "complementos": [
-        "Ataduras",
-        "Bandagem Borboleta",
-        "Luvas de Borracha",
-        "Tesouras Médicas",
-        "Linha e Agulha",
-        "Tecido Autoaderente",
-        "Esponja",
-        "Rolo de Gaze",
-        "Sutura Cirúrgica",
-        "Compressa Abdominal",
-        "Agente Hemostático",
-        "Seringa Anti-Hemorrágica",
-        "Compressas de Gel"
-      ],
-      "complementos_en": [
-        "Bandages",
-        "Butterfly Tape",
-        "Rubber Gloves",
-        "Medical Scissors",
-        "Needle & Thread",
-        "Self Adherent Wrap",
-        "Sponge",
-        "Gauze Roll",
-        "Surgical Suture",
-        "Abdominal Dressing",
-        "Styptic Agent",
-        "Anti-Exhaustion Syringe",
-        "Gel Dressings"
-      ],
       "nome_es": "Botiquín de emergencia",
-      "complementos_es": [
-        "Vendajes",
-        "Sutura Adhesiva",
-        "Guantes de Goma",
-        "Tijeras Médicas",
-        "Aguja e hilo",
-        "Venda adhesiva",
-        "Esponja",
-        "Rollo de gasa",
-        "Sutura quirúrgica",
-        "Apósito abdominal",
-        "Astringente",
-        "Jeringa antiagotamiento",
-        "Apósitos de hidrogel"
+      "id": "item_kitmedico_kitmedicoemergencial",
+      "slug_legado": "kitmedicoemergencial",
+      "imagem": "itens/surv/kitmedicoemergencial.png",
+      "addons": [
+        {
+          "id": "item_kitmedico_kitmedicoemergencial_addon_ataduras",
+          "nome_original": "Ataduras",
+          "slug_legado": "ataduras",
+          "imagem": "itens/surv/complementos/ataduras.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Ataduras"
+            },
+            "en": {
+              "nome": "Bandages"
+            },
+            "es": {
+              "nome": "Vendajes"
+            }
+          }
+        },
+        {
+          "id": "item_kitmedico_kitmedicoemergencial_addon_bandagemborboleta",
+          "nome_original": "Bandagem Borboleta",
+          "slug_legado": "bandagemborboleta",
+          "imagem": "itens/surv/complementos/bandagemborboleta.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Bandagem Borboleta"
+            },
+            "en": {
+              "nome": "Butterfly Tape"
+            },
+            "es": {
+              "nome": "Sutura Adhesiva"
+            }
+          }
+        },
+        {
+          "id": "item_kitmedico_kitmedicoemergencial_addon_luvasdeborracha",
+          "nome_original": "Luvas de Borracha",
+          "slug_legado": "luvasdeborracha",
+          "imagem": "itens/surv/complementos/luvasdeborracha.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Luvas de Borracha"
+            },
+            "en": {
+              "nome": "Rubber Gloves"
+            },
+            "es": {
+              "nome": "Guantes de Goma"
+            }
+          }
+        },
+        {
+          "id": "item_kitmedico_kitmedicoemergencial_addon_tesourasmedicas",
+          "nome_original": "Tesouras Médicas",
+          "slug_legado": "tesourasmedicas",
+          "imagem": "itens/surv/complementos/tesourasmedicas.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Tesouras Médicas"
+            },
+            "en": {
+              "nome": "Medical Scissors"
+            },
+            "es": {
+              "nome": "Tijeras Médicas"
+            }
+          }
+        },
+        {
+          "id": "item_kitmedico_kitmedicoemergencial_addon_linhaeagulha",
+          "nome_original": "Linha e Agulha",
+          "slug_legado": "linhaeagulha",
+          "imagem": "itens/surv/complementos/linhaeagulha.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Linha e Agulha"
+            },
+            "en": {
+              "nome": "Needle & Thread"
+            },
+            "es": {
+              "nome": "Aguja e hilo"
+            }
+          }
+        },
+        {
+          "id": "item_kitmedico_kitmedicoemergencial_addon_tecidoautoaderente",
+          "nome_original": "Tecido Autoaderente",
+          "slug_legado": "tecidoautoaderente",
+          "imagem": "itens/surv/complementos/tecidoautoaderente.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Tecido Autoaderente"
+            },
+            "en": {
+              "nome": "Self Adherent Wrap"
+            },
+            "es": {
+              "nome": "Venda adhesiva"
+            }
+          }
+        },
+        {
+          "id": "item_kitmedico_kitmedicoemergencial_addon_esponja",
+          "nome_original": "Esponja",
+          "slug_legado": "esponja",
+          "imagem": "itens/surv/complementos/esponja.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Esponja"
+            },
+            "en": {
+              "nome": "Sponge"
+            },
+            "es": {
+              "nome": "Esponja"
+            }
+          }
+        },
+        {
+          "id": "item_kitmedico_kitmedicoemergencial_addon_rolodegaze",
+          "nome_original": "Rolo de Gaze",
+          "slug_legado": "rolodegaze",
+          "imagem": "itens/surv/complementos/rolodegaze.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Rolo de Gaze"
+            },
+            "en": {
+              "nome": "Gauze Roll"
+            },
+            "es": {
+              "nome": "Rollo de gasa"
+            }
+          }
+        },
+        {
+          "id": "item_kitmedico_kitmedicoemergencial_addon_suturacirurgica",
+          "nome_original": "Sutura Cirúrgica",
+          "slug_legado": "suturacirurgica",
+          "imagem": "itens/surv/complementos/suturacirurgica.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Sutura Cirúrgica"
+            },
+            "en": {
+              "nome": "Surgical Suture"
+            },
+            "es": {
+              "nome": "Sutura quirúrgica"
+            }
+          }
+        },
+        {
+          "id": "item_kitmedico_kitmedicoemergencial_addon_compressaabdominal",
+          "nome_original": "Compressa Abdominal",
+          "slug_legado": "compressaabdominal",
+          "imagem": "itens/surv/complementos/compressaabdominal.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Compressa Abdominal"
+            },
+            "en": {
+              "nome": "Abdominal Dressing"
+            },
+            "es": {
+              "nome": "Apósito abdominal"
+            }
+          }
+        },
+        {
+          "id": "item_kitmedico_kitmedicoemergencial_addon_agentehemostatico",
+          "nome_original": "Agente Hemostático",
+          "slug_legado": "agentehemostatico",
+          "imagem": "itens/surv/complementos/agentehemostatico.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Agente Hemostático"
+            },
+            "en": {
+              "nome": "Styptic Agent"
+            },
+            "es": {
+              "nome": "Astringente"
+            }
+          }
+        },
+        {
+          "id": "item_kitmedico_kitmedicoemergencial_addon_seringaantihemorragica",
+          "nome_original": "Seringa Anti-Hemorrágica",
+          "slug_legado": "seringaantihemorragica",
+          "imagem": "itens/surv/complementos/seringaantihemorragica.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Seringa Anti-Hemorrágica"
+            },
+            "en": {
+              "nome": "Anti-Exhaustion Syringe"
+            },
+            "es": {
+              "nome": "Jeringa antiagotamiento"
+            }
+          }
+        },
+        {
+          "id": "item_kitmedico_kitmedicoemergencial_addon_compressasdegel",
+          "nome_original": "Compressas de Gel",
+          "slug_legado": "compressasdegel",
+          "imagem": "itens/surv/complementos/compressasdegel.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Compressas de Gel"
+            },
+            "en": {
+              "nome": "Gel Dressings"
+            },
+            "es": {
+              "nome": "Apósitos de hidrogel"
+            }
+          }
+        }
       ]
     },
     {
       "nome": "Kit Médico de Guarda-Florestal",
       "nome_en": "Ranger Med-Kit",
-      "complementos": [
-        "Ataduras",
-        "Bandagem Borboleta",
-        "Luvas de Borracha",
-        "Tesouras Médicas",
-        "Linha e Agulha",
-        "Tecido Autoaderente",
-        "Esponja",
-        "Rolo de Gaze",
-        "Sutura Cirúrgica",
-        "Compressa Abdominal",
-        "Agente Hemostático",
-        "Seringa Anti-Hemorrágica",
-        "Compressas de Gel"
-      ],
-      "complementos_en": [
-        "Bandages",
-        "Butterfly Tape",
-        "Rubber Gloves",
-        "Medical Scissors",
-        "Needle & Thread",
-        "Self Adherent Wrap",
-        "Sponge",
-        "Gauze Roll",
-        "Surgical Suture",
-        "Abdominal Dressing",
-        "Styptic Agent",
-        "Anti-Exhaustion Syringe",
-        "Gel Dressings"
-      ],
       "nome_es": "Botiquín de guardabosques",
-      "complementos_es": [
-        "Vendajes",
-        "Sutura Adhesiva",
-        "Guantes de Goma",
-        "Tijeras Médicas",
-        "Aguja e hilo",
-        "Venda adhesiva",
-        "Esponja",
-        "Rollo de gasa",
-        "Sutura quirúrgica",
-        "Apósito abdominal",
-        "Astringente",
-        "Jeringa antiagotamiento",
-        "Apósitos de hidrogel"
+      "id": "item_kitmedico_kitmedicodeguardaflorestal",
+      "slug_legado": "kitmedicodeguardaflorestal",
+      "imagem": "itens/surv/kitmedicodeguardaflorestal.png",
+      "addons": [
+        {
+          "id": "item_kitmedico_kitmedicodeguardaflorestal_addon_ataduras",
+          "nome_original": "Ataduras",
+          "slug_legado": "ataduras",
+          "imagem": "itens/surv/complementos/ataduras.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Ataduras"
+            },
+            "en": {
+              "nome": "Bandages"
+            },
+            "es": {
+              "nome": "Vendajes"
+            }
+          }
+        },
+        {
+          "id": "item_kitmedico_kitmedicodeguardaflorestal_addon_bandagemborboleta",
+          "nome_original": "Bandagem Borboleta",
+          "slug_legado": "bandagemborboleta",
+          "imagem": "itens/surv/complementos/bandagemborboleta.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Bandagem Borboleta"
+            },
+            "en": {
+              "nome": "Butterfly Tape"
+            },
+            "es": {
+              "nome": "Sutura Adhesiva"
+            }
+          }
+        },
+        {
+          "id": "item_kitmedico_kitmedicodeguardaflorestal_addon_luvasdeborracha",
+          "nome_original": "Luvas de Borracha",
+          "slug_legado": "luvasdeborracha",
+          "imagem": "itens/surv/complementos/luvasdeborracha.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Luvas de Borracha"
+            },
+            "en": {
+              "nome": "Rubber Gloves"
+            },
+            "es": {
+              "nome": "Guantes de Goma"
+            }
+          }
+        },
+        {
+          "id": "item_kitmedico_kitmedicodeguardaflorestal_addon_tesourasmedicas",
+          "nome_original": "Tesouras Médicas",
+          "slug_legado": "tesourasmedicas",
+          "imagem": "itens/surv/complementos/tesourasmedicas.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Tesouras Médicas"
+            },
+            "en": {
+              "nome": "Medical Scissors"
+            },
+            "es": {
+              "nome": "Tijeras Médicas"
+            }
+          }
+        },
+        {
+          "id": "item_kitmedico_kitmedicodeguardaflorestal_addon_linhaeagulha",
+          "nome_original": "Linha e Agulha",
+          "slug_legado": "linhaeagulha",
+          "imagem": "itens/surv/complementos/linhaeagulha.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Linha e Agulha"
+            },
+            "en": {
+              "nome": "Needle & Thread"
+            },
+            "es": {
+              "nome": "Aguja e hilo"
+            }
+          }
+        },
+        {
+          "id": "item_kitmedico_kitmedicodeguardaflorestal_addon_tecidoautoaderente",
+          "nome_original": "Tecido Autoaderente",
+          "slug_legado": "tecidoautoaderente",
+          "imagem": "itens/surv/complementos/tecidoautoaderente.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Tecido Autoaderente"
+            },
+            "en": {
+              "nome": "Self Adherent Wrap"
+            },
+            "es": {
+              "nome": "Venda adhesiva"
+            }
+          }
+        },
+        {
+          "id": "item_kitmedico_kitmedicodeguardaflorestal_addon_esponja",
+          "nome_original": "Esponja",
+          "slug_legado": "esponja",
+          "imagem": "itens/surv/complementos/esponja.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Esponja"
+            },
+            "en": {
+              "nome": "Sponge"
+            },
+            "es": {
+              "nome": "Esponja"
+            }
+          }
+        },
+        {
+          "id": "item_kitmedico_kitmedicodeguardaflorestal_addon_rolodegaze",
+          "nome_original": "Rolo de Gaze",
+          "slug_legado": "rolodegaze",
+          "imagem": "itens/surv/complementos/rolodegaze.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Rolo de Gaze"
+            },
+            "en": {
+              "nome": "Gauze Roll"
+            },
+            "es": {
+              "nome": "Rollo de gasa"
+            }
+          }
+        },
+        {
+          "id": "item_kitmedico_kitmedicodeguardaflorestal_addon_suturacirurgica",
+          "nome_original": "Sutura Cirúrgica",
+          "slug_legado": "suturacirurgica",
+          "imagem": "itens/surv/complementos/suturacirurgica.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Sutura Cirúrgica"
+            },
+            "en": {
+              "nome": "Surgical Suture"
+            },
+            "es": {
+              "nome": "Sutura quirúrgica"
+            }
+          }
+        },
+        {
+          "id": "item_kitmedico_kitmedicodeguardaflorestal_addon_compressaabdominal",
+          "nome_original": "Compressa Abdominal",
+          "slug_legado": "compressaabdominal",
+          "imagem": "itens/surv/complementos/compressaabdominal.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Compressa Abdominal"
+            },
+            "en": {
+              "nome": "Abdominal Dressing"
+            },
+            "es": {
+              "nome": "Apósito abdominal"
+            }
+          }
+        },
+        {
+          "id": "item_kitmedico_kitmedicodeguardaflorestal_addon_agentehemostatico",
+          "nome_original": "Agente Hemostático",
+          "slug_legado": "agentehemostatico",
+          "imagem": "itens/surv/complementos/agentehemostatico.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Agente Hemostático"
+            },
+            "en": {
+              "nome": "Styptic Agent"
+            },
+            "es": {
+              "nome": "Astringente"
+            }
+          }
+        },
+        {
+          "id": "item_kitmedico_kitmedicodeguardaflorestal_addon_seringaantihemorragica",
+          "nome_original": "Seringa Anti-Hemorrágica",
+          "slug_legado": "seringaantihemorragica",
+          "imagem": "itens/surv/complementos/seringaantihemorragica.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Seringa Anti-Hemorrágica"
+            },
+            "en": {
+              "nome": "Anti-Exhaustion Syringe"
+            },
+            "es": {
+              "nome": "Jeringa antiagotamiento"
+            }
+          }
+        },
+        {
+          "id": "item_kitmedico_kitmedicodeguardaflorestal_addon_compressasdegel",
+          "nome_original": "Compressas de Gel",
+          "slug_legado": "compressasdegel",
+          "imagem": "itens/surv/complementos/compressasdegel.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Compressas de Gel"
+            },
+            "en": {
+              "nome": "Gel Dressings"
+            },
+            "es": {
+              "nome": "Apósitos de hidrogel"
+            }
+          }
+        }
       ]
     }
   ],
@@ -520,265 +2198,1183 @@
     {
       "nome": "Ferramentas Gastas",
       "nome_en": "Worn-Out Tools",
-      "complementos": [
-        "Pano Limpo",
-        "Instruções",
-        "Sucata",
-        "Fio de Corte",
-        "Luvas de Proteção",
-        "Soquete Móvel",
-        "Alicate de Mola",
-        "Bobina de Arame",
-        "Chave Inglesa",
-        "Serrote",
-        "Peça Nova em Folha"
-      ],
-      "complementos_en": [
-        "Clean Rag",
-        "Instructions",
-        "Scraps",
-        "Cutting Wire",
-        "Protective Gloves",
-        "Socket Swivels",
-        "Spring Clamp",
-        "Wire Spool",
-        "Grip Wrench",
-        "Hacksaw",
-        "Brand New Part"
-      ],
       "nome_es": "Herramientas desgastadas",
-      "complementos_es": [
-        "Trapo Limpio",
-        "Instrucciones",
-        "Chatarra",
-        "Alambre para cortar",
-        "Guantes protectores",
-        "Llave articulada",
-        "Alicates",
-        "Carrete de Alambre",
-        "Alicate de Presión",
-        "Serrucho de Metal",
-        "Recambio Nuevo"
+      "id": "item_caixadeferramenta_ferramentasgastas",
+      "slug_legado": "ferramentasgastas",
+      "imagem": "itens/surv/ferramentasgastas.png",
+      "addons": [
+        {
+          "id": "item_caixadeferramenta_ferramentasgastas_addon_panolimpo",
+          "nome_original": "Pano Limpo",
+          "slug_legado": "panolimpo",
+          "imagem": "itens/surv/complementos/panolimpo.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Pano Limpo"
+            },
+            "en": {
+              "nome": "Clean Rag"
+            },
+            "es": {
+              "nome": "Trapo Limpio"
+            }
+          }
+        },
+        {
+          "id": "item_caixadeferramenta_ferramentasgastas_addon_instrucoes",
+          "nome_original": "Instruções",
+          "slug_legado": "instrucoes",
+          "imagem": "itens/surv/complementos/instrucoes.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Instruções"
+            },
+            "en": {
+              "nome": "Instructions"
+            },
+            "es": {
+              "nome": "Instrucciones"
+            }
+          }
+        },
+        {
+          "id": "item_caixadeferramenta_ferramentasgastas_addon_sucata",
+          "nome_original": "Sucata",
+          "slug_legado": "sucata",
+          "imagem": "itens/surv/complementos/sucata.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Sucata"
+            },
+            "en": {
+              "nome": "Scraps"
+            },
+            "es": {
+              "nome": "Chatarra"
+            }
+          }
+        },
+        {
+          "id": "item_caixadeferramenta_ferramentasgastas_addon_fiodecorte",
+          "nome_original": "Fio de Corte",
+          "slug_legado": "fiodecorte",
+          "imagem": "itens/surv/complementos/fiodecorte.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Fio de Corte"
+            },
+            "en": {
+              "nome": "Cutting Wire"
+            },
+            "es": {
+              "nome": "Alambre para cortar"
+            }
+          }
+        },
+        {
+          "id": "item_caixadeferramenta_ferramentasgastas_addon_luvasdeprotecao",
+          "nome_original": "Luvas de Proteção",
+          "slug_legado": "luvasdeprotecao",
+          "imagem": "itens/surv/complementos/luvasdeprotecao.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Luvas de Proteção"
+            },
+            "en": {
+              "nome": "Protective Gloves"
+            },
+            "es": {
+              "nome": "Guantes protectores"
+            }
+          }
+        },
+        {
+          "id": "item_caixadeferramenta_ferramentasgastas_addon_soquetemovel",
+          "nome_original": "Soquete Móvel",
+          "slug_legado": "soquetemovel",
+          "imagem": "itens/surv/complementos/soquetemovel.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Soquete Móvel"
+            },
+            "en": {
+              "nome": "Socket Swivels"
+            },
+            "es": {
+              "nome": "Llave articulada"
+            }
+          }
+        },
+        {
+          "id": "item_caixadeferramenta_ferramentasgastas_addon_alicatedemola",
+          "nome_original": "Alicate de Mola",
+          "slug_legado": "alicatedemola",
+          "imagem": "itens/surv/complementos/alicatedemola.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Alicate de Mola"
+            },
+            "en": {
+              "nome": "Spring Clamp"
+            },
+            "es": {
+              "nome": "Alicates"
+            }
+          }
+        },
+        {
+          "id": "item_caixadeferramenta_ferramentasgastas_addon_bobinadearame",
+          "nome_original": "Bobina de Arame",
+          "slug_legado": "bobinadearame",
+          "imagem": "itens/surv/complementos/bobinadearame.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Bobina de Arame"
+            },
+            "en": {
+              "nome": "Wire Spool"
+            },
+            "es": {
+              "nome": "Carrete de Alambre"
+            }
+          }
+        },
+        {
+          "id": "item_caixadeferramenta_ferramentasgastas_addon_chaveinglesa",
+          "nome_original": "Chave Inglesa",
+          "slug_legado": "chaveinglesa",
+          "imagem": "itens/surv/complementos/chaveinglesa.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Chave Inglesa"
+            },
+            "en": {
+              "nome": "Grip Wrench"
+            },
+            "es": {
+              "nome": "Alicate de Presión"
+            }
+          }
+        },
+        {
+          "id": "item_caixadeferramenta_ferramentasgastas_addon_serrote",
+          "nome_original": "Serrote",
+          "slug_legado": "serrote",
+          "imagem": "itens/surv/complementos/serrote.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Serrote"
+            },
+            "en": {
+              "nome": "Hacksaw"
+            },
+            "es": {
+              "nome": "Serrucho de Metal"
+            }
+          }
+        },
+        {
+          "id": "item_caixadeferramenta_ferramentasgastas_addon_pecanovaemfolha",
+          "nome_original": "Peça Nova em Folha",
+          "slug_legado": "pecanovaemfolha",
+          "imagem": "itens/surv/complementos/pecanovaemfolha.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Peça Nova em Folha"
+            },
+            "en": {
+              "nome": "Brand New Part"
+            },
+            "es": {
+              "nome": "Recambio Nuevo"
+            }
+          }
+        }
       ]
     },
     {
       "nome": "Caixa de Ferramentas",
       "nome_en": "Toolbox",
-      "complementos": [
-        "Pano Limpo",
-        "Instruções",
-        "Sucata",
-        "Fio de Corte",
-        "Luvas de Proteção",
-        "Soquete Móvel",
-        "Alicate de Mola",
-        "Bobina de Arame",
-        "Chave Inglesa",
-        "Serrote",
-        "Peça Nova em Folha"
-      ],
-      "complementos_en": [
-        "Clean Rag",
-        "Instructions",
-        "Scraps",
-        "Cutting Wire",
-        "Protective Gloves",
-        "Socket Swivels",
-        "Spring Clamp",
-        "Wire Spool",
-        "Grip Wrench",
-        "Hacksaw",
-        "Brand New Part"
-      ],
       "nome_es": "Caja de herramientas",
-      "complementos_es": [
-        "Trapo Limpio",
-        "Instrucciones",
-        "Chatarra",
-        "Alambre para cortar",
-        "Guantes protectores",
-        "Llave articulada",
-        "Alicates",
-        "Carrete de Alambre",
-        "Alicate de Presión",
-        "Serrucho de Metal",
-        "Recambio Nuevo"
+      "id": "item_caixadeferramenta_caixadeferramentas",
+      "slug_legado": "caixadeferramentas",
+      "imagem": "itens/surv/caixadeferramentas.png",
+      "addons": [
+        {
+          "id": "item_caixadeferramenta_caixadeferramentas_addon_panolimpo",
+          "nome_original": "Pano Limpo",
+          "slug_legado": "panolimpo",
+          "imagem": "itens/surv/complementos/panolimpo.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Pano Limpo"
+            },
+            "en": {
+              "nome": "Clean Rag"
+            },
+            "es": {
+              "nome": "Trapo Limpio"
+            }
+          }
+        },
+        {
+          "id": "item_caixadeferramenta_caixadeferramentas_addon_instrucoes",
+          "nome_original": "Instruções",
+          "slug_legado": "instrucoes",
+          "imagem": "itens/surv/complementos/instrucoes.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Instruções"
+            },
+            "en": {
+              "nome": "Instructions"
+            },
+            "es": {
+              "nome": "Instrucciones"
+            }
+          }
+        },
+        {
+          "id": "item_caixadeferramenta_caixadeferramentas_addon_sucata",
+          "nome_original": "Sucata",
+          "slug_legado": "sucata",
+          "imagem": "itens/surv/complementos/sucata.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Sucata"
+            },
+            "en": {
+              "nome": "Scraps"
+            },
+            "es": {
+              "nome": "Chatarra"
+            }
+          }
+        },
+        {
+          "id": "item_caixadeferramenta_caixadeferramentas_addon_fiodecorte",
+          "nome_original": "Fio de Corte",
+          "slug_legado": "fiodecorte",
+          "imagem": "itens/surv/complementos/fiodecorte.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Fio de Corte"
+            },
+            "en": {
+              "nome": "Cutting Wire"
+            },
+            "es": {
+              "nome": "Alambre para cortar"
+            }
+          }
+        },
+        {
+          "id": "item_caixadeferramenta_caixadeferramentas_addon_luvasdeprotecao",
+          "nome_original": "Luvas de Proteção",
+          "slug_legado": "luvasdeprotecao",
+          "imagem": "itens/surv/complementos/luvasdeprotecao.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Luvas de Proteção"
+            },
+            "en": {
+              "nome": "Protective Gloves"
+            },
+            "es": {
+              "nome": "Guantes protectores"
+            }
+          }
+        },
+        {
+          "id": "item_caixadeferramenta_caixadeferramentas_addon_soquetemovel",
+          "nome_original": "Soquete Móvel",
+          "slug_legado": "soquetemovel",
+          "imagem": "itens/surv/complementos/soquetemovel.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Soquete Móvel"
+            },
+            "en": {
+              "nome": "Socket Swivels"
+            },
+            "es": {
+              "nome": "Llave articulada"
+            }
+          }
+        },
+        {
+          "id": "item_caixadeferramenta_caixadeferramentas_addon_alicatedemola",
+          "nome_original": "Alicate de Mola",
+          "slug_legado": "alicatedemola",
+          "imagem": "itens/surv/complementos/alicatedemola.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Alicate de Mola"
+            },
+            "en": {
+              "nome": "Spring Clamp"
+            },
+            "es": {
+              "nome": "Alicates"
+            }
+          }
+        },
+        {
+          "id": "item_caixadeferramenta_caixadeferramentas_addon_bobinadearame",
+          "nome_original": "Bobina de Arame",
+          "slug_legado": "bobinadearame",
+          "imagem": "itens/surv/complementos/bobinadearame.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Bobina de Arame"
+            },
+            "en": {
+              "nome": "Wire Spool"
+            },
+            "es": {
+              "nome": "Carrete de Alambre"
+            }
+          }
+        },
+        {
+          "id": "item_caixadeferramenta_caixadeferramentas_addon_chaveinglesa",
+          "nome_original": "Chave Inglesa",
+          "slug_legado": "chaveinglesa",
+          "imagem": "itens/surv/complementos/chaveinglesa.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Chave Inglesa"
+            },
+            "en": {
+              "nome": "Grip Wrench"
+            },
+            "es": {
+              "nome": "Alicate de Presión"
+            }
+          }
+        },
+        {
+          "id": "item_caixadeferramenta_caixadeferramentas_addon_serrote",
+          "nome_original": "Serrote",
+          "slug_legado": "serrote",
+          "imagem": "itens/surv/complementos/serrote.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Serrote"
+            },
+            "en": {
+              "nome": "Hacksaw"
+            },
+            "es": {
+              "nome": "Serrucho de Metal"
+            }
+          }
+        },
+        {
+          "id": "item_caixadeferramenta_caixadeferramentas_addon_pecanovaemfolha",
+          "nome_original": "Peça Nova em Folha",
+          "slug_legado": "pecanovaemfolha",
+          "imagem": "itens/surv/complementos/pecanovaemfolha.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Peça Nova em Folha"
+            },
+            "en": {
+              "nome": "Brand New Part"
+            },
+            "es": {
+              "nome": "Recambio Nuevo"
+            }
+          }
+        }
       ]
     },
     {
       "nome": "Caixa de Ferramentas Espaçosa",
       "nome_en": "Commodious Toolbox",
-      "complementos": [
-        "Pano Limpo",
-        "Instruções",
-        "Sucata",
-        "Fio de Corte",
-        "Luvas de Proteção",
-        "Soquete Móvel",
-        "Alicate de Mola",
-        "Bobina de Arame",
-        "Chave Inglesa",
-        "Serrote",
-        "Peça Nova em Folha"
-      ],
-      "complementos_en": [
-        "Clean Rag",
-        "Instructions",
-        "Scraps",
-        "Cutting Wire",
-        "Protective Gloves",
-        "Socket Swivels",
-        "Spring Clamp",
-        "Wire Spool",
-        "Grip Wrench",
-        "Hacksaw",
-        "Brand New Part"
-      ],
       "nome_es": "Caja de herramientas espaciosa",
-      "complementos_es": [
-        "Trapo Limpio",
-        "Instrucciones",
-        "Chatarra",
-        "Alambre para cortar",
-        "Guantes protectores",
-        "Llave articulada",
-        "Alicates",
-        "Carrete de Alambre",
-        "Alicate de Presión",
-        "Serrucho de Metal",
-        "Recambio Nuevo"
+      "id": "item_caixadeferramenta_caixadeferramentasespacosa",
+      "slug_legado": "caixadeferramentasespacosa",
+      "imagem": "itens/surv/caixadeferramentasespacosa.png",
+      "addons": [
+        {
+          "id": "item_caixadeferramenta_caixadeferramentasespacosa_addon_panolimpo",
+          "nome_original": "Pano Limpo",
+          "slug_legado": "panolimpo",
+          "imagem": "itens/surv/complementos/panolimpo.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Pano Limpo"
+            },
+            "en": {
+              "nome": "Clean Rag"
+            },
+            "es": {
+              "nome": "Trapo Limpio"
+            }
+          }
+        },
+        {
+          "id": "item_caixadeferramenta_caixadeferramentasespacosa_addon_instrucoes",
+          "nome_original": "Instruções",
+          "slug_legado": "instrucoes",
+          "imagem": "itens/surv/complementos/instrucoes.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Instruções"
+            },
+            "en": {
+              "nome": "Instructions"
+            },
+            "es": {
+              "nome": "Instrucciones"
+            }
+          }
+        },
+        {
+          "id": "item_caixadeferramenta_caixadeferramentasespacosa_addon_sucata",
+          "nome_original": "Sucata",
+          "slug_legado": "sucata",
+          "imagem": "itens/surv/complementos/sucata.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Sucata"
+            },
+            "en": {
+              "nome": "Scraps"
+            },
+            "es": {
+              "nome": "Chatarra"
+            }
+          }
+        },
+        {
+          "id": "item_caixadeferramenta_caixadeferramentasespacosa_addon_fiodecorte",
+          "nome_original": "Fio de Corte",
+          "slug_legado": "fiodecorte",
+          "imagem": "itens/surv/complementos/fiodecorte.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Fio de Corte"
+            },
+            "en": {
+              "nome": "Cutting Wire"
+            },
+            "es": {
+              "nome": "Alambre para cortar"
+            }
+          }
+        },
+        {
+          "id": "item_caixadeferramenta_caixadeferramentasespacosa_addon_luvasdeprotecao",
+          "nome_original": "Luvas de Proteção",
+          "slug_legado": "luvasdeprotecao",
+          "imagem": "itens/surv/complementos/luvasdeprotecao.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Luvas de Proteção"
+            },
+            "en": {
+              "nome": "Protective Gloves"
+            },
+            "es": {
+              "nome": "Guantes protectores"
+            }
+          }
+        },
+        {
+          "id": "item_caixadeferramenta_caixadeferramentasespacosa_addon_soquetemovel",
+          "nome_original": "Soquete Móvel",
+          "slug_legado": "soquetemovel",
+          "imagem": "itens/surv/complementos/soquetemovel.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Soquete Móvel"
+            },
+            "en": {
+              "nome": "Socket Swivels"
+            },
+            "es": {
+              "nome": "Llave articulada"
+            }
+          }
+        },
+        {
+          "id": "item_caixadeferramenta_caixadeferramentasespacosa_addon_alicatedemola",
+          "nome_original": "Alicate de Mola",
+          "slug_legado": "alicatedemola",
+          "imagem": "itens/surv/complementos/alicatedemola.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Alicate de Mola"
+            },
+            "en": {
+              "nome": "Spring Clamp"
+            },
+            "es": {
+              "nome": "Alicates"
+            }
+          }
+        },
+        {
+          "id": "item_caixadeferramenta_caixadeferramentasespacosa_addon_bobinadearame",
+          "nome_original": "Bobina de Arame",
+          "slug_legado": "bobinadearame",
+          "imagem": "itens/surv/complementos/bobinadearame.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Bobina de Arame"
+            },
+            "en": {
+              "nome": "Wire Spool"
+            },
+            "es": {
+              "nome": "Carrete de Alambre"
+            }
+          }
+        },
+        {
+          "id": "item_caixadeferramenta_caixadeferramentasespacosa_addon_chaveinglesa",
+          "nome_original": "Chave Inglesa",
+          "slug_legado": "chaveinglesa",
+          "imagem": "itens/surv/complementos/chaveinglesa.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Chave Inglesa"
+            },
+            "en": {
+              "nome": "Grip Wrench"
+            },
+            "es": {
+              "nome": "Alicate de Presión"
+            }
+          }
+        },
+        {
+          "id": "item_caixadeferramenta_caixadeferramentasespacosa_addon_serrote",
+          "nome_original": "Serrote",
+          "slug_legado": "serrote",
+          "imagem": "itens/surv/complementos/serrote.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Serrote"
+            },
+            "en": {
+              "nome": "Hacksaw"
+            },
+            "es": {
+              "nome": "Serrucho de Metal"
+            }
+          }
+        },
+        {
+          "id": "item_caixadeferramenta_caixadeferramentasespacosa_addon_pecanovaemfolha",
+          "nome_original": "Peça Nova em Folha",
+          "slug_legado": "pecanovaemfolha",
+          "imagem": "itens/surv/complementos/pecanovaemfolha.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Peça Nova em Folha"
+            },
+            "en": {
+              "nome": "Brand New Part"
+            },
+            "es": {
+              "nome": "Recambio Nuevo"
+            }
+          }
+        }
       ]
     },
     {
       "nome": "Caixa de Ferramentas de Mecânico",
       "nome_en": "Mechanic's Toolbox",
-      "complementos": [
-        "Pano Limpo",
-        "Instruções",
-        "Sucata",
-        "Fio de Corte",
-        "Luvas de Proteção",
-        "Soquete Móvel",
-        "Alicate de Mola",
-        "Bobina de Arame",
-        "Chave Inglesa",
-        "Serrote",
-        "Peça Nova em Folha"
-      ],
-      "complementos_en": [
-        "Clean Rag",
-        "Instructions",
-        "Scraps",
-        "Cutting Wire",
-        "Protective Gloves",
-        "Socket Swivels",
-        "Spring Clamp",
-        "Wire Spool",
-        "Grip Wrench",
-        "Hacksaw",
-        "Brand New Part"
-      ],
       "nome_es": "Caja de herramientas de mecánica",
-      "complementos_es": [
-        "Trapo Limpio",
-        "Instrucciones",
-        "Chatarra",
-        "Alambre para cortar",
-        "Guantes protectores",
-        "Llave articulada",
-        "Alicates",
-        "Carrete de Alambre",
-        "Alicate de Presión",
-        "Serrucho de Metal",
-        "Recambio Nuevo"
+      "id": "item_caixadeferramenta_caixadeferramentasdemecanico",
+      "slug_legado": "caixadeferramentasdemecanico",
+      "imagem": "itens/surv/caixadeferramentasdemecanico.png",
+      "addons": [
+        {
+          "id": "item_caixadeferramenta_caixadeferramentasdemecanico_addon_panolimpo",
+          "nome_original": "Pano Limpo",
+          "slug_legado": "panolimpo",
+          "imagem": "itens/surv/complementos/panolimpo.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Pano Limpo"
+            },
+            "en": {
+              "nome": "Clean Rag"
+            },
+            "es": {
+              "nome": "Trapo Limpio"
+            }
+          }
+        },
+        {
+          "id": "item_caixadeferramenta_caixadeferramentasdemecanico_addon_instrucoes",
+          "nome_original": "Instruções",
+          "slug_legado": "instrucoes",
+          "imagem": "itens/surv/complementos/instrucoes.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Instruções"
+            },
+            "en": {
+              "nome": "Instructions"
+            },
+            "es": {
+              "nome": "Instrucciones"
+            }
+          }
+        },
+        {
+          "id": "item_caixadeferramenta_caixadeferramentasdemecanico_addon_sucata",
+          "nome_original": "Sucata",
+          "slug_legado": "sucata",
+          "imagem": "itens/surv/complementos/sucata.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Sucata"
+            },
+            "en": {
+              "nome": "Scraps"
+            },
+            "es": {
+              "nome": "Chatarra"
+            }
+          }
+        },
+        {
+          "id": "item_caixadeferramenta_caixadeferramentasdemecanico_addon_fiodecorte",
+          "nome_original": "Fio de Corte",
+          "slug_legado": "fiodecorte",
+          "imagem": "itens/surv/complementos/fiodecorte.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Fio de Corte"
+            },
+            "en": {
+              "nome": "Cutting Wire"
+            },
+            "es": {
+              "nome": "Alambre para cortar"
+            }
+          }
+        },
+        {
+          "id": "item_caixadeferramenta_caixadeferramentasdemecanico_addon_luvasdeprotecao",
+          "nome_original": "Luvas de Proteção",
+          "slug_legado": "luvasdeprotecao",
+          "imagem": "itens/surv/complementos/luvasdeprotecao.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Luvas de Proteção"
+            },
+            "en": {
+              "nome": "Protective Gloves"
+            },
+            "es": {
+              "nome": "Guantes protectores"
+            }
+          }
+        },
+        {
+          "id": "item_caixadeferramenta_caixadeferramentasdemecanico_addon_soquetemovel",
+          "nome_original": "Soquete Móvel",
+          "slug_legado": "soquetemovel",
+          "imagem": "itens/surv/complementos/soquetemovel.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Soquete Móvel"
+            },
+            "en": {
+              "nome": "Socket Swivels"
+            },
+            "es": {
+              "nome": "Llave articulada"
+            }
+          }
+        },
+        {
+          "id": "item_caixadeferramenta_caixadeferramentasdemecanico_addon_alicatedemola",
+          "nome_original": "Alicate de Mola",
+          "slug_legado": "alicatedemola",
+          "imagem": "itens/surv/complementos/alicatedemola.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Alicate de Mola"
+            },
+            "en": {
+              "nome": "Spring Clamp"
+            },
+            "es": {
+              "nome": "Alicates"
+            }
+          }
+        },
+        {
+          "id": "item_caixadeferramenta_caixadeferramentasdemecanico_addon_bobinadearame",
+          "nome_original": "Bobina de Arame",
+          "slug_legado": "bobinadearame",
+          "imagem": "itens/surv/complementos/bobinadearame.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Bobina de Arame"
+            },
+            "en": {
+              "nome": "Wire Spool"
+            },
+            "es": {
+              "nome": "Carrete de Alambre"
+            }
+          }
+        },
+        {
+          "id": "item_caixadeferramenta_caixadeferramentasdemecanico_addon_chaveinglesa",
+          "nome_original": "Chave Inglesa",
+          "slug_legado": "chaveinglesa",
+          "imagem": "itens/surv/complementos/chaveinglesa.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Chave Inglesa"
+            },
+            "en": {
+              "nome": "Grip Wrench"
+            },
+            "es": {
+              "nome": "Alicate de Presión"
+            }
+          }
+        },
+        {
+          "id": "item_caixadeferramenta_caixadeferramentasdemecanico_addon_serrote",
+          "nome_original": "Serrote",
+          "slug_legado": "serrote",
+          "imagem": "itens/surv/complementos/serrote.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Serrote"
+            },
+            "en": {
+              "nome": "Hacksaw"
+            },
+            "es": {
+              "nome": "Serrucho de Metal"
+            }
+          }
+        },
+        {
+          "id": "item_caixadeferramenta_caixadeferramentasdemecanico_addon_pecanovaemfolha",
+          "nome_original": "Peça Nova em Folha",
+          "slug_legado": "pecanovaemfolha",
+          "imagem": "itens/surv/complementos/pecanovaemfolha.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Peça Nova em Folha"
+            },
+            "en": {
+              "nome": "Brand New Part"
+            },
+            "es": {
+              "nome": "Recambio Nuevo"
+            }
+          }
+        }
       ]
     },
     {
       "nome": "Caixa de Ferramentas de Engenheiro",
       "nome_en": "Engineer's Toolbox",
-      "complementos": [
-        "Pano Limpo",
-        "Instruções",
-        "Sucata",
-        "Fio de Corte",
-        "Luvas de Proteção",
-        "Soquete Móvel",
-        "Alicate de Mola",
-        "Bobina de Arame",
-        "Chave Inglesa",
-        "Serrote",
-        "Peça Nova em Folha"
-      ],
-      "complementos_en": [
-        "Clean Rag",
-        "Instructions",
-        "Scraps",
-        "Cutting Wire",
-        "Protective Gloves",
-        "Socket Swivels",
-        "Spring Clamp",
-        "Wire Spool",
-        "Grip Wrench",
-        "Hacksaw",
-        "Brand New Part"
-      ],
       "nome_es": "Caja de herramientas de ingeniería",
-      "complementos_es": [
-        "Trapo Limpio",
-        "Instrucciones",
-        "Chatarra",
-        "Alambre para cortar",
-        "Guantes protectores",
-        "Llave articulada",
-        "Alicates",
-        "Carrete de Alambre",
-        "Alicate de Presión",
-        "Serrucho de Metal",
-        "Recambio Nuevo"
+      "id": "item_caixadeferramenta_caixadeferramentasdeengenheiro",
+      "slug_legado": "caixadeferramentasdeengenheiro",
+      "imagem": "itens/surv/caixadeferramentasdeengenheiro.png",
+      "addons": [
+        {
+          "id": "item_caixadeferramenta_caixadeferramentasdeengenheiro_addon_panolimpo",
+          "nome_original": "Pano Limpo",
+          "slug_legado": "panolimpo",
+          "imagem": "itens/surv/complementos/panolimpo.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Pano Limpo"
+            },
+            "en": {
+              "nome": "Clean Rag"
+            },
+            "es": {
+              "nome": "Trapo Limpio"
+            }
+          }
+        },
+        {
+          "id": "item_caixadeferramenta_caixadeferramentasdeengenheiro_addon_instrucoes",
+          "nome_original": "Instruções",
+          "slug_legado": "instrucoes",
+          "imagem": "itens/surv/complementos/instrucoes.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Instruções"
+            },
+            "en": {
+              "nome": "Instructions"
+            },
+            "es": {
+              "nome": "Instrucciones"
+            }
+          }
+        },
+        {
+          "id": "item_caixadeferramenta_caixadeferramentasdeengenheiro_addon_sucata",
+          "nome_original": "Sucata",
+          "slug_legado": "sucata",
+          "imagem": "itens/surv/complementos/sucata.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Sucata"
+            },
+            "en": {
+              "nome": "Scraps"
+            },
+            "es": {
+              "nome": "Chatarra"
+            }
+          }
+        },
+        {
+          "id": "item_caixadeferramenta_caixadeferramentasdeengenheiro_addon_fiodecorte",
+          "nome_original": "Fio de Corte",
+          "slug_legado": "fiodecorte",
+          "imagem": "itens/surv/complementos/fiodecorte.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Fio de Corte"
+            },
+            "en": {
+              "nome": "Cutting Wire"
+            },
+            "es": {
+              "nome": "Alambre para cortar"
+            }
+          }
+        },
+        {
+          "id": "item_caixadeferramenta_caixadeferramentasdeengenheiro_addon_luvasdeprotecao",
+          "nome_original": "Luvas de Proteção",
+          "slug_legado": "luvasdeprotecao",
+          "imagem": "itens/surv/complementos/luvasdeprotecao.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Luvas de Proteção"
+            },
+            "en": {
+              "nome": "Protective Gloves"
+            },
+            "es": {
+              "nome": "Guantes protectores"
+            }
+          }
+        },
+        {
+          "id": "item_caixadeferramenta_caixadeferramentasdeengenheiro_addon_soquetemovel",
+          "nome_original": "Soquete Móvel",
+          "slug_legado": "soquetemovel",
+          "imagem": "itens/surv/complementos/soquetemovel.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Soquete Móvel"
+            },
+            "en": {
+              "nome": "Socket Swivels"
+            },
+            "es": {
+              "nome": "Llave articulada"
+            }
+          }
+        },
+        {
+          "id": "item_caixadeferramenta_caixadeferramentasdeengenheiro_addon_alicatedemola",
+          "nome_original": "Alicate de Mola",
+          "slug_legado": "alicatedemola",
+          "imagem": "itens/surv/complementos/alicatedemola.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Alicate de Mola"
+            },
+            "en": {
+              "nome": "Spring Clamp"
+            },
+            "es": {
+              "nome": "Alicates"
+            }
+          }
+        },
+        {
+          "id": "item_caixadeferramenta_caixadeferramentasdeengenheiro_addon_bobinadearame",
+          "nome_original": "Bobina de Arame",
+          "slug_legado": "bobinadearame",
+          "imagem": "itens/surv/complementos/bobinadearame.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Bobina de Arame"
+            },
+            "en": {
+              "nome": "Wire Spool"
+            },
+            "es": {
+              "nome": "Carrete de Alambre"
+            }
+          }
+        },
+        {
+          "id": "item_caixadeferramenta_caixadeferramentasdeengenheiro_addon_chaveinglesa",
+          "nome_original": "Chave Inglesa",
+          "slug_legado": "chaveinglesa",
+          "imagem": "itens/surv/complementos/chaveinglesa.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Chave Inglesa"
+            },
+            "en": {
+              "nome": "Grip Wrench"
+            },
+            "es": {
+              "nome": "Alicate de Presión"
+            }
+          }
+        },
+        {
+          "id": "item_caixadeferramenta_caixadeferramentasdeengenheiro_addon_serrote",
+          "nome_original": "Serrote",
+          "slug_legado": "serrote",
+          "imagem": "itens/surv/complementos/serrote.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Serrote"
+            },
+            "en": {
+              "nome": "Hacksaw"
+            },
+            "es": {
+              "nome": "Serrucho de Metal"
+            }
+          }
+        },
+        {
+          "id": "item_caixadeferramenta_caixadeferramentasdeengenheiro_addon_pecanovaemfolha",
+          "nome_original": "Peça Nova em Folha",
+          "slug_legado": "pecanovaemfolha",
+          "imagem": "itens/surv/complementos/pecanovaemfolha.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Peça Nova em Folha"
+            },
+            "en": {
+              "nome": "Brand New Part"
+            },
+            "es": {
+              "nome": "Recambio Nuevo"
+            }
+          }
+        }
       ]
     },
     {
       "nome": "Caixa de Ferramentas do Alex",
       "nome_en": "Alex's Toolbox",
-      "complementos": [
-        "Pano Limpo",
-        "Instruções",
-        "Sucata",
-        "Fio de Corte",
-        "Luvas de Proteção",
-        "Soquete Móvel",
-        "Alicate de Mola",
-        "Bobina de Arame",
-        "Chave Inglesa",
-        "Serrote",
-        "Peça Nova em Folha"
-      ],
-      "complementos_en": [
-        "Clean Rag",
-        "Instructions",
-        "Scraps",
-        "Cutting Wire",
-        "Protective Gloves",
-        "Socket Swivels",
-        "Spring Clamp",
-        "Wire Spool",
-        "Grip Wrench",
-        "Hacksaw",
-        "Brand New Part"
-      ],
       "nome_es": "Caja de herramientas de Alex",
-      "complementos_es": [
-        "Trapo Limpio",
-        "Instrucciones",
-        "Chatarra",
-        "Alambre para cortar",
-        "Guantes protectores",
-        "Llave articulada",
-        "Alicates",
-        "Carrete de Alambre",
-        "Alicate de Presión",
-        "Serrucho de Metal",
-        "Recambio Nuevo"
+      "id": "item_caixadeferramenta_caixadeferramentasdoalex",
+      "slug_legado": "caixadeferramentasdoalex",
+      "imagem": "itens/surv/caixadeferramentasdoalex.png",
+      "addons": [
+        {
+          "id": "item_caixadeferramenta_caixadeferramentasdoalex_addon_panolimpo",
+          "nome_original": "Pano Limpo",
+          "slug_legado": "panolimpo",
+          "imagem": "itens/surv/complementos/panolimpo.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Pano Limpo"
+            },
+            "en": {
+              "nome": "Clean Rag"
+            },
+            "es": {
+              "nome": "Trapo Limpio"
+            }
+          }
+        },
+        {
+          "id": "item_caixadeferramenta_caixadeferramentasdoalex_addon_instrucoes",
+          "nome_original": "Instruções",
+          "slug_legado": "instrucoes",
+          "imagem": "itens/surv/complementos/instrucoes.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Instruções"
+            },
+            "en": {
+              "nome": "Instructions"
+            },
+            "es": {
+              "nome": "Instrucciones"
+            }
+          }
+        },
+        {
+          "id": "item_caixadeferramenta_caixadeferramentasdoalex_addon_sucata",
+          "nome_original": "Sucata",
+          "slug_legado": "sucata",
+          "imagem": "itens/surv/complementos/sucata.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Sucata"
+            },
+            "en": {
+              "nome": "Scraps"
+            },
+            "es": {
+              "nome": "Chatarra"
+            }
+          }
+        },
+        {
+          "id": "item_caixadeferramenta_caixadeferramentasdoalex_addon_fiodecorte",
+          "nome_original": "Fio de Corte",
+          "slug_legado": "fiodecorte",
+          "imagem": "itens/surv/complementos/fiodecorte.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Fio de Corte"
+            },
+            "en": {
+              "nome": "Cutting Wire"
+            },
+            "es": {
+              "nome": "Alambre para cortar"
+            }
+          }
+        },
+        {
+          "id": "item_caixadeferramenta_caixadeferramentasdoalex_addon_luvasdeprotecao",
+          "nome_original": "Luvas de Proteção",
+          "slug_legado": "luvasdeprotecao",
+          "imagem": "itens/surv/complementos/luvasdeprotecao.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Luvas de Proteção"
+            },
+            "en": {
+              "nome": "Protective Gloves"
+            },
+            "es": {
+              "nome": "Guantes protectores"
+            }
+          }
+        },
+        {
+          "id": "item_caixadeferramenta_caixadeferramentasdoalex_addon_soquetemovel",
+          "nome_original": "Soquete Móvel",
+          "slug_legado": "soquetemovel",
+          "imagem": "itens/surv/complementos/soquetemovel.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Soquete Móvel"
+            },
+            "en": {
+              "nome": "Socket Swivels"
+            },
+            "es": {
+              "nome": "Llave articulada"
+            }
+          }
+        },
+        {
+          "id": "item_caixadeferramenta_caixadeferramentasdoalex_addon_alicatedemola",
+          "nome_original": "Alicate de Mola",
+          "slug_legado": "alicatedemola",
+          "imagem": "itens/surv/complementos/alicatedemola.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Alicate de Mola"
+            },
+            "en": {
+              "nome": "Spring Clamp"
+            },
+            "es": {
+              "nome": "Alicates"
+            }
+          }
+        },
+        {
+          "id": "item_caixadeferramenta_caixadeferramentasdoalex_addon_bobinadearame",
+          "nome_original": "Bobina de Arame",
+          "slug_legado": "bobinadearame",
+          "imagem": "itens/surv/complementos/bobinadearame.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Bobina de Arame"
+            },
+            "en": {
+              "nome": "Wire Spool"
+            },
+            "es": {
+              "nome": "Carrete de Alambre"
+            }
+          }
+        },
+        {
+          "id": "item_caixadeferramenta_caixadeferramentasdoalex_addon_chaveinglesa",
+          "nome_original": "Chave Inglesa",
+          "slug_legado": "chaveinglesa",
+          "imagem": "itens/surv/complementos/chaveinglesa.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Chave Inglesa"
+            },
+            "en": {
+              "nome": "Grip Wrench"
+            },
+            "es": {
+              "nome": "Alicate de Presión"
+            }
+          }
+        },
+        {
+          "id": "item_caixadeferramenta_caixadeferramentasdoalex_addon_serrote",
+          "nome_original": "Serrote",
+          "slug_legado": "serrote",
+          "imagem": "itens/surv/complementos/serrote.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Serrote"
+            },
+            "en": {
+              "nome": "Hacksaw"
+            },
+            "es": {
+              "nome": "Serrucho de Metal"
+            }
+          }
+        },
+        {
+          "id": "item_caixadeferramenta_caixadeferramentasdoalex_addon_pecanovaemfolha",
+          "nome_original": "Peça Nova em Folha",
+          "slug_legado": "pecanovaemfolha",
+          "imagem": "itens/surv/complementos/pecanovaemfolha.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Peça Nova em Folha"
+            },
+            "en": {
+              "nome": "Brand New Part"
+            },
+            "es": {
+              "nome": "Recambio Nuevo"
+            }
+          }
+        }
       ]
     }
   ],
@@ -786,79 +3382,286 @@
     {
       "nome": "Frasco de Névoa de Aprendiz",
       "nome_en": "Apprentice's Fog Vial",
-      "complementos": [
-        "Pedra Vulcânica",
-        "Composto Reativo",
-        "Seiva Oleosa",
-        "Fórmula de Cogumelos",
-        "Extrato Potente"
-      ],
-      "complementos_en": [
-        "Volcanic Stone",
-        "Reactive Compound",
-        "Oily Sap",
-        "Mushroom Formula",
-        "Potent Extract"
-      ],
       "nome_es": "Frasco de niebla de aprendiz",
-      "complementos_es": [
-        "Piedra volcánica",
-        "Compuesto reactivo",
-        "Savia oleosa",
-        "Fórmula fúngica",
-        "Extracto potente"
+      "id": "item_frascodenevoa_frascodenevoadeaprendiz",
+      "slug_legado": "frascodenevoadeaprendiz",
+      "imagem": "itens/surv/frascodenevoadeaprendiz.png",
+      "addons": [
+        {
+          "id": "item_frascodenevoa_frascodenevoadeaprendiz_addon_pedravulcanica",
+          "nome_original": "Pedra Vulcânica",
+          "slug_legado": "pedravulcanica",
+          "imagem": "itens/surv/complementos/pedravulcanica.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Pedra Vulcânica"
+            },
+            "en": {
+              "nome": "Volcanic Stone"
+            },
+            "es": {
+              "nome": "Piedra volcánica"
+            }
+          }
+        },
+        {
+          "id": "item_frascodenevoa_frascodenevoadeaprendiz_addon_compostoreativo",
+          "nome_original": "Composto Reativo",
+          "slug_legado": "compostoreativo",
+          "imagem": "itens/surv/complementos/compostoreativo.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Composto Reativo"
+            },
+            "en": {
+              "nome": "Reactive Compound"
+            },
+            "es": {
+              "nome": "Compuesto reactivo"
+            }
+          }
+        },
+        {
+          "id": "item_frascodenevoa_frascodenevoadeaprendiz_addon_seivaoleosa",
+          "nome_original": "Seiva Oleosa",
+          "slug_legado": "seivaoleosa",
+          "imagem": "itens/surv/complementos/seivaoleosa.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Seiva Oleosa"
+            },
+            "en": {
+              "nome": "Oily Sap"
+            },
+            "es": {
+              "nome": "Savia oleosa"
+            }
+          }
+        },
+        {
+          "id": "item_frascodenevoa_frascodenevoadeaprendiz_addon_formuladecogumelos",
+          "nome_original": "Fórmula de Cogumelos",
+          "slug_legado": "formuladecogumelos",
+          "imagem": "itens/surv/complementos/formuladecogumelos.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Fórmula de Cogumelos"
+            },
+            "en": {
+              "nome": "Mushroom Formula"
+            },
+            "es": {
+              "nome": "Fórmula fúngica"
+            }
+          }
+        },
+        {
+          "id": "item_frascodenevoa_frascodenevoadeaprendiz_addon_extratopotente",
+          "nome_original": "Extrato Potente",
+          "slug_legado": "extratopotente",
+          "imagem": "itens/surv/complementos/extratopotente.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Extrato Potente"
+            },
+            "en": {
+              "nome": "Potent Extract"
+            },
+            "es": {
+              "nome": "Extracto potente"
+            }
+          }
+        }
       ]
     },
     {
       "nome": "Frasco de Névoa de Artesão",
       "nome_en": "Artisan's Fog Vial",
-      "complementos": [
-        "Pedra Vulcânica",
-        "Composto Reativo",
-        "Seiva Oleosa",
-        "Fórmula de Cogumelos",
-        "Extrato Potente"
-      ],
-      "complementos_en": [
-        "Volcanic Stone",
-        "Reactive Compound",
-        "Oily Sap",
-        "Mushroom Formula",
-        "Potent Extract"
-      ],
       "nome_es": "Frasco de niebla de artesano",
-      "complementos_es": [
-        "Piedra volcánica",
-        "Compuesto reactivo",
-        "Savia oleosa",
-        "Fórmula fúngica",
-        "Extracto potente"
+      "id": "item_frascodenevoa_frascodenevoadeartesao",
+      "slug_legado": "frascodenevoadeartesao",
+      "imagem": "itens/surv/frascodenevoadeartesao.png",
+      "addons": [
+        {
+          "id": "item_frascodenevoa_frascodenevoadeartesao_addon_pedravulcanica",
+          "nome_original": "Pedra Vulcânica",
+          "slug_legado": "pedravulcanica",
+          "imagem": "itens/surv/complementos/pedravulcanica.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Pedra Vulcânica"
+            },
+            "en": {
+              "nome": "Volcanic Stone"
+            },
+            "es": {
+              "nome": "Piedra volcánica"
+            }
+          }
+        },
+        {
+          "id": "item_frascodenevoa_frascodenevoadeartesao_addon_compostoreativo",
+          "nome_original": "Composto Reativo",
+          "slug_legado": "compostoreativo",
+          "imagem": "itens/surv/complementos/compostoreativo.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Composto Reativo"
+            },
+            "en": {
+              "nome": "Reactive Compound"
+            },
+            "es": {
+              "nome": "Compuesto reactivo"
+            }
+          }
+        },
+        {
+          "id": "item_frascodenevoa_frascodenevoadeartesao_addon_seivaoleosa",
+          "nome_original": "Seiva Oleosa",
+          "slug_legado": "seivaoleosa",
+          "imagem": "itens/surv/complementos/seivaoleosa.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Seiva Oleosa"
+            },
+            "en": {
+              "nome": "Oily Sap"
+            },
+            "es": {
+              "nome": "Savia oleosa"
+            }
+          }
+        },
+        {
+          "id": "item_frascodenevoa_frascodenevoadeartesao_addon_formuladecogumelos",
+          "nome_original": "Fórmula de Cogumelos",
+          "slug_legado": "formuladecogumelos",
+          "imagem": "itens/surv/complementos/formuladecogumelos.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Fórmula de Cogumelos"
+            },
+            "en": {
+              "nome": "Mushroom Formula"
+            },
+            "es": {
+              "nome": "Fórmula fúngica"
+            }
+          }
+        },
+        {
+          "id": "item_frascodenevoa_frascodenevoadeartesao_addon_extratopotente",
+          "nome_original": "Extrato Potente",
+          "slug_legado": "extratopotente",
+          "imagem": "itens/surv/complementos/extratopotente.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Extrato Potente"
+            },
+            "en": {
+              "nome": "Potent Extract"
+            },
+            "es": {
+              "nome": "Extracto potente"
+            }
+          }
+        }
       ]
     },
     {
       "nome": "Frasco de Névoa de Vigo",
       "nome_en": "Vigo's Fog Vial",
-      "complementos": [
-        "Pedra Vulcânica",
-        "Composto Reativo",
-        "Seiva Oleosa",
-        "Fórmula de Cogumelos",
-        "Extrato Potente"
-      ],
-      "complementos_en": [
-        "Volcanic Stone",
-        "Reactive Compound",
-        "Oily Sap",
-        "Mushroom Formula",
-        "Potent Extract"
-      ],
       "nome_es": "Frasco de niebla de Vigo",
-      "complementos_es": [
-        "Piedra volcánica",
-        "Compuesto reactivo",
-        "Savia oleosa",
-        "Fórmula fúngica",
-        "Extracto potente"
+      "id": "item_frascodenevoa_frascodenevoadevigo",
+      "slug_legado": "frascodenevoadevigo",
+      "imagem": "itens/surv/frascodenevoadevigo.png",
+      "addons": [
+        {
+          "id": "item_frascodenevoa_frascodenevoadevigo_addon_pedravulcanica",
+          "nome_original": "Pedra Vulcânica",
+          "slug_legado": "pedravulcanica",
+          "imagem": "itens/surv/complementos/pedravulcanica.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Pedra Vulcânica"
+            },
+            "en": {
+              "nome": "Volcanic Stone"
+            },
+            "es": {
+              "nome": "Piedra volcánica"
+            }
+          }
+        },
+        {
+          "id": "item_frascodenevoa_frascodenevoadevigo_addon_compostoreativo",
+          "nome_original": "Composto Reativo",
+          "slug_legado": "compostoreativo",
+          "imagem": "itens/surv/complementos/compostoreativo.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Composto Reativo"
+            },
+            "en": {
+              "nome": "Reactive Compound"
+            },
+            "es": {
+              "nome": "Compuesto reactivo"
+            }
+          }
+        },
+        {
+          "id": "item_frascodenevoa_frascodenevoadevigo_addon_seivaoleosa",
+          "nome_original": "Seiva Oleosa",
+          "slug_legado": "seivaoleosa",
+          "imagem": "itens/surv/complementos/seivaoleosa.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Seiva Oleosa"
+            },
+            "en": {
+              "nome": "Oily Sap"
+            },
+            "es": {
+              "nome": "Savia oleosa"
+            }
+          }
+        },
+        {
+          "id": "item_frascodenevoa_frascodenevoadevigo_addon_formuladecogumelos",
+          "nome_original": "Fórmula de Cogumelos",
+          "slug_legado": "formuladecogumelos",
+          "imagem": "itens/surv/complementos/formuladecogumelos.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Fórmula de Cogumelos"
+            },
+            "en": {
+              "nome": "Mushroom Formula"
+            },
+            "es": {
+              "nome": "Fórmula fúngica"
+            }
+          }
+        },
+        {
+          "id": "item_frascodenevoa_frascodenevoadevigo_addon_extratopotente",
+          "nome_original": "Extrato Potente",
+          "slug_legado": "extratopotente",
+          "imagem": "itens/surv/complementos/extratopotente.png",
+          "traducoes": {
+            "pt-BR": {
+              "nome": "Extrato Potente"
+            },
+            "en": {
+              "nome": "Potent Extract"
+            },
+            "es": {
+              "nome": "Extracto potente"
+            }
+          }
+        }
       ]
     }
   ]

@@ -12,7 +12,11 @@
         "item"
       ],
       "perk_name_es": "As en la manga",
-      "descricao_es": "Cuando saquees un objeto de un cofre:\n- Tendrá un accesorio visceral o de rareza inferior.\n- Un 50/75/100 % de probabilidad de que haya un accesorio poco común o de rareza inferior.\n\nCuando escapes, conservarás tus accesorios."
+      "descricao_es": "Cuando saquees un objeto de un cofre:\n- Tendrá un accesorio visceral o de rareza inferior.\n- Un 50/75/100 % de probabilidad de que haya un accesorio poco común o de rareza inferior.\n\nCuando escapes, conservarás tus accesorios.",
+      "id": "surv_asnamanga",
+      "imagem": "surv/iconperks-asnamanga.png",
+      "character_id": "acevisconti",
+      "character_imagem": "personagens/ace-visconti.png"
     },
     {
       "perk_name": "Adrenalina",
@@ -29,7 +33,11 @@
         "velocidade"
       ],
       "perk_name_es": "Adrenalina",
-      "descricao_es": "Cuando se completen todos los generadores, si estás herido o te han derribado, te curarás al instante. A continuación, ignorando Agotamiento:\n- Obtendrás un 50 % de Celeridad durante 4 segundos.\n- Sufrirás Agotamiento durante 60/50/40 segundos."
+      "descricao_es": "Cuando se completen todos los generadores, si estás herido o te han derribado, te curarás al instante. A continuación, ignorando Agotamiento:\n- Obtendrás un 50 % de Celeridad durante 4 segundos.\n- Sufrirás Agotamiento durante 60/50/40 segundos.",
+      "id": "surv_adrenalina",
+      "imagem": "surv/iconperks-adrenalina.png",
+      "character_id": "megthomas",
+      "character_imagem": "personagens/meg-thomas.png"
     },
     {
       "perk_name": "Cuidados",
@@ -44,7 +52,11 @@
         "gancho"
       ],
       "perk_name_es": "Postratamiento",
-      "descricao_es": "Hasta 1/2/3 supervivientes y tú veréis las auras de otros cada vez que:\n- Los desenganches o te desenganchen.\n- Termines de curarles o terminen de curarte.\n\nEsto efecto dura hasta que te cuelguen."
+      "descricao_es": "Hasta 1/2/3 supervivientes y tú veréis las auras de otros cada vez que:\n- Los desenganches o te desenganchen.\n- Termines de curarles o terminen de curarte.\n\nEsto efecto dura hasta que te cuelguen.",
+      "id": "surv_cuidados",
+      "imagem": "surv/iconperks-cuidados.png",
+      "character_id": "jeffjohansen",
+      "character_imagem": "personagens/jeff-johansen.png"
     },
     {
       "perk_name": "Alerta",
@@ -57,7 +69,11 @@
         "aura"
       ],
       "perk_name_es": "Alerta",
-      "descricao_es": "Cada vez que el asesino dañe un generador o rompa un palé o muro destruible:\n- Oirás un sonido.\n- Verás su aura durante 3/4/5 segundos."
+      "descricao_es": "Cada vez que el asesino dañe un generador o rompa un palé o muro destruible:\n- Oirás un sonido.\n- Verás su aura durante 3/4/5 segundos.",
+      "id": "surv_alerta",
+      "imagem": "surv/iconperks-alerta.png",
+      "character_id": "fengmin",
+      "character_imagem": "personagens/feng-min.png"
     },
     {
       "perk_name": "Custe o que Custar",
@@ -71,7 +87,11 @@
         "barricada"
       ],
       "perk_name_es": "Cueste lo que cueste",
-      "descricao_es": "Cuando estés cerca de un palé derribado, usa botón de habilidad activa 1 durante 5/4/3 segundos para reiniciarlo.\n\nVes las auras de los palés derribados."
+      "descricao_es": "Cuando estés cerca de un palé derribado, usa botón de habilidad activa 1 durante 5/4/3 segundos para reiniciarlo.\n\nVes las auras de los palés derribados.",
+      "id": "surv_custeoquecustar",
+      "imagem": "surv/iconperks-custeoquecustar.png",
+      "character_id": "yuikimura",
+      "character_imagem": "personagens/yui-kimura.png"
     },
     {
       "perk_name": "Avaliação",
@@ -85,7 +105,11 @@
         "item"
       ],
       "perk_name_es": "Evaluación",
-      "descricao_es": "Posees una capacidad de observación superior a la media.\n\nComienzas la partida con 4 distintivos. Si ya se ha abierto un cofre, puedes gastar un distintivo para buscar un objeto en él. Solo puedes rebuscar dos veces por cofre.\n\nLa velocidad a la que rebuscas en los cofres aumenta un 40/60/80 %."
+      "descricao_es": "Posees una capacidad de observación superior a la media.\n\nComienzas la partida con 4 distintivos. Si ya se ha abierto un cofre, puedes gastar un distintivo para buscar un objeto en él. Solo puedes rebuscar dos veces por cofre.\n\nLa velocidad a la que rebuscas en los cofres aumenta un 40/60/80 %.",
+      "id": "surv_avaliacao",
+      "imagem": "surv/iconperks-avaliacao.png",
+      "character_id": "elodierakoto",
+      "character_imagem": "personagens/élodie-rakoto.png"
     },
     {
       "perk_name": "Autodidata",
@@ -98,7 +122,11 @@
         "cura"
       ],
       "perk_name_es": "Autodidacta",
-      "descricao_es": "Empiezas la partida con 0 distintivos, hasta un máximo de 3/4/5, y tus pruebas de habilidad curativas básicas superadas otorgan un 15 % menos de progreso.\n\nAl curar sin un botiquín:\n- Cuando superes una prueba de habilidad básica, obtendrás 1 distintivo.\n- Cuando superes una prueba de habilidad básica, por cada distintivo, obtendrás un 15 % más de progreso.\n- No podrás lograr pruebas de habilidad básicas excelentes."
+      "descricao_es": "Empiezas la partida con 0 distintivos, hasta un máximo de 3/4/5, y tus pruebas de habilidad curativas básicas superadas otorgan un 15 % menos de progreso.\n\nAl curar sin un botiquín:\n- Cuando superes una prueba de habilidad básica, obtendrás 1 distintivo.\n- Cuando superes una prueba de habilidad básica, por cada distintivo, obtendrás un 15 % más de progreso.\n- No podrás lograr pruebas de habilidad básicas excelentes.",
+      "id": "surv_autodidata",
+      "imagem": "surv/iconperks-autodidata.png",
+      "character_id": "adamfrancis",
+      "character_imagem": "personagens/adam-francis.png"
     },
     {
       "perk_name": "Babá",
@@ -116,7 +144,11 @@
         "rastro"
       ],
       "perk_name_es": "Canguro",
-      "descricao_es": "Cuando descuelgas a un superviviente, no deja marcas de arañazos ni charcos de sangre y obtiene un 10 % de Celeridad durante 30 segundos.\n\nVes el aura del asesino durante 8 segundos.\n\nCeleridad aumenta la velocidad de movimiento del superviviente."
+      "descricao_es": "Cuando descuelgas a un superviviente, no deja marcas de arañazos ni charcos de sangre y obtiene un 10 % de Celeridad durante 30 segundos.\n\nVes el aura del asesino durante 8 segundos.\n\nCeleridad aumenta la velocidad de movimiento del superviviente.",
+      "id": "surv_baba",
+      "imagem": "surv/iconperks-baba.png",
+      "character_id": "steveharrington",
+      "character_imagem": "personagens/steve-harrington.png"
     },
     {
       "perk_name": "Queda Equilibrada",
@@ -132,7 +164,11 @@
         "queda"
       ],
       "perk_name_es": "Caída equilibrada",
-      "descricao_es": "Cuando saltes desde al menos 1.25 metros:\n- Obtendrás un 50 % de Celeridad durante 3 segundos.\n- Sufrirás Agotamiento durante 60/50/40 segundos.\n- Tu tambaleo durará un 75 % menos.\n- Tus gruñidos al caer serán un 100 % más silenciosos."
+      "descricao_es": "Cuando saltes desde al menos 1.25 metros:\n- Obtendrás un 50 % de Celeridad durante 3 segundos.\n- Sufrirás Agotamiento durante 60/50/40 segundos.\n- Tu tambaleo durará un 75 % menos.\n- Tus gruñidos al caer serán un 100 % más silenciosos.",
+      "id": "surv_quedaequilibrada",
+      "imagem": "surv/iconperks-quedaequilibrada.png",
+      "character_id": "neakarlsson",
+      "character_imagem": "personagens/nea-karlsson.png"
     },
     {
       "perk_name": "Melhor Juntos",
@@ -146,7 +182,11 @@
         "gerador"
       ],
       "perk_name_es": "Mejor juntos",
-      "descricao_es": "Mientras estás reparando un generador:\n- Otros supervivientes verán el aura de ese generador.\n- Cada vez que el asesino derribe a un superviviente, verás las auras de todos los supervivientes durante 30 segundos."
+      "descricao_es": "Mientras estás reparando un generador:\n- Otros supervivientes verán el aura de ese generador.\n- Cada vez que el asesino derribe a un superviviente, verás las auras de todos los supervivientes durante 30 segundos.",
+      "id": "surv_melhorjuntos",
+      "imagem": "surv/iconperks-melhorjuntos.png",
+      "character_id": "nancywheeler",
+      "character_imagem": "personagens/nancy-wheeler.png"
     },
     {
       "perk_name": "Pacto de Sangue",
@@ -163,7 +203,11 @@
         "velocidade"
       ],
       "perk_name_es": "Pacto de sangre",
-      "descricao_es": "Cuando no seas la obsesión:\n- Mientras la obsesión o tú estéis heridos, veréis vuestras auras.\n- Cuando termines de curar a la obsesión o cuando esta termine de curarte a ti, si estáis en un radio de 16 metros el uno del otro, obtendréis un 5/6/7 % de Celeridad.\n\nMientras seas la obsesión, si te cuelgan, otro superviviente se convertirá en la obsesión.\n\nCuando comienza la partida, es menos probable que seas la obsesión."
+      "descricao_es": "Cuando no seas la obsesión:\n- Mientras la obsesión o tú estéis heridos, veréis vuestras auras.\n- Cuando termines de curar a la obsesión o cuando esta termine de curarte a ti, si estáis en un radio de 16 metros el uno del otro, obtendréis un 5/6/7 % de Celeridad.\n\nMientras seas la obsesión, si te cuelgan, otro superviviente se convertirá en la obsesión.\n\nCuando comienza la partida, es menos probable que seas la obsesión.",
+      "id": "surv_pactodesangue",
+      "imagem": "surv/iconperks-pactodesangue.png",
+      "character_id": "cherylmason",
+      "character_imagem": "personagens/cheryl-mason.png"
     },
     {
       "perk_name": "Superação",
@@ -178,7 +222,11 @@
         "queda"
       ],
       "perk_name_es": "Arrebato",
-      "descricao_es": "Mientras te cargue el asesino:\n- Cuando el asesino caiga desde al menos 1.25 metros, obtendrás un 33 % de tu progreso de forcejeo actual.\n- Tu forcejeo será un 60/70/80 % más fuerte.\n- En un radio de 16 metros, el asesino no verá las auras de los ganchos."
+      "descricao_es": "Mientras te cargue el asesino:\n- Cuando el asesino caiga desde al menos 1.25 metros, obtendrás un 33 % de tu progreso de forcejeo actual.\n- Tu forcejeo será un 60/70/80 % más fuerte.\n- En un radio de 16 metros, el asesino no verá las auras de los ganchos.",
+      "id": "surv_superacao",
+      "imagem": "surv/iconperks-superacao.png",
+      "character_id": "katedenson",
+      "character_imagem": "personagens/kate-denson.png"
     },
     {
       "perk_name": "Vínculo",
@@ -191,7 +239,11 @@
         "aura"
       ],
       "perk_name_es": "Vínculo",
-      "descricao_es": "En un radio de 20/28/36 metros, verás las auras de otros supervivientes."
+      "descricao_es": "En un radio de 20/28/36 metros, verás las auras de otros supervivientes.",
+      "id": "surv_vinculo",
+      "imagem": "surv/iconperks-vinculo.png",
+      "character_id": "dwightfairfield",
+      "character_imagem": "personagens/dwight-fairfield.png"
     },
     {
       "perk_name": "Tempo Precioso",
@@ -207,7 +259,11 @@
         "velocidade"
       ],
       "perk_name_es": "Tiempo prestado",
-      "descricao_es": "Cada vez que desenganches a un superviviente, este:\n- Mantendrá Resistencia por desenganche durante 6/8/10 segundos más.\n- Mantendrá Celeridad por desenganche durante 10 segundos más."
+      "descricao_es": "Cada vez que desenganches a un superviviente, este:\n- Mantendrá Resistencia por desenganche durante 6/8/10 segundos más.\n- Mantendrá Celeridad por desenganche durante 10 segundos más.",
+      "id": "surv_tempoprecioso",
+      "imagem": "surv/iconperks-tempoprecioso.png",
+      "character_id": "willianbilloverbeck",
+      "character_imagem": "personagens/willian-'bill'-overbeck.png"
     },
     {
       "perk_name": "Conhecimento Botânico",
@@ -220,7 +276,11 @@
         "cura"
       ],
       "perk_name_es": "Conocimientos de botánica",
-      "descricao_es": "Te curas un 30/40/50 % más rápido."
+      "descricao_es": "Te curas un 30/40/50 % más rápido.",
+      "id": "surv_conhecimentobotanico",
+      "imagem": "surv/iconperks-conhecimentobotanico.png",
+      "character_id": "claudettemorel",
+      "character_imagem": "personagens/claudette-morel.png"
     },
     {
       "perk_name": "Quebrar",
@@ -235,7 +295,11 @@
         "sabotagem"
       ],
       "perk_name_es": "Ruptura",
-      "descricao_es": "Cuando te desenganchen:\n- El gancho se romperá y volverá a repararse tras 180 segundos.\n- Verás el aura del asesino durante 4/5/6 segundos."
+      "descricao_es": "Cuando te desenganchen:\n- El gancho se romperá y volverá a repararse tras 180 segundos.\n- Verás el aura del asesino durante 4/5/6 segundos.",
+      "id": "surv_quebrar",
+      "imagem": "surv/iconperks-quebrar.png",
+      "character_id": "jeffjohansen",
+      "character_imagem": "personagens/jeff-johansen.png"
     },
     {
       "perk_name": "Fuga",
@@ -251,7 +315,11 @@
         "resgate"
       ],
       "perk_name_es": "Fuga",
-      "descricao_es": "Cuando estés en un radio de 5 metros de un superviviente cargado:\n- Obtendrás un 6/8/10 % de Celeridad.\n- El superviviente cargado forcejeará un 25 % más rápido."
+      "descricao_es": "Cuando estés en un radio de 5 metros de un superviviente cargado:\n- Obtendrás un 6/8/10 % de Celeridad.\n- El superviviente cargado forcejeará un 25 % más rápido.",
+      "id": "surv_fuga",
+      "imagem": "surv/iconperks-fuga.png",
+      "character_id": "yuikimura",
+      "character_imagem": "personagens/yui-kimura.png"
     },
     {
       "perk_name": "Apertando os Cintos",
@@ -268,7 +336,11 @@
         "morrendo"
       ],
       "perk_name_es": "Sujétate",
-      "descricao_es": "Al curar a un superviviente derribado, los dos veréis el aura del asesino.\n\nTras curar a un superviviente derribado o hacer que se recupere por completo:\n- El superviviente obtendrá un 50 % de Celeridad durante 3/4/5 segundos.\n- El superviviente no dejará marcas de arañazos durante 3/4/5 segundos."
+      "descricao_es": "Al curar a un superviviente derribado, los dos veréis el aura del asesino.\n\nTras curar a un superviviente derribado o hacer que se recupere por completo:\n- El superviviente obtendrá un 50 % de Celeridad durante 3/4/5 segundos.\n- El superviviente no dejará marcas de arañazos durante 3/4/5 segundos.",
+      "id": "surv_apertandooscintos",
+      "imagem": "surv/iconperks-apertandooscintos.png",
+      "character_id": "ashwilliams",
+      "character_imagem": "personagens/ash-williams.png"
     },
     {
       "perk_name": "Construído para Durar",
@@ -282,7 +354,11 @@
         "item"
       ],
       "perk_name_es": "Construcción duradera",
-      "descricao_es": "Al llevar un objeto agotado, tras esconderte en una taquilla durante 14/12/10 segundos, se recargará un 99 %.\n\nCada vez que recargues un objeto de este modo, recargará un 33 % menos de cargas."
+      "descricao_es": "Al llevar un objeto agotado, tras esconderte en una taquilla durante 14/12/10 segundos, se recargará un 99 %.\n\nCada vez que recargues un objeto de este modo, recargará un 33 % menos de cargas.",
+      "id": "surv_construidoparadurar",
+      "imagem": "surv/iconperks-construidoparadurar.png",
+      "character_id": "felixrichter",
+      "character_imagem": "personagens/felix-richter.png"
     },
     {
       "perk_name": "Espírito Calmo",
@@ -297,7 +373,11 @@
         "furtividade"
       ],
       "perk_name_es": "Espíritu calmado",
-      "descricao_es": "No asustas a los cuervos ni gritas.\n\nDesbloqueas cofres y bendices y purificas tótems sin hacer ruido un 8/9/10 % más rápido."
+      "descricao_es": "No asustas a los cuervos ni gritas.\n\nDesbloqueas cofres y bendices y purificas tótems sin hacer ruido un 8/9/10 % más rápido.",
+      "id": "surv_espiritocalmo",
+      "imagem": "surv/iconperks-espiritocalmo.png",
+      "character_id": "jakepark",
+      "character_imagem": "personagens/jake-park.png"
     },
     {
       "perk_name": "Camaradagem",
@@ -310,7 +390,11 @@
         "gancho"
       ],
       "perk_name_es": "Camaradería",
-      "descricao_es": "Mientras forcejees en el gancho y otro superviviente esté en un radio de 16 metros, el tiempo se detendrá durante 34 segundos."
+      "descricao_es": "Mientras forcejees en el gancho y otro superviviente esté en un radio de 16 metros, el tiempo se detendrá durante 34 segundos.",
+      "id": "surv_camaradagem",
+      "imagem": "surv/iconperks-camaradagem.png",
+      "character_id": "steveharrington",
+      "character_imagem": "personagens/steve-harrington.png"
     },
     {
       "perk_name": "Dance Comigo",
@@ -326,7 +410,11 @@
         "rastro"
       ],
       "perk_name_es": "Baila conmigo",
-      "descricao_es": "Cuando salgas rápidamente de una taquilla o realices un salto mediano o rápido, no dejarás marcas de arañazos durante 5 segundos. Tiempo de recarga: 25/20/15 segundos."
+      "descricao_es": "Cuando salgas rápidamente de una taquilla o realices un salto mediano o rápido, no dejarás marcas de arañazos durante 5 segundos. Tiempo de recarga: 25/20/15 segundos.",
+      "id": "surv_dancecomigo",
+      "imagem": "surv/iconperks-dancecomigo.png",
+      "character_id": "katedenson",
+      "character_imagem": "personagens/kate-denson.png"
     },
     {
       "perk_name": "Sentido Obscuro",
@@ -342,7 +430,10 @@
         "janela"
       ],
       "perk_name_es": "Percepción oscura",
-      "descricao_es": "Cuando comienza la partida y después de que se complete un generador, obtienes 1 distintivo, hasta un máximo de 5.\nCuando el asesino esté en un radio de 20 metros de ti, gasta 1 distintivo. A continuación, durante los próximos 13/14/15 segundos:\n- Verás las auras de palés y ventanas en un radio de 32 metros.\n- Verás las auras de otros supervivientes.\n- Verás el aura del asesino."
+      "descricao_es": "Cuando comienza la partida y después de que se complete un generador, obtienes 1 distintivo, hasta un máximo de 5.\nCuando el asesino esté en un radio de 20 metros de ti, gasta 1 distintivo. A continuación, durante los próximos 13/14/15 segundos:\n- Verás las auras de palés y ventanas en un radio de 32 metros.\n- Verás las auras de otros supervivientes.\n- Verás el aura del asesino.",
+      "id": "surv_sentidoobscuro",
+      "imagem": "surv/iconperks-sentidoobscuro.png",
+      "character_id": "geral"
     },
     {
       "perk_name": "Duro na Queda",
@@ -357,7 +448,11 @@
         "gancho"
       ],
       "perk_name_es": "Fajador",
-      "descricao_es": "Cuando te desenganchen, mientras estés herido y corriendo, usa botón de habilidad activa 1:\n- Obtendrás Resistencia durante 0.5 segundos.\n- Sufrirás Agotamiento durante 60/50/40 segundos."
+      "descricao_es": "Cuando te desenganchen, mientras estés herido y corriendo, usa botón de habilidad activa 1:\n- Obtendrás Resistencia durante 0.5 segundos.\n- Sufrirás Agotamiento durante 60/50/40 segundos.",
+      "id": "surv_duronaqueda",
+      "imagem": "surv/iconperks-duronaqueda.png",
+      "character_id": "davidking",
+      "character_imagem": "personagens/david-king.png"
     },
     {
       "perk_name": "Artimanha",
@@ -374,7 +469,11 @@
         "rastro"
       ],
       "perk_name_es": "Engaño",
-      "descricao_es": "Tu estilo de vida aventurero trae consigo momentos donde deberás sacar tu lado más astuto.\n\nSi interactúas con una taquilla al esprintar, se activará una notificación de ruido intenso en tu ubicación y no dejarás marcas de arañazos durante los próximos 5 segundos.\n\nYa no podrás entrar en las taquillas al esprintar y mientras la habilidad esté activa.\n\nEngaño solo puede activarse una vez cada 25/20/15 segundos."
+      "descricao_es": "Tu estilo de vida aventurero trae consigo momentos donde deberás sacar tu lado más astuto.\n\nSi interactúas con una taquilla al esprintar, se activará una notificación de ruido intenso en tu ubicación y no dejarás marcas de arañazos durante los próximos 5 segundos.\n\nYa no podrás entrar en las taquillas al esprintar y mientras la habilidad esté activa.\n\nEngaño solo puede activarse una vez cada 25/20/15 segundos.",
+      "id": "surv_artimanha",
+      "imagem": "surv/iconperks-artimanha.png",
+      "character_id": "elodierakoto",
+      "character_imagem": "personagens/élodie-rakoto.png"
     },
     {
       "perk_name": "Ataque Decisivo",
@@ -390,7 +489,11 @@
         "obsessão"
       ],
       "perk_name_es": "Golpe decisivo",
-      "descricao_es": "Hasta que se completen todos los generadores, cuando te desenganchen, durante los próximos 40/50/60 segundos, cuando el asesino te recoja, una vez por partida, supera una prueba de habilidad especial para:\n- Aturdir al asesino durante 4 segundos.\n- Convertirte en la obsesión.\n\nEsto se desactiva con acciones llamativas. Cuando comienza la partida, es más probable que seas la obsesión."
+      "descricao_es": "Hasta que se completen todos los generadores, cuando te desenganchen, durante los próximos 40/50/60 segundos, cuando el asesino te recoja, una vez por partida, supera una prueba de habilidad especial para:\n- Aturdir al asesino durante 4 segundos.\n- Convertirte en la obsesión.\n\nEsto se desactiva con acciones llamativas. Cuando comienza la partida, es más probable que seas la obsesión.",
+      "id": "surv_ataquedecisivo",
+      "imagem": "surv/iconperks-ataquedecisivo.png",
+      "character_id": "lauriestrode",
+      "character_imagem": "personagens/laurie-strode.png"
     },
     {
       "perk_name": "Déjà Vu",
@@ -405,7 +508,10 @@
         "reparo"
       ],
       "perk_name_es": "Déjà vu",
-      "descricao_es": "Ves las auras de los 3 generadores más cercanos entre sí y los reparas un 4/5/6 % más rápido."
+      "descricao_es": "Ves las auras de los 3 generadores más cercanos entre sí y los reparas un 4/5/6 % más rápido.",
+      "id": "surv_dejavu",
+      "imagem": "surv/iconperks-dejavu.png",
+      "character_id": "geral"
     },
     {
       "perk_name": "Libertação",
@@ -420,7 +526,11 @@
         "resgate"
       ],
       "perk_name_es": "Liberación",
-      "descricao_es": "Una vez por partida, cuando desenganches a otro superviviente de forma segura, podrás desengancharte por tus propios medios. Cuando te desenganches de este modo, sufrirás Desesperanza durante 160/140/120 segundos."
+      "descricao_es": "Una vez por partida, cuando desenganches a otro superviviente de forma segura, podrás desengancharte por tus propios medios. Cuando te desenganches de este modo, sufrirás Desesperanza durante 160/140/120 segundos.",
+      "id": "surv_libertacao",
+      "imagem": "surv/iconperks-libertacao.png",
+      "character_id": "adamfrancis",
+      "character_imagem": "personagens/adam-francis.png"
     },
     {
       "perk_name": "Medidas Desesperadas",
@@ -435,7 +545,11 @@
         "resgate"
       ],
       "perk_name_es": "Medidas desesperadas",
-      "descricao_es": "Por cada superviviente herido, derribado o colgado:\n- Curarás un 16/18/20 % más rápido.\n- Desengancharás un 16/18/20 % más rápido."
+      "descricao_es": "Por cada superviviente herido, derribado o colgado:\n- Curarás un 16/18/20 % más rápido.\n- Desengancharás un 16/18/20 % más rápido.",
+      "id": "surv_medidasdesesperadas",
+      "imagem": "surv/iconperks-medidasdesesperadas.png",
+      "character_id": "felixrichter",
+      "character_imagem": "personagens/felix-richter.png"
     },
     {
       "perk_name": "Intuição de Detetive",
@@ -451,7 +565,11 @@
         "baú"
       ],
       "perk_name_es": "Corazonada",
-      "descricao_es": "Cuando se complete un generador, durante 20 segundos, en un radio de 32/48/64 metros:\n- Verás las auras de cofres.\n- Verás las auras de generadores.\n- Verás las auras de tótems."
+      "descricao_es": "Cuando se complete un generador, durante 20 segundos, en un radio de 32/48/64 metros:\n- Verás las auras de cofres.\n- Verás las auras de generadores.\n- Verás las auras de tótems.",
+      "id": "surv_intuicaodedetetive",
+      "imagem": "surv/iconperks-intuicaodedetetive.png",
+      "character_id": "davidtapp",
+      "character_imagem": "personagens/david-tapp.png"
     },
     {
       "perk_name": "Distorção",
@@ -467,7 +585,11 @@
         "rastro"
       ],
       "perk_name_es": "Distorsión",
-      "descricao_es": "Cuando comienza la partida, y después de que te persigan durante 15 segundos, obtendrás 1 distintivo, hasta un máximo de 2.\n\nMientras no te derriben, cuando el asesino intente ver tu aura, gastas 1 distintivo. A continuación, durante los próximos 8/10/12 segundos:\n- El asesino no verá tu aura.\n- No dejarás marcas de arañazos."
+      "descricao_es": "Cuando comienza la partida, y después de que te persigan durante 15 segundos, obtendrás 1 distintivo, hasta un máximo de 2.\n\nMientras no te derriben, cuando el asesino intente ver tu aura, gastas 1 distintivo. A continuación, durante los próximos 8/10/12 segundos:\n- El asesino no verá tu aura.\n- No dejarás marcas de arañazos.",
+      "id": "surv_distorcao",
+      "imagem": "surv/iconperks-distorcao.png",
+      "character_id": "jeffjohansen",
+      "character_imagem": "personagens/jeff-johansen.png"
     },
     {
       "perk_name": "Distração",
@@ -483,7 +605,11 @@
         "rastro"
       ],
       "perk_name_es": "Distracción",
-      "descricao_es": "Tras esconderte durante 30/25/20 segundos dentro del radio de terror del asesino, estando de cuclillas e inactivo, usa botón de habilidad activa 1 para lanzar una piedra a 20 metros de distancia:\n- El asesino recibirá una alerta.\n- La piedra dejará marcas de arañazos."
+      "descricao_es": "Tras esconderte durante 30/25/20 segundos dentro del radio de terror del asesino, estando de cuclillas e inactivo, usa botón de habilidad activa 1 para lanzar una piedra a 20 metros de distancia:\n- El asesino recibirá una alerta.\n- La piedra dejará marcas de arañazos.",
+      "id": "surv_distracao",
+      "imagem": "surv/iconperks-distracao.png",
+      "character_id": "adamfrancis",
+      "character_imagem": "personagens/adam-francis.png"
     },
     {
       "perk_name": "Empatia",
@@ -497,7 +623,11 @@
         "cura"
       ],
       "perk_name_es": "Empatía",
-      "descricao_es": "En un radio de 64/96/128 metros, ves las auras de los supervivientes heridos."
+      "descricao_es": "En un radio de 64/96/128 metros, ves las auras de los supervivientes heridos.",
+      "id": "surv_empatia",
+      "imagem": "surv/iconperks-empatia.png",
+      "character_id": "claudettemorel",
+      "character_imagem": "personagens/claudette-morel.png"
     },
     {
       "perk_name": "Ideia Fixa",
@@ -513,7 +643,11 @@
         "rastro"
       ],
       "perk_name_es": "Fijación",
-      "descricao_es": "Al caminar, tienes un 20 % de Celeridad.\n\nVes tus propias marcas de arañazos."
+      "descricao_es": "Al caminar, tienes un 20 % de Celeridad.\n\nVes tus propias marcas de arañazos.",
+      "id": "surv_ideiafixa",
+      "imagem": "surv/iconperks-ideiafixa.png",
+      "character_id": "nancywheeler",
+      "character_imagem": "personagens/nancy-wheeler.png"
     },
     {
       "perk_name": "Bate e Volta",
@@ -527,7 +661,11 @@
         "morrendo"
       ],
       "perk_name_es": "Hasta otra",
-      "descricao_es": "Estando derribado, cuando el asesino te recoja, un 50 % de tu progreso de recuperación se añadirá a tu progreso de forcejeo, hasta un 40/45/50 %."
+      "descricao_es": "Estando derribado, cuando el asesino te recoja, un 50 % de tu progreso de recuperación se añadirá a tu progreso de forcejeo, hasta un 40/45/50 %.",
+      "id": "surv_bateevolta",
+      "imagem": "surv/iconperks-bateevolta.png",
+      "character_id": "ashwilliams",
+      "character_imagem": "personagens/ash-williams.png"
     },
     {
       "perk_name": "Pelo Povo",
@@ -543,7 +681,11 @@
         "resgate"
       ],
       "perk_name_es": "Por los demás",
-      "descricao_es": "Mientras estés ileso y curando a otro superviviente sin un botiquín, usa botón de habilidad activa 1 para curarlo al instante:\n- Sufrirás daño.\n- Sufrirás Desesperanza durante 80/70/60 segundos.\n- Te conviertes en la obsesión.\n\nCuando comienza la partida, es menos probable que seas la obsesión."
+      "descricao_es": "Mientras estés ileso y curando a otro superviviente sin un botiquín, usa botón de habilidad activa 1 para curarlo al instante:\n- Sufrirás daño.\n- Sufrirás Desesperanza durante 80/70/60 segundos.\n- Te conviertes en la obsesión.\n\nCuando comienza la partida, es menos probable que seas la obsesión.",
+      "id": "surv_pelopovo",
+      "imagem": "surv/iconperks-pelopovo.png",
+      "character_id": "zarinakassir",
+      "character_imagem": "personagens/zarina-kassir.png"
     },
     {
       "perk_name": "De Cabeça",
@@ -558,7 +700,11 @@
         "atordoar"
       ],
       "perk_name_es": "De frente",
-      "descricao_es": "Tras esconderte en una taquilla durante 3 segundos, sal rápidamente para aturdir al asesino durante 3 segundos si está en un radio de 2.5 metros. A continuación, sufrirás Agotamiento durante 60/50/40 segundos."
+      "descricao_es": "Tras esconderte en una taquilla durante 3 segundos, sal rápidamente para aturdir al asesino durante 3 segundos si está en un radio de 2.5 metros. A continuación, sufrirás Agotamiento durante 60/50/40 segundos.",
+      "id": "surv_decabeca",
+      "imagem": "surv/iconperks-decabeca.png",
+      "character_id": "janeromero",
+      "character_imagem": "personagens/jane-romero.png"
     },
     {
       "perk_name": "Esperança",
@@ -574,7 +720,10 @@
         "velocidade"
       ],
       "perk_name_es": "Esperanza",
-      "descricao_es": "Cuando se completen todos los generadores, obtendrás un 3/4/5 % de Celeridad."
+      "descricao_es": "Cuando se completen todos los generadores, obtendrás un 3/4/5 % de Celeridad.",
+      "id": "surv_esperanca",
+      "imagem": "surv/iconperks-esperanca.png",
+      "character_id": "geral"
     },
     {
       "perk_name": "Força Interior",
@@ -589,7 +738,11 @@
         "armário"
       ],
       "perk_name_es": "Fuerza interior",
-      "descricao_es": "Cada vez que purifiques un tótem, estando herido y sin sufrir Desesperanza, tras esconderte en una taquilla durante 8 segundos, volverás a estar ileso al instante."
+      "descricao_es": "Cada vez que purifiques un tótem, estando herido y sin sufrir Desesperanza, tras esconderte en una taquilla durante 8 segundos, volverás a estar ileso al instante.",
+      "id": "surv_forcainterior",
+      "imagem": "surv/iconperks-forcainterior.png",
+      "character_id": "nancywheeler",
+      "character_imagem": "personagens/nancy-wheeler.png"
     },
     {
       "perk_name": "Vontade de Ferro",
@@ -604,7 +757,11 @@
         "ruído"
       ],
       "perk_name_es": "Voluntad de hierro",
-      "descricao_es": "Estando herido y sin sufrir Agotamiento, tus gruñidos de dolor serán un 80/90/100 % más silenciosos."
+      "descricao_es": "Estando herido y sin sufrir Agotamiento, tus gruñidos de dolor serán un 80/90/100 % más silenciosos.",
+      "id": "surv_vontadedeferro",
+      "imagem": "surv/iconperks-vontadedeferro.png",
+      "character_id": "jakepark",
+      "character_imagem": "personagens/jake-park.png"
     },
     {
       "perk_name": "Parentesco",
@@ -618,7 +775,10 @@
         "gancho"
       ],
       "perk_name_es": "Familia",
-      "descricao_es": "Mientras estés colgado, todos los supervivientes verán las auras del resto. Mientras el asesino esté en un radio de 14/15/16 metros, todos los supervivientes verán el aura del asesino.\n\nMientras otro superviviente esté colgado, verás las auras de otros supervivientes. Mientras el asesino esté en un radio de 14/15/16 metros del superviviente colgado, verás el aura del asesino."
+      "descricao_es": "Mientras estés colgado, todos los supervivientes verán las auras del resto. Mientras el asesino esté en un radio de 14/15/16 metros, todos los supervivientes verán el aura del asesino.\n\nMientras otro superviviente esté colgado, verás las auras de otros supervivientes. Mientras el asesino esté en un radio de 14/15/16 metros del superviviente colgado, verás el aura del asesino.",
+      "id": "surv_parentesco",
+      "imagem": "surv/iconperks-parentesco.png",
+      "character_id": "geral"
     },
     {
       "perk_name": "Líder",
@@ -635,7 +795,11 @@
         "baú"
       ],
       "perk_name_es": "Líder",
-      "descricao_es": "Otros supervivientes que estén en un radio de 10 metros de ti:\n- Purificarán tótems un 20/25/30 % más rápido.\n- Curarán un 20/25/30 % más rápido.\n- Abrirán puertas de salida un 20/25/30 % más rápido.\n- Sabotearán ganchos un 20/25/30 % más rápido.\n- Desengancharán supervivientes un 20/25/30 % más rápido.\n- Desbloquearán cofres un 20/25/30 % más rápido.\n\nEsto termina 20 segundos después de que salgan de tu alcance."
+      "descricao_es": "Otros supervivientes que estén en un radio de 10 metros de ti:\n- Purificarán tótems un 20/25/30 % más rápido.\n- Curarán un 20/25/30 % más rápido.\n- Abrirán puertas de salida un 20/25/30 % más rápido.\n- Sabotearán ganchos un 20/25/30 % más rápido.\n- Desengancharán supervivientes un 20/25/30 % más rápido.\n- Desbloquearán cofres un 20/25/30 % más rápido.\n\nEsto termina 20 segundos después de que salgan de tu alcance.",
+      "id": "surv_lider",
+      "imagem": "surv/iconperks-lider.png",
+      "character_id": "dwightfairfield",
+      "character_imagem": "personagens/dwight-fairfield.png"
     },
     {
       "perk_name": "Deixado para Trás",
@@ -650,7 +814,11 @@
         "fim de jogo"
       ],
       "perk_name_es": "Abandonado a tu suerte",
-      "descricao_es": "Cuando los demás supervivientes estén muertos, en un radio de 24/28/32 metros de la trampilla, verás su aura."
+      "descricao_es": "Cuando los demás supervivientes estén muertos, en un radio de 24/28/32 metros de la trampilla, verás su aura.",
+      "id": "surv_deixadoparatras",
+      "imagem": "surv/iconperks-deixadoparatras.png",
+      "character_id": "willianbilloverbeck",
+      "character_imagem": "personagens/willian-'bill'-overbeck.png"
     },
     {
       "perk_name": "Peso Leve",
@@ -664,7 +832,10 @@
         "rastro"
       ],
       "perk_name_es": "De pies ligeros",
-      "descricao_es": "Tus marcas de arañazos desaparecen 3/4/5 segundos más rápido y aparecen más dispersas."
+      "descricao_es": "Tus marcas de arañazos desaparecen 3/4/5 segundos más rápido y aparecen más dispersas.",
+      "id": "surv_pesoleve",
+      "imagem": "surv/iconperks-pesoleve.png",
+      "character_id": "geral"
     },
     {
       "perk_name": "Agilidade",
@@ -681,7 +852,11 @@
         "barricada"
       ],
       "perk_name_es": "Agilidad",
-      "descricao_es": "Cada vez que realices un salto mediano o rápido:\n- Obtendrás un 50 % de Celeridad durante 3 segundos.\n- Sufrirás Agotamiento durante 60/50/40 segundos."
+      "descricao_es": "Cada vez que realices un salto mediano o rápido:\n- Obtendrás un 50 % de Celeridad durante 3 segundos.\n- Sufrirás Agotamiento durante 60/50/40 segundos.",
+      "id": "surv_agilidade",
+      "imagem": "surv/iconperks-agilidade.png",
+      "character_id": "fengmin",
+      "character_imagem": "personagens/feng-min.png"
     },
     {
       "perk_name": "Golpe de Sorte",
@@ -696,7 +871,11 @@
         "rastro"
       ],
       "perk_name_es": "Golpe de suerte",
-      "descricao_es": "Estando herido, durante un máximo de 40/50/60 segundos:\n- No dejarás charcos de sangre.\n- No dejarás marcas de arañazos.\n\nPor cada segundo que pases curando a otro superviviente, la duración se recargará en 1 segundos."
+      "descricao_es": "Estando herido, durante un máximo de 40/50/60 segundos:\n- No dejarás charcos de sangre.\n- No dejarás marcas de arañazos.\n\nPor cada segundo que pases curando a otro superviviente, la duración se recargará en 1 segundos.",
+      "id": "surv_golpedesorte",
+      "imagem": "surv/iconperks-golpedesorte.png",
+      "character_id": "yuikimura",
+      "character_imagem": "personagens/yui-kimura.png"
     },
     {
       "perk_name": "Fervor Humano",
@@ -711,7 +890,11 @@
         "obsessão"
       ],
       "perk_name_es": "El temple del hombre",
-      "descricao_es": "Tras recibir 3 golpes por protección, estando herido y hasta que te derriben, la próxima vez que el asesino debería derribarte, no sufrirás daño.\n\nCuando quedes ileso, mientras estés al menos a 12/14/16 metros de distancia del asesino, este verá tu aura.\n\nCuando comienza la partida, es más probable que seas la obsesión."
+      "descricao_es": "Tras recibir 3 golpes por protección, estando herido y hasta que te derriben, la próxima vez que el asesino debería derribarte, no sufrirás daño.\n\nCuando quedes ileso, mientras estés al menos a 12/14/16 metros de distancia del asesino, este verá tu aura.\n\nCuando comienza la partida, es más probable que seas la obsesión.",
+      "id": "surv_fervorhumano",
+      "imagem": "surv/iconperks-fervorhumano.png",
+      "character_id": "ashwilliams",
+      "character_imagem": "personagens/ash-williams.png"
     },
     {
       "perk_name": "Sem Incômodos",
@@ -728,7 +911,11 @@
         "morrendo"
       ],
       "perk_name_es": "Me la pela",
-      "descricao_es": "Cuando comienza la partida, estás herido, y después:\n- Sufrirás Desesperanza.\n- Tus gruñidos de dolor serán un 100 % más silenciosos.\n- No dejarás charcos de sangre.\n- Te recuperarás un 15/20/25 % más rápido.\n- Podrás recuperarte por completo."
+      "descricao_es": "Cuando comienza la partida, estás herido, y después:\n- Sufrirás Desesperanza.\n- Tus gruñidos de dolor serán un 100 % más silenciosos.\n- No dejarás charcos de sangre.\n- Te recuperarás un 15/20/25 % más rápido.\n- Podrás recuperarte por completo.",
+      "id": "surv_semincomodos",
+      "imagem": "surv/iconperks-semincomodos.png",
+      "character_id": "davidking",
+      "character_imagem": "personagens/david-king.png"
     },
     {
       "perk_name": "Ninguém Fica Para Trás",
@@ -748,7 +935,10 @@
         "velocidade"
       ],
       "perk_name_es": "Nadie se queda atrás",
-      "descricao_es": "Cuando se completen todos los generadores:\n- Curarás a otros supervivientes un 80/90/100 % más rápido.\n- Desengancharás a otros supervivientes un 80/90/100 % más rápido.\n- Cada vez que desenganches a un superviviente, este obtendrá un 10 % más de Celeridad.\n- Verás las auras de otros supervivientes."
+      "descricao_es": "Cuando se completen todos los generadores:\n- Curarás a otros supervivientes un 80/90/100 % más rápido.\n- Desengancharás a otros supervivientes un 80/90/100 % más rápido.\n- Cada vez que desenganches a un superviviente, este obtendrá un 10 % más de Celeridad.\n- Verás las auras de otros supervivientes.",
+      "id": "surv_ninguemficaparatras",
+      "imagem": "surv/iconperks-ninguemficaparatras.png",
+      "character_id": "geral"
     },
     {
       "perk_name": "Objeto de Obsessão",
@@ -765,7 +955,11 @@
         "obsessão"
       ],
       "perk_name_es": "Objeto de obsesión",
-      "descricao_es": "Mientras seas la obsesión, cada 30 segundos, el asesino verá tu aura durante 4 segundos.\n\nMientras el asesino vea tu aura:\n- Verás su aura.\n- Bendecirás y purificarás tótems un 8/9/10 % más rápido.\n- Te curarás un 8/9/10 % más rápido.\n- Repararás un 8/9/10 % más rápido.\n\nCuando comienza la partida, es más probable que seas la obsesión."
+      "descricao_es": "Mientras seas la obsesión, cada 30 segundos, el asesino verá tu aura durante 4 segundos.\n\nMientras el asesino vea tu aura:\n- Verás su aura.\n- Bendecirás y purificarás tótems un 8/9/10 % más rápido.\n- Te curarás un 8/9/10 % más rápido.\n- Repararás un 8/9/10 % más rápido.\n\nCuando comienza la partida, es más probable que seas la obsesión.",
+      "id": "surv_objetodeobsessao",
+      "imagem": "surv/iconperks-objetodeobsessao.png",
+      "character_id": "lauriestrode",
+      "character_imagem": "personagens/laurie-strode.png"
     },
     {
       "perk_name": "Extraoficialmente",
@@ -782,7 +976,11 @@
         "ruído"
       ],
       "perk_name_es": "Extraoficial",
-      "descricao_es": "Hasta que todos los generadores estén completados, cada vez que te desenganchen, durante los próximos 30/35/40 segundos:\n- Obtendrás Resistencia.\n- Tus gruñidos de dolor serán un 100 % más silenciosos.\n- El asesino no verá tu aura."
+      "descricao_es": "Hasta que todos los generadores estén completados, cada vez que te desenganchen, durante los próximos 30/35/40 segundos:\n- Obtendrás Resistencia.\n- Tus gruñidos de dolor serán un 100 % más silenciosos.\n- El asesino no verá tu aura.",
+      "id": "surv_extraoficialmente",
+      "imagem": "surv/iconperks-extraoficialmente.png",
+      "character_id": "zarinakassir",
+      "character_imagem": "personagens/zarina-kassir.png"
     },
     {
       "perk_name": "Mão Aberta",
@@ -795,7 +993,11 @@
         "aura"
       ],
       "perk_name_es": "A mano descubierta",
-      "descricao_es": "Todos los supervivientes ven auras a una distancia mayor de 8/12/16 metros."
+      "descricao_es": "Todos los supervivientes ven auras a una distancia mayor de 8/12/16 metros.",
+      "id": "surv_maoaberta",
+      "imagem": "surv/iconperks-maoaberta.png",
+      "character_id": "acevisconti",
+      "character_imagem": "personagens/ace-visconti.png"
     },
     {
       "perk_name": "Farmácia",
@@ -810,7 +1012,11 @@
         "cura"
       ],
       "perk_name_es": "Farmacia",
-      "descricao_es": "Cuando desbloquees un cofre, contendrá un botiquín raro.\n\nDesbloqueas y hurgas en cofres un 75/100/125 % más rápido.\nPuedes hurgar cada cofre 1 vez.\n\nLa distancia a la que el asesino te oye desbloqueando cofres se reduce 12 metros."
+      "descricao_es": "Cuando desbloquees un cofre, contendrá un botiquín raro.\n\nDesbloqueas y hurgas en cofres un 75/100/125 % más rápido.\nPuedes hurgar cada cofre 1 vez.\n\nLa distancia a la que el asesino te oye desbloqueando cofres se reduce 12 metros.",
+      "id": "surv_farmacia",
+      "imagem": "surv/iconperks-farmacia.png",
+      "character_id": "quentinsmith",
+      "character_imagem": "personagens/quentin-smith.png"
     },
     {
       "perk_name": "Instinto do Saqueador",
@@ -825,7 +1031,10 @@
         "sorte"
       ],
       "perk_name_es": "Instinto de saqueador",
-      "descricao_es": "Verás el aura de cofres y objetos.\nDesbloqueas cofres un 150/175/200 % más rápido.\n\nCada vez que desbloquees un cofre, tendrás un 50 % más de probabilidades de encontrar un objeto de mayor rareza."
+      "descricao_es": "Verás el aura de cofres y objetos.\nDesbloqueas cofres un 150/175/200 % más rápido.\n\nCada vez que desbloquees un cofre, tendrás un 50 % más de probabilidades de encontrar un objeto de mayor rareza.",
+      "id": "surv_instintodosaqueador",
+      "imagem": "surv/iconperks-instintodosaqueador.png",
+      "character_id": "geral"
     },
     {
       "perk_name": "Firmeza",
@@ -842,7 +1051,11 @@
         "rastro"
       ],
       "perk_name_es": "Serenidad",
-      "descricao_es": "La primera vez que empiezas a reparar cada generador, verás el aura del asesino durante 8 segundos.\nCuando se complete un generador, no dejarás marcas de arañazos durante 20/25/30 segundos."
+      "descricao_es": "La primera vez que empiezas a reparar cada generador, verás el aura del asesino durante 8 segundos.\nCuando se complete un generador, no dejarás marcas de arañazos durante 20/25/30 segundos.",
+      "id": "surv_firmeza",
+      "imagem": "surv/iconperks-firmeza.png",
+      "character_id": "janeromero",
+      "character_imagem": "personagens/jane-romero.png"
     },
     {
       "perk_name": "Disputa de Forças",
@@ -859,7 +1072,11 @@
         "morrendo"
       ],
       "perk_name_es": "Lucha intensa",
-      "descricao_es": "Nunca te has rendido, así que tampoco vas a hacerlo ahora.\n\nCuando sufras un estado agonizante, verás las auras de los palés disponibles.\nCuando un asesino te lleva, forcejea hasta alcanzar un 25/20/15 % para activar Lucha intensa. Cuando Lucha intensa esté activa, podrás soltar un palé fijo cercano para aturdir a un asesino.\n\n\"En el pasado, confié en otras personas para que me protegieran y lo perdí todo. No volveré a cometer el mismo error\". (Élodie Rakoto)"
+      "descricao_es": "Nunca te has rendido, así que tampoco vas a hacerlo ahora.\n\nCuando sufras un estado agonizante, verás las auras de los palés disponibles.\nCuando un asesino te lleva, forcejea hasta alcanzar un 25/20/15 % para activar Lucha intensa. Cuando Lucha intensa esté activa, podrás soltar un palé fijo cercano para aturdir a un asesino.\n\n\"En el pasado, confié en otras personas para que me protegieran y lo perdí todo. No volveré a cometer el mismo error\". (Élodie Rakoto)",
+      "id": "surv_disputadeforcas",
+      "imagem": "surv/iconperks-disputadeforcas.png",
+      "character_id": "elodierakoto",
+      "character_imagem": "personagens/élodie-rakoto.png"
     },
     {
       "perk_name": "Premonição",
@@ -874,7 +1091,11 @@
         "notificação"
       ],
       "perk_name_es": "Premonición",
-      "descricao_es": "Mientras no te persigue el asesino y cada vez que mires en su dirección en un radio de 32 metros:\n- Recibirás una notificación.\n- Verás el aura del asesino durante 3 segundos.\nTiempo de recarga: 55/50/45 segundos."
+      "descricao_es": "Mientras no te persigue el asesino y cada vez que mires en su dirección en un radio de 32 metros:\n- Recibirás una notificación.\n- Verás el aura del asesino durante 3 segundos.\nTiempo de recarga: 55/50/45 segundos.",
+      "id": "surv_premonicao",
+      "imagem": "surv/iconperks-premonicao.png",
+      "character_id": "dwightfairfield",
+      "character_imagem": "personagens/dwight-fairfield.png"
     },
     {
       "perk_name": "Prove-se",
@@ -888,7 +1109,11 @@
         "gerador"
       ],
       "perk_name_es": "Demuestra lo que vales",
-      "descricao_es": "Por cada superviviente en un radio de 4 metros de ti, todos los supervivientes repararán un 6/8/10 % más rápido."
+      "descricao_es": "Por cada superviviente en un radio de 4 metros de ti, todos los supervivientes repararán un 6/8/10 % más rápido.",
+      "id": "surv_provese",
+      "imagem": "surv/iconperks-provese.png",
+      "character_id": "dwightfairfield",
+      "character_imagem": "personagens/dwight-fairfield.png"
     },
     {
       "perk_name": "Rápida e Silenciosa",
@@ -904,7 +1129,11 @@
         "furtividade"
       ],
       "perk_name_es": "Velocidad silenciosa",
-      "descricao_es": "Te escondes en taquillas y saltas sin hacer ruido. El asesino no recibirá una alerta. Tiempo de recarga:25/20/15 segundos."
+      "descricao_es": "Te escondes en taquillas y saltas sin hacer ruido. El asesino no recibirá una alerta. Tiempo de recarga:25/20/15 segundos.",
+      "id": "surv_rapidaesilenciosa",
+      "imagem": "surv/iconperks-rapidaesilenciosa.png",
+      "character_id": "megthomas",
+      "character_imagem": "personagens/meg-thomas.png"
     },
     {
       "perk_name": "Alarme Falso",
@@ -920,7 +1149,11 @@
         "gerador"
       ],
       "perk_name_es": "Bulo",
-      "descricao_es": "Después de reparar un generador durante al menos 1 segundos, verás su aura.\n\nCuando te escondas en una taquilla, el asesino recibirá una alerta de ese generador. Tiempo de recarga: 25/20/15 segundos."
+      "descricao_es": "Después de reparar un generador durante al menos 1 segundos, verás su aura.\n\nCuando te escondas en una taquilla, el asesino recibirá una alerta de ese generador. Tiempo de recarga: 25/20/15 segundos.",
+      "id": "surv_alarmefalso",
+      "imagem": "surv/iconperks-alarmefalso.png",
+      "character_id": "zarinakassir",
+      "character_imagem": "personagens/zarina-kassir.png"
     },
     {
       "perk_name": "Aliança Reprimida",
@@ -935,7 +1168,11 @@
         "bloqueio"
       ],
       "perk_name_es": "Supresión de alianza",
-      "descricao_es": "Tras reparar generadores durante 40/35/30 segundos, al reparar un generador a solas, usa botón de habilidad activa 1 para bloquear ese generador durante 15 segundos."
+      "descricao_es": "Tras reparar generadores durante 40/35/30 segundos, al reparar un generador a solas, usa botón de habilidad activa 1 para bloquear ese generador durante 15 segundos.",
+      "id": "surv_aliancareprimida",
+      "imagem": "surv/iconperks-aliancareprimida.png",
+      "character_id": "cherylmason",
+      "character_imagem": "personagens/cheryl-mason.png"
     },
     {
       "perk_name": "Resiliência",
@@ -954,7 +1191,10 @@
         "janela"
       ],
       "perk_name_es": "Resiliencia",
-      "descricao_es": "Estando herido:\n- Bendecirás y purificarás tótems un 7/8/9 % más rápido.\n- Curarás un 7/8/9 % más rápido.\n- Abrirás las puertas de salida un 7/8/9 % más rápido.\n- Repararás un 7/8/9 % más rápido.\n- Sabotearás ganchos un 7/8/9 % más rápido.\n- Desengancharás supervivientes un 7/8/9 % más rápido.\n- Desbloquearás cofres un 7/8/9 % más rápido.\n- Saltarás un 7/8/9 % más rápido."
+      "descricao_es": "Estando herido:\n- Bendecirás y purificarás tótems un 7/8/9 % más rápido.\n- Curarás un 7/8/9 % más rápido.\n- Abrirás las puertas de salida un 7/8/9 % más rápido.\n- Repararás un 7/8/9 % más rápido.\n- Sabotearás ganchos un 7/8/9 % más rápido.\n- Desengancharás supervivientes un 7/8/9 % más rápido.\n- Desbloquearás cofres un 7/8/9 % más rápido.\n- Saltarás un 7/8/9 % más rápido.",
+      "id": "surv_resiliencia",
+      "imagem": "surv/iconperks-resiliencia.png",
+      "character_id": "geral"
     },
     {
       "perk_name": "Sabotador",
@@ -969,7 +1209,11 @@
         "sabotagem"
       ],
       "perk_name_es": "Sabotear",
-      "descricao_es": "En un radio de 56 metros de donde el asesino haya recogido a otro superviviente y esté cargando con él, verás las auras de los ganchos y los ganchos flagelantes.\n\nPodrás sabotear ganchos. Tiempo de recarga: 70/65/60 segundos."
+      "descricao_es": "En un radio de 56 metros de donde el asesino haya recogido a otro superviviente y esté cargando con él, verás las auras de los ganchos y los ganchos flagelantes.\n\nPodrás sabotear ganchos. Tiempo de recarga: 70/65/60 segundos.",
+      "id": "surv_sabotador",
+      "imagem": "surv/iconperks-sabotador.png",
+      "character_id": "jakepark",
+      "character_imagem": "personagens/jake-park.png"
     },
     {
       "perk_name": "Segundo Fôlego",
@@ -984,7 +1228,11 @@
         "gancho"
       ],
       "perk_name_es": "Segundo aliento",
-      "descricao_es": "Mientras esté activa, la próxima vez que te descuelguen o te descuelgues por tu cuenta, sufrirás Desesperanza. Tras 20 segundos, la habilidad te cura automáticamente del estado herido al estado ileso.\n\nLa habilidad se desactiva al quedar ileso o si entras en el estado agonizante antes de que surta efecto. Dejas de sufrir Desesperanza."
+      "descricao_es": "Mientras esté activa, la próxima vez que te descuelguen o te descuelgues por tu cuenta, sufrirás Desesperanza. Tras 20 segundos, la habilidad te cura automáticamente del estado herido al estado ileso.\n\nLa habilidad se desactiva al quedar ileso o si entras en el estado agonizante antes de que surta efecto. Dejas de sufrir Desesperanza.",
+      "id": "surv_segundofolego",
+      "imagem": "surv/iconperks-segundofolego.png",
+      "character_id": "steveharrington",
+      "character_imagem": "personagens/steve-harrington.png"
     },
     {
       "perk_name": "Auto-Cura",
@@ -997,7 +1245,11 @@
         "cura"
       ],
       "perk_name_es": "Autocuración",
-      "descricao_es": "Podrás curarte, pero un 75/70/65 % más despacio."
+      "descricao_es": "Podrás curarte, pero un 75/70/65 % más despacio.",
+      "id": "surv_autocura",
+      "imagem": "surv/iconperks-autocura.png",
+      "character_id": "claudettemorel",
+      "character_imagem": "personagens/claudette-morel.png"
     },
     {
       "perk_name": "Carne Escorregadia",
@@ -1012,7 +1264,10 @@
         "velocidade"
       ],
       "perk_name_es": "Carne resbaladiza",
-      "descricao_es": "Otros supervivientes te desenganchan un 60/70/75 % más rápido.\nCada vez que te desenganchan, obtienes un 7 % más de Celeridad."
+      "descricao_es": "Otros supervivientes te desenganchan un 60/70/75 % más rápido.\nCada vez que te desenganchan, obtienes un 7 % más de Celeridad.",
+      "id": "surv_carneescorregadia",
+      "imagem": "surv/iconperks-carneescorregadia.png",
+      "character_id": "geral"
     },
     {
       "perk_name": "Pequena Caça",
@@ -1026,7 +1281,10 @@
         "totem"
       ],
       "perk_name_es": "Caza menor",
-      "descricao_es": "Cuando estés en un radio de 10/11/12 metros de un tótem, verás su aura."
+      "descricao_es": "Cuando estés en un radio de 10/11/12 metros de un tótem, verás su aura.",
+      "id": "surv_pequenacaca",
+      "imagem": "surv/iconperks-pequenacaca.png",
+      "character_id": "geral"
     },
     {
       "perk_name": "Sobrevivente Único",
@@ -1044,7 +1302,11 @@
         "fim de jogo"
       ],
       "perk_name_es": "Solo quedo yo",
-      "descricao_es": "Cada vez que te cuelguen o que completes un generador, obtienes 1 distintivo, hasta un máximo de 6.\n\nPor cada distintivo, otros supervivientes abren las puertas de salida un 10 % más rápido.\n\nCuando seas el último superviviente, si tienes al menos 3 distintivos:\n- Podrás desbloquear la trampilla.\n- Por cada distintivo, el asesino no podrá ver tu aura durante 6/8/10 segundos."
+      "descricao_es": "Cada vez que te cuelguen o que completes un generador, obtienes 1 distintivo, hasta un máximo de 6.\n\nPor cada distintivo, otros supervivientes abren las puertas de salida un 10 % más rápido.\n\nCuando seas el último superviviente, si tienes al menos 3 distintivos:\n- Podrás desbloquear la trampilla.\n- Por cada distintivo, el asesino no podrá ver tu aura durante 6/8/10 segundos.",
+      "id": "surv_sobreviventeunico",
+      "imagem": "surv/iconperks-sobreviventeunico.png",
+      "character_id": "lauriestrode",
+      "character_imagem": "personagens/laurie-strode.png"
     },
     {
       "perk_name": "Solidariedade",
@@ -1057,7 +1319,11 @@
         "cura"
       ],
       "perk_name_es": "Solidaridad",
-      "descricao_es": "Estando herido y curando a otro superviviente, también obtendrás un progreso de curación con un 65/70/75 % de velocidad."
+      "descricao_es": "Estando herido y curando a otro superviviente, también obtendrás un progreso de curación con un 65/70/75 % de velocidad.",
+      "id": "surv_solidariedade",
+      "imagem": "surv/iconperks-solidariedade.png",
+      "character_id": "janeromero",
+      "character_imagem": "personagens/jane-romero.png"
     },
     {
       "perk_name": "Proteção de Alma",
@@ -1071,7 +1337,11 @@
         "morrendo"
       ],
       "perk_name_es": "Salvaguarda de alma",
-      "descricao_es": "Mientras estés maldito, podrás recuperarte por completo.\n\nCuando te recuperes del todo, obtendrás Resistencia durante 4/6/8 segundos. Tiempo de recarga: 30 segundos."
+      "descricao_es": "Mientras estés maldito, podrás recuperarte por completo.\n\nCuando te recuperes del todo, obtendrás Resistencia durante 4/6/8 segundos. Tiempo de recarga: 30 segundos.",
+      "id": "surv_protecaodealma",
+      "imagem": "surv/iconperks-protecaodealma.png",
+      "character_id": "cherylmason",
+      "character_imagem": "personagens/cheryl-mason.png"
     },
     {
       "perk_name": "Frio na Espinha",
@@ -1086,7 +1356,10 @@
         "furtividade"
       ],
       "perk_name_es": "Escalofríos",
-      "descricao_es": "Cada vez que el asesino te mire en un radio de 40 metros:\n- Recibirás una notificación.\n- No podrás gritar durante 12 segundos.\n- Saltarás un 10 % más rápido durante 12 segundos.\nTiempo de recarga: 40/35/30 segundos."
+      "descricao_es": "Cada vez que el asesino te mire en un radio de 40 metros:\n- Recibirás una notificación.\n- No podrás gritar durante 12 segundos.\n- Saltarás un 10 % más rápido durante 12 segundos.\nTiempo de recarga: 40/35/30 segundos.",
+      "id": "surv_frionaespinha",
+      "imagem": "surv/iconperks-frionaespinha.png",
+      "character_id": "geral"
     },
     {
       "perk_name": "Arrancada Explosiva",
@@ -1101,7 +1374,11 @@
         "velocidade"
       ],
       "perk_name_es": "Esprint",
-      "descricao_es": "Cada vez que empieces a correr:\n- Obtendrás un 50 % de Celeridad durante 2 segundos.\n- Sufrirás Agotamiento durante 60/50/40 segundos."
+      "descricao_es": "Cada vez que empieces a correr:\n- Obtendrás un 50 % de Celeridad durante 2 segundos.\n- Sufrirás Agotamiento durante 60/50/40 segundos.",
+      "id": "surv_arrancadaexplosiva",
+      "imagem": "surv/iconperks-arrancadaexplosiva.png",
+      "character_id": "megthomas",
+      "character_imagem": "personagens/meg-thomas.png"
     },
     {
       "perk_name": "Tocaia",
@@ -1116,7 +1393,11 @@
         "raio de terror"
       ],
       "perk_name_es": "Bajo vigilancia",
-      "descricao_es": "Tras esconderte durante 15 segundos en un radio de 24 metros del asesino y mientras estés dentro de su radio de terror, obtienes 1 distintivos, hasta un máximo de 2/3/4.\n\nMientras tengas al menos 1 distintivo, las pruebas de habilidad básicas se sustituirán por pruebas de habilidad especiales. Las pruebas de habilidad especiales otorgarán un 4 % más de progreso.\nCuando completes o falles una prueba de habilidad especial, gastas 1 distintivo."
+      "descricao_es": "Tras esconderte durante 15 segundos en un radio de 24 metros del asesino y mientras estés dentro de su radio de terror, obtienes 1 distintivos, hasta un máximo de 2/3/4.\n\nMientras tengas al menos 1 distintivo, las pruebas de habilidad básicas se sustituirán por pruebas de habilidad especiales. Las pruebas de habilidad especiales otorgarán un 4 % más de progreso.\nCuando completes o falles una prueba de habilidad especial, gastas 1 distintivo.",
+      "id": "surv_tocaia",
+      "imagem": "surv/iconperks-tocaia.png",
+      "character_id": "davidtapp",
+      "character_imagem": "personagens/david-tapp.png"
     },
     {
       "perk_name": "Conhecimento Urbano",
@@ -1131,7 +1412,11 @@
         "item"
       ],
       "perk_name_es": "Con calle",
-      "descricao_es": "La primera vez que agotes las cargas de un objeto, verás el aura del asesino durante 8 segundos.\n\nCuando saquees un objeto de un cofre, este tendrá un 60/70/80 % más de cargas."
+      "descricao_es": "La primera vez que agotes las cargas de un objeto, verás el aura del asesino durante 8 segundos.\n\nCuando saquees un objeto de un cofre, este tendrá un 60/70/80 % más de cargas.",
+      "id": "surv_conhecimentourbano",
+      "imagem": "surv/iconperks-conhecimentourbano.png",
+      "character_id": "neakarlsson",
+      "character_imagem": "personagens/nea-karlsson.png"
     },
     {
       "perk_name": "Técnico",
@@ -1148,7 +1433,11 @@
         "ruído"
       ],
       "perk_name_es": "Pericia técnica",
-      "descricao_es": "Mientras repares un generador:\n- El alcance de los ruidos por reparar se oirá a 16 metros de distancia menos.\n- Cuando falles una prueba de habilidad básica, el generador no explotará, pero perderá un 4/3/2 % más de progreso."
+      "descricao_es": "Mientras repares un generador:\n- El alcance de los ruidos por reparar se oirá a 16 metros de distancia menos.\n- Cuando falles una prueba de habilidad básica, el generador no explotará, pero perderá un 4/3/2 % más de progreso.",
+      "id": "surv_tecnico",
+      "imagem": "surv/iconperks-tecnico.png",
+      "character_id": "fengmin",
+      "character_imagem": "personagens/feng-min.png"
     },
     {
       "perk_name": "Tenacidade",
@@ -1165,7 +1454,11 @@
         "morrendo"
       ],
       "perk_name_es": "Tenacidad",
-      "descricao_es": "Estando derribado:\n- Obtendrás un 30/40/50 % de Celeridad.\n- Podrás arrastrarte y recuperarte a la vez.\n- Tus gruñidos de dolor serán un 75 % más silenciosos."
+      "descricao_es": "Estando derribado:\n- Obtendrás un 30/40/50 % de Celeridad.\n- Podrás arrastrarte y recuperarte a la vez.\n- Tus gruñidos de dolor serán un 75 % más silenciosos.",
+      "id": "surv_tenacidade",
+      "imagem": "surv/iconperks-tenacidade.png",
+      "character_id": "davidtapp",
+      "character_imagem": "personagens/david-tapp.png"
     },
     {
       "perk_name": "Isso Não Está Acontecendo",
@@ -1178,7 +1471,10 @@
         "teste de perícia"
       ],
       "perk_name_es": "Esto no puede estar pasando",
-      "descricao_es": "Las zonas de pruebas de habilidad básicas superadas serán un 150/175/200 % más grandes."
+      "descricao_es": "Las zonas de pruebas de habilidad básicas superadas serán un 150/175/200 % más grandes.",
+      "id": "surv_issonaoestaacontecendo",
+      "imagem": "surv/iconperks-issonaoestaacontecendo.png",
+      "character_id": "geral"
     },
     {
       "perk_name": "Inquebrável",
@@ -1191,7 +1487,11 @@
         "morrendo"
       ],
       "perk_name_es": "Inquebrantable",
-      "descricao_es": "Las batallas del pasado te han enseñado un par de cosas sobre la supervivencia.\nUna vez por partida, puedes recuperarte por completo del estado agonizante. Aumenta tu velocidad de recuperación de ese estado un 25/30/35 %."
+      "descricao_es": "Las batallas del pasado te han enseñado un par de cosas sobre la supervivencia.\nUna vez por partida, puedes recuperarte por completo del estado agonizante. Aumenta tu velocidad de recuperación de ese estado un 25/30/35 %.",
+      "id": "surv_inquebravel",
+      "imagem": "surv/iconperks-inquebravel.png",
+      "character_id": "willianbilloverbeck",
+      "character_imagem": "personagens/willian-'bill'-overbeck.png"
     },
     {
       "perk_name": "Aumentar as Apostas",
@@ -1205,7 +1505,11 @@
         "sorte"
       ],
       "perk_name_es": "Subir las apuestas",
-      "descricao_es": "Por cada superviviente con vida, todos los supervivientes obtendrán un 1/2/3 % más de suerte.\n\nTodos los supervivientes podrán intentar desengancharse por sus propios medios."
+      "descricao_es": "Por cada superviviente con vida, todos los supervivientes obtendrán un 1/2/3 % más de suerte.\n\nTodos los supervivientes podrán intentar desengancharse por sus propios medios.",
+      "id": "surv_aumentarasapostas",
+      "imagem": "surv/iconperks-aumentarasapostas.png",
+      "character_id": "acevisconti",
+      "character_imagem": "personagens/ace-visconti.png"
     },
     {
       "perk_name": "Evasão Urbana",
@@ -1220,7 +1524,11 @@
         "velocidade"
       ],
       "perk_name_es": "Evasión urbana",
-      "descricao_es": "Mientras estés en cuclillas, obtendrás un 90/95/100 % de Celeridad."
+      "descricao_es": "Mientras estés en cuclillas, obtendrás un 90/95/100 % de Celeridad.",
+      "id": "surv_evasaourbana",
+      "imagem": "surv/iconperks-evasaourbana.png",
+      "character_id": "neakarlsson",
+      "character_imagem": "personagens/nea-karlsson.png"
     },
     {
       "perk_name": "Vigília",
@@ -1234,7 +1542,11 @@
         "tempo de recarga"
       ],
       "perk_name_es": "Vigilia",
-      "descricao_es": "Todos los supervivientes en un radio de 16 metros de ti pierden Agotamiento un 20/25/30 % más rápido.\n\nEste efecto termina 15 segundos después de que salgan de tu alcance."
+      "descricao_es": "Todos los supervivientes en un radio de 16 metros de ti pierden Agotamiento un 20/25/30 % más rápido.\n\nEste efecto termina 15 segundos después de que salgan de tu alcance.",
+      "id": "surv_vigilia",
+      "imagem": "surv/iconperks-vigilia.png",
+      "character_id": "quentinsmith",
+      "character_imagem": "personagens/quentin-smith.png"
     },
     {
       "perk_name": "Visionário",
@@ -1248,7 +1560,11 @@
         "gerador"
       ],
       "perk_name_es": "Visión de futuro",
-      "descricao_es": "En un radio de 32 metros de ti, ves las auras de los generadores.\n\nCuando se complete un generador, el tiempo de recarga será de 20/18/16 segundos."
+      "descricao_es": "En un radio de 32 metros de ti, ves las auras de los generadores.\n\nCuando se complete un generador, el tiempo de recarga será de 20/18/16 segundos.",
+      "id": "surv_visionario",
+      "imagem": "surv/iconperks-visionario.png",
+      "character_id": "felixrichter",
+      "character_imagem": "personagens/felix-richter.png"
     },
     {
       "perk_name": "Acorde!",
@@ -1264,7 +1580,11 @@
         "fim de jogo"
       ],
       "perk_name_es": "¡Despierta!",
-      "descricao_es": "Cuando se completen todos los generadores:\n- Verás las auras de los interruptores de las puertas de salida.\n- Al abrir una puerta de salida, otros supervivientes verán tu aura.\n- Abres las puertas de salida un 8/9/10 % más rápido, y un 20 % más rápido adicional por cada superviviente con vida."
+      "descricao_es": "Cuando se completen todos los generadores:\n- Verás las auras de los interruptores de las puertas de salida.\n- Al abrir una puerta de salida, otros supervivientes verán tu aura.\n- Abres las puertas de salida un 8/9/10 % más rápido, y un 20 % más rápido adicional por cada superviviente con vida.",
+      "id": "surv_acorde",
+      "imagem": "surv/iconperks-acorde.png",
+      "character_id": "quentinsmith",
+      "character_imagem": "personagens/quentin-smith.png"
     },
     {
       "perk_name": "Conseguiremos",
@@ -1279,7 +1599,10 @@
         "resgate"
       ],
       "perk_name_es": "Lo conseguiremos",
-      "descricao_es": "Cada vez que desenganches a un superviviente, durante 70/80/90 segundos, curarás a otros supervivientes un 100 % más rápido."
+      "descricao_es": "Cada vez que desenganches a un superviviente, durante 70/80/90 segundos, curarás a otros supervivientes un 100 % más rápido.",
+      "id": "surv_conseguiremos",
+      "imagem": "surv/iconperks-conseguiremos.png",
+      "character_id": "geral"
     },
     {
       "perk_name": "Vamos Viver para Sempre",
@@ -1295,7 +1618,11 @@
         "morrendo"
       ],
       "perk_name_es": "Vamos a vivir para siempre",
-      "descricao_es": "Curas a los supervivientes derribados un 100 % más rápido.\n\nCuando termines de curar a un superviviente derribado, este obtendrá Resistencia durante 6/8/10 segundos. Tiempo de recarga: 30 segundos."
+      "descricao_es": "Curas a los supervivientes derribados un 100 % más rápido.\n\nCuando termines de curar a un superviviente derribado, este obtendrá Resistencia durante 6/8/10 segundos. Tiempo de recarga: 30 segundos.",
+      "id": "surv_vamosviverparasempre",
+      "imagem": "surv/iconperks-vamosviverparasempre.png",
+      "character_id": "davidking",
+      "character_imagem": "personagens/david-king.png"
     },
     {
       "perk_name": "Janelas de Oportunidades",
@@ -1311,7 +1638,11 @@
         "tempo de recarga"
       ],
       "perk_name_es": "Oportunidades",
-      "descricao_es": "En un radio de 24 metros de ti, verás las auras de las ventanas.\n\nSaltas por las ventanas un 10 % más rápido.\n\nCada vez que saltas por una ventana, el tiempo de recarga es de 40/35/30 segundos."
+      "descricao_es": "En un radio de 24 metros de ti, verás las auras de las ventanas.\n\nSaltas por las ventanas un 10 % más rápido.\n\nCada vez que saltas por una ventana, el tiempo de recarga es de 40/35/30 segundos.",
+      "id": "surv_janelasdeoportunidades",
+      "imagem": "surv/iconperks-janelasdeoportunidades.png",
+      "character_id": "katedenson",
+      "character_imagem": "personagens/kate-denson.png"
     },
     {
       "perk_name": "Fama Acelerada",
@@ -1327,7 +1658,11 @@
         "teste de perícia"
       ],
       "perk_name_es": "Primera línea",
-      "descricao_es": "A veces, es necesario que otros se sacrifiquen por tu propio bien.\n\nCada vez que se enganche otro superviviente, obtienes 1 distintivos. Consumes todos los distintivos tras una prueba de habilidad excelente en un generador. Cada distintivo consumido obtiene una progresión adicional del 5 % con las pruebas de habilidad excelentes al reparar generadores.\n\n\"Primero hay que sacrificar a los débiles. Está escrito en la naturaleza, en los negocios... Muchos se niegan a aceptar esta realidad\". (Yun-Jin)"
+      "descricao_es": "A veces, es necesario que otros se sacrifiquen por tu propio bien.\n\nCada vez que se enganche otro superviviente, obtienes 1 distintivos. Consumes todos los distintivos tras una prueba de habilidad excelente en un generador. Cada distintivo consumido obtiene una progresión adicional del 5 % con las pruebas de habilidad excelentes al reparar generadores.\n\n\"Primero hay que sacrificar a los débiles. Está escrito en la naturaleza, en los negocios... Muchos se niegan a aceptar esta realidad\". (Yun-Jin)",
+      "id": "surv_famaacelerada",
+      "imagem": "surv/iconperks-famaacelerada.png",
+      "character_id": "yunjinlee",
+      "character_imagem": "personagens/yun-jin-lee.png"
     },
     {
       "perk_name": "Autopreservação",
@@ -1342,7 +1677,11 @@
         "rastro"
       ],
       "perk_name_es": "Autoconservación",
-      "descricao_es": "La vida es cruel y es mejor no depender de nadie.\n\nCuando otro superviviente sufra un ataque básico o especial a 16 metros de ti, se activará Autoconservación.\nTus marcas de arañazos, charcos de sangre y gruñidos de dolor se ocultan durante 13/14/15 segundos.\n\n\"Si he aprendido algo en esta industria, es lo siguiente: cuando el hacha empiece a oscilar, agacha la cabeza\". (Yun-Jin)"
+      "descricao_es": "La vida es cruel y es mejor no depender de nadie.\n\nCuando otro superviviente sufra un ataque básico o especial a 16 metros de ti, se activará Autoconservación.\nTus marcas de arañazos, charcos de sangre y gruñidos de dolor se ocultan durante 13/14/15 segundos.\n\n\"Si he aprendido algo en esta industria, es lo siguiente: cuando el hacha empiece a oscilar, agacha la cabeza\". (Yun-Jin)",
+      "id": "surv_autopreservacao",
+      "imagem": "surv/iconperks-autopreservacao.png",
+      "character_id": "yunjinlee",
+      "character_imagem": "personagens/yun-jin-lee.png"
     },
     {
       "perk_name": "Hit de Sucesso",
@@ -1359,7 +1698,11 @@
         "velocidade"
       ],
       "perk_name_es": "Éxito aplastante",
-      "descricao_es": "Cuando tu rival comete un error, tienes que aprovechar la oportunidad.\n\nTras aturdir al asesino con un palé, obtienes un 50 % de Celeridad durante 4 segundos.\nProvoca el efecto de estado Agotamiento durante 30/25/20 segundos.\nEsta habilidad no se puede usar con Agotamiento.\n\nAgotamiento impide que los supervivientes activen habilidades de este tipo.\nCeleridad aumenta la velocidad de movimiento del superviviente.\n\n\"Me he enfrentado a muchos psicópatas trajeados. Tú eres igual, solo que más desagradable y con menos estilo\". (Yun-Jin)"
+      "descricao_es": "Cuando tu rival comete un error, tienes que aprovechar la oportunidad.\n\nTras aturdir al asesino con un palé, obtienes un 50 % de Celeridad durante 4 segundos.\nProvoca el efecto de estado Agotamiento durante 30/25/20 segundos.\nEsta habilidad no se puede usar con Agotamiento.\n\nAgotamiento impide que los supervivientes activen habilidades de este tipo.\nCeleridad aumenta la velocidad de movimiento del superviviente.\n\n\"Me he enfrentado a muchos psicópatas trajeados. Tú eres igual, solo que más desagradable y con menos estilo\". (Yun-Jin)",
+      "id": "surv_hitdesucesso",
+      "imagem": "surv/iconperks-hitdesucesso.png",
+      "character_id": "yunjinlee",
+      "character_imagem": "personagens/yun-jin-lee.png"
     },
     {
       "perk_name": "Contraforça",
@@ -1373,7 +1716,11 @@
         "totem"
       ],
       "perk_name_es": "Contrafuerza",
-      "descricao_es": "Sabes resistir ante un enemigo más fuerte que tú: lo principal es dar caza y acabar con sus refuerzos.\n\nPurifica tótems un 25 % más rápido. Tras purificar un tótem, ves el aura del tótem más lejano a ti durante 10/12/14 segundos y obtienes un 25 % de velocidad adicional acumulable para purificar tótems para el resto de la partida.\n\n\"No me desagrada hacer un poco de detective\". (Jill Valentine)"
+      "descricao_es": "Sabes resistir ante un enemigo más fuerte que tú: lo principal es dar caza y acabar con sus refuerzos.\n\nPurifica tótems un 25 % más rápido. Tras purificar un tótem, ves el aura del tótem más lejano a ti durante 10/12/14 segundos y obtienes un 25 % de velocidad adicional acumulable para purificar tótems para el resto de la partida.\n\n\"No me desagrada hacer un poco de detective\". (Jill Valentine)",
+      "id": "surv_contraforca",
+      "imagem": "surv/iconperks-contraforca.png",
+      "character_id": "jillvalentine",
+      "character_imagem": "personagens/jill-valentine.png"
     },
     {
       "perk_name": "Ressurgimento",
@@ -1387,7 +1734,11 @@
         "gancho"
       ],
       "perk_name_es": "Resurgimiento",
-      "descricao_es": "Has sobrevivido a algo que parecía imposible... y volverás a hacerlo.\n\nObtienes un 50/60/70 % de progreso de curación al instante después de que alguien te desenganche o de que te desenganches por tus propios medios.\n\n\"Ahora es mi turno, bicho asqueroso\". (Jill Valentine)"
+      "descricao_es": "Has sobrevivido a algo que parecía imposible... y volverás a hacerlo.\n\nObtienes un 50/60/70 % de progreso de curación al instante después de que alguien te desenganche o de que te desenganches por tus propios medios.\n\n\"Ahora es mi turno, bicho asqueroso\". (Jill Valentine)",
+      "id": "surv_ressurgimento",
+      "imagem": "surv/iconperks-ressurgimento.png",
+      "character_id": "jillvalentine",
+      "character_imagem": "personagens/jill-valentine.png"
     },
     {
       "perk_name": "Mina Explosiva",
@@ -1404,7 +1755,11 @@
         "atordoar"
       ],
       "perk_name_es": "Mina explosiva",
-      "descricao_es": "Cuando el combate cuerpo a cuerpo no es una opción, siempre se te ocurre alguna alternativa.\n\nMina explosiva se activa tras completar un 40 % de progreso de reparación de los generadores en total.\n\nCuando te sitúes junto a un generador, pulsa el botón de la habilidad activa 2 para instalar una mina explosiva que permanecerá activa durante 100/110/120 segundos.\n\nLos generadores afectados se mostrarán a los supervivientes con un aura amarilla. Solo se puede activar una mina explosiva en un generador.\n\n\n- Cuando el asesino daña un generador, la mina explosiva estalla, aturdiendo y cegando a quienes estén cerca.\n- Mina explosiva se desactiva cuando el asesino daña el generador o cuando se acaba el tiempo.\n\"¡Ahora sí que vas a ver las estrellas!\". (Jill Valentine)"
+      "descricao_es": "Cuando el combate cuerpo a cuerpo no es una opción, siempre se te ocurre alguna alternativa.\n\nMina explosiva se activa tras completar un 40 % de progreso de reparación de los generadores en total.\n\nCuando te sitúes junto a un generador, pulsa el botón de la habilidad activa 2 para instalar una mina explosiva que permanecerá activa durante 100/110/120 segundos.\n\nLos generadores afectados se mostrarán a los supervivientes con un aura amarilla. Solo se puede activar una mina explosiva en un generador.\n\n\n- Cuando el asesino daña un generador, la mina explosiva estalla, aturdiendo y cegando a quienes estén cerca.\n- Mina explosiva se desactiva cuando el asesino daña el generador o cuando se acaba el tiempo.\n\"¡Ahora sí que vas a ver las estrellas!\". (Jill Valentine)",
+      "id": "surv_minaexplosiva",
+      "imagem": "surv/iconperks-minaexplosiva.png",
+      "character_id": "jillvalentine",
+      "character_imagem": "personagens/jill-valentine.png"
     },
     {
       "perk_name": "Matar no Peito",
@@ -1420,7 +1775,11 @@
         "ruído"
       ],
       "perk_name_es": "De tripas corazón",
-      "descricao_es": "Sientes el dolor igual que el resto, pero no quieres que nadie se entere.\n\nNi el superviviente al que estés curando ni tú emitís ningún sonido, ni un gruñido. No hay notificación de ruido en las pruebas de habilidad de curación fallidas y la curación se revierte solo un 3/2/1 %.\n\n\"Puedo hacerlo\". (Leon S. Kennedy)"
+      "descricao_es": "Sientes el dolor igual que el resto, pero no quieres que nadie se entere.\n\nNi el superviviente al que estés curando ni tú emitís ningún sonido, ni un gruñido. No hay notificación de ruido en las pruebas de habilidad de curación fallidas y la curación se revierte solo un 3/2/1 %.\n\n\"Puedo hacerlo\". (Leon S. Kennedy)",
+      "id": "surv_matarnopeito",
+      "imagem": "surv/iconperks-matarnopeito.png",
+      "character_id": "leonscottkennedy",
+      "character_imagem": "personagens/leon-scott-kennedy.png"
     },
     {
       "perk_name": "Granada de Luz",
@@ -1437,7 +1796,11 @@
         "ruído"
       ],
       "perk_name_es": "Granada aturdidora",
-      "descricao_es": "Te has adaptado a un mundo sumido en el caos y a hacer lo que puedes con los escombros.\n\nTras completar un 50/45/40 % de progreso con cualquier generador, se activa Granada aturdidora.\nEntra en una taquilla y pulsa el botón de la habilidad activa 1 para fabricar una granada.\n\n- 1 carga.\n- Explota con un ruido y luz intensos.\n- Crea una notificación de ruido.\n- Puede usarse para distraer o cegar.\nLa granada se queda atrás cuando escapas de la partida.\n\n\"¡Largo de aquí!\". (Leon S. Kennedy)"
+      "descricao_es": "Te has adaptado a un mundo sumido en el caos y a hacer lo que puedes con los escombros.\n\nTras completar un 50/45/40 % de progreso con cualquier generador, se activa Granada aturdidora.\nEntra en una taquilla y pulsa el botón de la habilidad activa 1 para fabricar una granada.\n\n- 1 carga.\n- Explota con un ruido y luz intensos.\n- Crea una notificación de ruido.\n- Puede usarse para distraer o cegar.\nLa granada se queda atrás cuando escapas de la partida.\n\n\"¡Largo de aquí!\". (Leon S. Kennedy)",
+      "id": "surv_granadadeluz",
+      "imagem": "surv/iconperks-granadadeluz.png",
+      "character_id": "leonscottkennedy",
+      "character_imagem": "personagens/leon-scott-kennedy.png"
     },
     {
       "perk_name": "Espírito de Recruta",
@@ -1453,7 +1816,11 @@
         "teste de perícia"
       ],
       "perk_name_es": "Espíritu de novato",
-      "descricao_es": "Prestas mucha atención a los objetivos cuando se escapan.\n\nCompleta 5/4/3 pruebas de habilidad superadas o excelentes mientras reparas generadores para activar Espíritu de novato para el resto de la partida.\nCuando se active, podrás ver el aura de los generadores revertidos.\n\n\"Pondré fin a esto, teniente. Se lo prometo\". (Leon S. Kennedy)"
+      "descricao_es": "Prestas mucha atención a los objetivos cuando se escapan.\n\nCompleta 5/4/3 pruebas de habilidad superadas o excelentes mientras reparas generadores para activar Espíritu de novato para el resto de la partida.\nCuando se active, podrás ver el aura de los generadores revertidos.\n\n\"Pondré fin a esto, teniente. Se lo prometo\". (Leon S. Kennedy)",
+      "id": "surv_espiritoderecruta",
+      "imagem": "surv/iconperks-espiritoderecruta.png",
+      "character_id": "leonscottkennedy",
+      "character_imagem": "personagens/leon-scott-kennedy.png"
     },
     {
       "perk_name": "Clarividência",
@@ -1472,7 +1839,11 @@
         "escotilha"
       ],
       "perk_name_es": "Clarividencia",
-      "descricao_es": "Hay una energía intrínseca en tu interior que percibe más allá de tu visión.\n\nClarividencia se activa cuando purificas o bendices un tótem.\n\nCuando tengas las manos vacías, mantén pulsado el botón Usar objeto para desatar todo tu potencial para percibir auras. Durante un máximo de 10/11/12 segundos, podrás ver las auras de los interruptores de las puertas de salida, los generadores, los ganchos, los cofres y la trampilla en un radio de 64 metros.\n\n\"¿Soy la única que lo ve? ¿De verdad?\". (Mikaela Reid)"
+      "descricao_es": "Hay una energía intrínseca en tu interior que percibe más allá de tu visión.\n\nClarividencia se activa cuando purificas o bendices un tótem.\n\nCuando tengas las manos vacías, mantén pulsado el botón Usar objeto para desatar todo tu potencial para percibir auras. Durante un máximo de 10/11/12 segundos, podrás ver las auras de los interruptores de las puertas de salida, los generadores, los ganchos, los cofres y la trampilla en un radio de 64 metros.\n\n\"¿Soy la única que lo ve? ¿De verdad?\". (Mikaela Reid)",
+      "id": "surv_clarividencia",
+      "imagem": "surv/iconperks-clarividencia.png",
+      "character_id": "mikaelareid",
+      "character_imagem": "personagens/mikaela-reid.png"
     },
     {
       "perk_name": "Bênção: Círculo Curativo",
@@ -1489,7 +1860,11 @@
         "totem abençoado"
       ],
       "perk_name_es": "Bendición: Círculo de curación",
-      "descricao_es": "Una bendición que reconforta en medio de todo el horror.\n\nMantén pulsado el botón de la habilidad 1 cerca de un tótem de maleficio o apagado para bendecirlo y crear un tótem benefactor. Se escucha la melodía del carillón a una distancia de 32 metros.\n\nTodos los supervivientes dentro del alcance del tótem benefactor adquieren un 50/75/100 % de velocidad de curación adicional al curar a otros. Los botiquines no dan ninguna bonificación de curación dentro del alcance del tótem benefactor. Se revelan las auras de los supervivientes heridos a los demás supervivientes cuando estén dentro del alcance del tótem benefactor.\n\nSolo puedes bendecir un tótem cada vez. Todas las habilidades de bendición estarán activas en el tótem benefactor.\n\n\"Prueba esto; es mejor que cualquier porquería que venden en las farmacias\". (Mikaela Reid)"
+      "descricao_es": "Una bendición que reconforta en medio de todo el horror.\n\nMantén pulsado el botón de la habilidad 1 cerca de un tótem de maleficio o apagado para bendecirlo y crear un tótem benefactor. Se escucha la melodía del carillón a una distancia de 32 metros.\n\nTodos los supervivientes dentro del alcance del tótem benefactor adquieren un 50/75/100 % de velocidad de curación adicional al curar a otros. Los botiquines no dan ninguna bonificación de curación dentro del alcance del tótem benefactor. Se revelan las auras de los supervivientes heridos a los demás supervivientes cuando estén dentro del alcance del tótem benefactor.\n\nSolo puedes bendecir un tótem cada vez. Todas las habilidades de bendición estarán activas en el tótem benefactor.\n\n\"Prueba esto; es mejor que cualquier porquería que venden en las farmacias\". (Mikaela Reid)",
+      "id": "surv_bencaocirculocurativo",
+      "imagem": "surv/iconperks-bencaocirculocurativo.png",
+      "character_id": "mikaelareid",
+      "character_imagem": "personagens/mikaela-reid.png"
     },
     {
       "perk_name": "Bênção: Passo Sombrio",
@@ -1507,7 +1882,11 @@
         "totem abençoado"
       ],
       "perk_name_es": "Bendición: Paso sombrío",
-      "descricao_es": "Una bendición que oculta la verdad.\n\nMantén pulsado el botón de la habilidad cerca de un tótem de maleficio o apagado para bendecirlo y crear un tótem benefactor. Se escucha la melodía del carillón a una distancia de 32 metros.\n\nTodos los supervivientes en el rango de alcance del tótem benefactor podrán ocultarle al asesino sus marcas de arañazos y auras. Este efecto dura 2/3/4 segundos tras alejarse del tótem benefactor.\n\nSolo puedes bendecir un tótem cada vez. Todas las habilidades estarán activas en el tótem benefactor.\n\n\"Quédate en las sombras y no dejes ningún rastro\". (Mikaela Reid)"
+      "descricao_es": "Una bendición que oculta la verdad.\n\nMantén pulsado el botón de la habilidad cerca de un tótem de maleficio o apagado para bendecirlo y crear un tótem benefactor. Se escucha la melodía del carillón a una distancia de 32 metros.\n\nTodos los supervivientes en el rango de alcance del tótem benefactor podrán ocultarle al asesino sus marcas de arañazos y auras. Este efecto dura 2/3/4 segundos tras alejarse del tótem benefactor.\n\nSolo puedes bendecir un tótem cada vez. Todas las habilidades estarán activas en el tótem benefactor.\n\n\"Quédate en las sombras y no dejes ningún rastro\". (Mikaela Reid)",
+      "id": "surv_bencaopassosombrio",
+      "imagem": "surv/iconperks-bencaopassosombrio.png",
+      "character_id": "mikaelareid",
+      "character_imagem": "personagens/mikaela-reid.png"
     },
     {
       "perk_name": "Superar",
@@ -1522,7 +1901,11 @@
         "velocidade"
       ],
       "perk_name_es": "Sobreponerse",
-      "descricao_es": "Has calculado cuánta energía puedes arriesgarte a emplear.\n\nCuando sufres heridas, mantienes la bonificación de velocidad de movimiento 2 segundos más.\n\nSobreponerse provoca el efecto de estado Agotamiento durante 60/50/40 segundos.\n\nSobreponerse no se puede usar cuando sufra Agotamiento.\n\nAgotamiento impide que los supervivientes activen habilidades de este tipo.\n\n\"Tras mucho meditar, ¡nos vamos cagando hostias de aquí!\". (Jonah Vasquez)"
+      "descricao_es": "Has calculado cuánta energía puedes arriesgarte a emplear.\n\nCuando sufres heridas, mantienes la bonificación de velocidad de movimiento 2 segundos más.\n\nSobreponerse provoca el efecto de estado Agotamiento durante 60/50/40 segundos.\n\nSobreponerse no se puede usar cuando sufra Agotamiento.\n\nAgotamiento impide que los supervivientes activen habilidades de este tipo.\n\n\"Tras mucho meditar, ¡nos vamos cagando hostias de aquí!\". (Jonah Vasquez)",
+      "id": "surv_superar",
+      "imagem": "surv/iconperks-superar.png",
+      "character_id": "jonahvasquez",
+      "character_imagem": "personagens/jonah-vasquez.png"
     },
     {
       "perk_name": "Ação Corretiva",
@@ -1536,7 +1919,11 @@
         "teste de perícia"
       ],
       "perk_name_es": "Medida correctiva",
-      "descricao_es": "Analizas los problemas rápido y corriges el trabajo de los demás cuando cometen un error.\n\nEmpiezas la partida con 1/2/3 distintivo(s) y obtienes uno por cada prueba de habilidad excelente hasta un máximo de 5.\n\nCuando otro superviviente falla una prueba de habilidad normal, se consume 1 distintivo y su prueba de habilidad fallida se vuelve una prueba de habilidad superada. Además, se te revela su aura durante 6 segundos.\n\n\"Nunca está de más otro par de ojos\". (Jonah Vasquez)"
+      "descricao_es": "Analizas los problemas rápido y corriges el trabajo de los demás cuando cometen un error.\n\nEmpiezas la partida con 1/2/3 distintivo(s) y obtienes uno por cada prueba de habilidad excelente hasta un máximo de 5.\n\nCuando otro superviviente falla una prueba de habilidad normal, se consume 1 distintivo y su prueba de habilidad fallida se vuelve una prueba de habilidad superada. Además, se te revela su aura durante 6 segundos.\n\n\"Nunca está de más otro par de ojos\". (Jonah Vasquez)",
+      "id": "surv_acaocorretiva",
+      "imagem": "surv/iconperks-acaocorretiva.png",
+      "character_id": "jonahvasquez",
+      "character_imagem": "personagens/jonah-vasquez.png"
     },
     {
       "perk_name": "Bênção: Exponencial",
@@ -1552,7 +1939,11 @@
         "totem abençoado"
       ],
       "perk_name_es": "Bendición: Exponencial",
-      "descricao_es": "Cuando parece que ha llegado tu hora, buscas formas de aumentar tus posibilidades.\n\nMantén pulsado el botón de la habilidad cerca de un tótem de maleficio o apagado para bendecirlo y crear un tótem benefactor. Se escucha la melodía del carillón a una distancia de 32 metros.\n\nTodos los supervivientes en el rango de alcance del tótem benefactor se recuperan un 90/95/100 % más rápido y se curan por completo del estado agonizante.\n\nSolo puedes bendecir un tótem a la vez. Todas las habilidades de bendición estarán activas en el tótem benefactor.\n\n\"No vamos a morir aún..., digo yo, vaya\". (Jonah Vasquez)"
+      "descricao_es": "Cuando parece que ha llegado tu hora, buscas formas de aumentar tus posibilidades.\n\nMantén pulsado el botón de la habilidad cerca de un tótem de maleficio o apagado para bendecirlo y crear un tótem benefactor. Se escucha la melodía del carillón a una distancia de 32 metros.\n\nTodos los supervivientes en el rango de alcance del tótem benefactor se recuperan un 90/95/100 % más rápido y se curan por completo del estado agonizante.\n\nSolo puedes bendecir un tótem a la vez. Todas las habilidades de bendición estarán activas en el tótem benefactor.\n\n\"No vamos a morir aún..., digo yo, vaya\". (Jonah Vasquez)",
+      "id": "surv_bencaoexponencial",
+      "imagem": "surv/iconperks-bencaoexponencial.png",
+      "character_id": "jonahvasquez",
+      "character_imagem": "personagens/jonah-vasquez.png"
     },
     {
       "perk_name": "Orientação Paterna",
@@ -1568,7 +1959,11 @@
         "rastro"
       ],
       "perk_name_es": "Consejo paterno",
-      "descricao_es": "Has heredado el don de escuchar a los muertos, y ahora los muertos te advierten del peligro.\n\nTras aturdir al asesino del modo que sea, tus marcas de arañazos, charcos de sangre y gruñidos de dolor se camuflarán durante 5/6/7 segundos."
+      "descricao_es": "Has heredado el don de escuchar a los muertos, y ahora los muertos te advierten del peligro.\n\nTras aturdir al asesino del modo que sea, tus marcas de arañazos, charcos de sangre y gruñidos de dolor se camuflarán durante 5/6/7 segundos.",
+      "id": "surv_orientacaopaterna",
+      "imagem": "surv/iconperks-orientacaopaterna.png",
+      "character_id": "yoichiasakawa",
+      "character_imagem": "personagens/yoichi-asakawa.png"
     },
     {
       "perk_name": "Ligação Empática",
@@ -1582,7 +1977,11 @@
         "cura"
       ],
       "perk_name_es": "Conexión empática",
-      "descricao_es": "Tu presencia se proyecta psíquicamente hacia quienes están en peligro.\n\nCada vez que otro superviviente está herido, podrá ver tu aura.\n\nCuras a otros supervivientes un 30/35/40 % más rápido."
+      "descricao_es": "Tu presencia se proyecta psíquicamente hacia quienes están en peligro.\n\nCada vez que otro superviviente está herido, podrá ver tu aura.\n\nCuras a otros supervivientes un 30/35/40 % más rápido.",
+      "id": "surv_ligacaoempatica",
+      "imagem": "surv/iconperks-ligacaoempatica.png",
+      "character_id": "yoichiasakawa",
+      "character_imagem": "personagens/yoichi-asakawa.png"
     },
     {
       "perk_name": "Bênção: Teoria das Trevas",
@@ -1599,7 +1998,11 @@
         "totem abençoado"
       ],
       "perk_name_es": "Bendición: Teoría oscura",
-      "descricao_es": "Tu concienzudo estudio de lo paranormal te confiere un conocimiento único de otros reinos y planos existenciales.\n\nMantén pulsado el botón de la habilidad cerca de un tótem de maleficio o apagado para bendecirlo y crear un tótem benefactor. La melodía del carillón se escucha a una distancia de 32 metros.\n\nTodos los supervivientes dentro del alcance del tótem benefactor obtienen un 3 % del efecto de estado Celeridad. Este efecto se mantiene durante 2/3/4 segundos tras salir del alcance del tótem benefactor.\n\nSolo puedes bendecir un tótem a la vez. Todas las habilidades de bendición equipadas estarán activas en el tótem benefactor.\n\nCeleridad aumenta la velocidad de movimiento del superviviente."
+      "descricao_es": "Tu concienzudo estudio de lo paranormal te confiere un conocimiento único de otros reinos y planos existenciales.\n\nMantén pulsado el botón de la habilidad cerca de un tótem de maleficio o apagado para bendecirlo y crear un tótem benefactor. La melodía del carillón se escucha a una distancia de 32 metros.\n\nTodos los supervivientes dentro del alcance del tótem benefactor obtienen un 3 % del efecto de estado Celeridad. Este efecto se mantiene durante 2/3/4 segundos tras salir del alcance del tótem benefactor.\n\nSolo puedes bendecir un tótem a la vez. Todas las habilidades de bendición equipadas estarán activas en el tótem benefactor.\n\nCeleridad aumenta la velocidad de movimiento del superviviente.",
+      "id": "surv_bencaoteoriadastrevas",
+      "imagem": "surv/iconperks-bencaoteoriadastrevas.png",
+      "character_id": "yoichiasakawa",
+      "character_imagem": "personagens/yoichi-asakawa.png"
     },
     {
       "perk_name": "Foco Interno",
@@ -1613,7 +2016,11 @@
         "rastro"
       ],
       "perk_name_es": "Concentración interna",
-      "descricao_es": "Has perfeccionado tu capacidad de ver en la neblina de la Devastación.\n\nPuedes ver las marcas de arañazos de otros supervivientes.\n\nCuando el asesino hace que otro superviviente pierda un estado de salud, se te mostrará el aura del asesino durante 6/8/10 segundos.\n\n\"La muerte, los traumas, el miedo... Todo termina aquí, en la interferencia\". (Haddie Kaur, \"Devastadores del abismo\", episodio 11)"
+      "descricao_es": "Has perfeccionado tu capacidad de ver en la neblina de la Devastación.\n\nPuedes ver las marcas de arañazos de otros supervivientes.\n\nCuando el asesino hace que otro superviviente pierda un estado de salud, se te mostrará el aura del asesino durante 6/8/10 segundos.\n\n\"La muerte, los traumas, el miedo... Todo termina aquí, en la interferencia\". (Haddie Kaur, \"Devastadores del abismo\", episodio 11)",
+      "id": "surv_focointerno",
+      "imagem": "surv/iconperks-focointerno.png",
+      "character_id": "haddiekaur",
+      "character_imagem": "personagens/haddie-kaur.png"
     },
     {
       "perk_name": "Manifesto Residual",
@@ -1628,7 +2035,11 @@
         "item"
       ],
       "perk_name_es": "Manifestación residual",
-      "descricao_es": "Toda una vida persiguiendo la oscuridad te ha enseñado que el mejor desinfectante es la luz.\n\nSi consigues aplicar Ceguera al asesino, este sufrirá el efecto de estado Ceguera durante 20/25/30 segundos.\n\nEsta habilidad te permite inspeccionar un cofre abierto en cada partida y recibirás una linterna básica.\n\nCeguera impide que el asesino vea auras.\n\n\"Jamás veré lo que ve Haddie, pero no me importa. Mientras esté con ella, sé que estoy a salvo\". (Jordan Rois, \"Devastadores del abismo\", episodio 5)"
+      "descricao_es": "Toda una vida persiguiendo la oscuridad te ha enseñado que el mejor desinfectante es la luz.\n\nSi consigues aplicar Ceguera al asesino, este sufrirá el efecto de estado Ceguera durante 20/25/30 segundos.\n\nEsta habilidad te permite inspeccionar un cofre abierto en cada partida y recibirás una linterna básica.\n\nCeguera impide que el asesino vea auras.\n\n\"Jamás veré lo que ve Haddie, pero no me importa. Mientras esté con ella, sé que estoy a salvo\". (Jordan Rois, \"Devastadores del abismo\", episodio 5)",
+      "id": "surv_manifestoresidual",
+      "imagem": "surv/iconperks-manifestoresidual.png",
+      "character_id": "haddiekaur",
+      "character_imagem": "personagens/haddie-kaur.png"
     },
     {
       "perk_name": "Zeloso ao Extremo",
@@ -1644,7 +2055,11 @@
         "totem enfeitiçado"
       ],
       "perk_name_es": "Pasión",
-      "descricao_es": "Plantarle cara a la Devastación te motiva y te inspira.\n\nEsta habilidad se activa tras purificar o bendecir un tótem.\n\nTu velocidad de reparación de generadores aumenta un 8/9/10 %. Esta bonificación se duplica si purificas o bendices un tótem de maleficio.\n\nEsta habilidad se desactiva cuando pierdas un estado de salud del modo que sea.\n\n\"La Devastación puede sentirnos. Hay que darse prisa\". (Haddie Kaur, \"Devastadores del abismo\", episodio 9)"
+      "descricao_es": "Plantarle cara a la Devastación te motiva y te inspira.\n\nEsta habilidad se activa tras purificar o bendecir un tótem.\n\nTu velocidad de reparación de generadores aumenta un 8/9/10 %. Esta bonificación se duplica si purificas o bendices un tótem de maleficio.\n\nEsta habilidad se desactiva cuando pierdas un estado de salud del modo que sea.\n\n\"La Devastación puede sentirnos. Hay que darse prisa\". (Haddie Kaur, \"Devastadores del abismo\", episodio 9)",
+      "id": "surv_zelosoaoextremo",
+      "imagem": "surv/iconperks-zelosoaoextremo.png",
+      "character_id": "haddiekaur",
+      "character_imagem": "personagens/haddie-kaur.png"
     },
     {
       "perk_name": "Escuta",
@@ -1661,7 +2076,11 @@
         "notificação"
       ],
       "perk_name_es": "Interceptor",
-      "descricao_es": "Sabes que la mejor forma de adelantarte a otros es vigilar de cerca a la competencia.\n\nInterceptor se activa tras conseguir un 40 % de progreso de reparación de los generadores en total. \n\nCuando te sitúes junto a un generador, pulsa el botón de la habilidad activa 2 para instalar un interceptor que permanecerá activo durante 100/110/120 segundos.\n\nLos generadores afectados se mostrarán a los supervivientes con un aura amarilla. Solo se puede activar un interceptor en un generador.\n\n\n- Cuando el asesino esté en un radio de 14 metros de un generador, se mostrará su aura a todos los supervivientes.\n- Interceptor se desactiva cuando el asesino daña el generador o cuando se acaba el tiempo."
+      "descricao_es": "Sabes que la mejor forma de adelantarte a otros es vigilar de cerca a la competencia.\n\nInterceptor se activa tras conseguir un 40 % de progreso de reparación de los generadores en total. \n\nCuando te sitúes junto a un generador, pulsa el botón de la habilidad activa 2 para instalar un interceptor que permanecerá activo durante 100/110/120 segundos.\n\nLos generadores afectados se mostrarán a los supervivientes con un aura amarilla. Solo se puede activar un interceptor en un generador.\n\n\n- Cuando el asesino esté en un radio de 14 metros de un generador, se mostrará su aura a todos los supervivientes.\n- Interceptor se desactiva cuando el asesino daña el generador o cuando se acaba el tiempo.",
+      "id": "surv_escuta",
+      "imagem": "surv/iconperks-escuta.png",
+      "character_id": "adawong",
+      "character_imagem": "personagens/ada-wong.png"
     },
     {
       "perk_name": "Cura Reativa",
@@ -1674,7 +2093,11 @@
         "cura"
       ],
       "perk_name_es": "Curación reactiva",
-      "descricao_es": "Cuanto más comprometida sea la situación, más ganas tienes de completar la operación.\n\nCuando otro superviviente pierda un estado de salud en un radio de 32 metros de ti mientras estás herido, aumenta automáticamente la velocidad de curación un 40/45/50 % del progreso de curación restante."
+      "descricao_es": "Cuanto más comprometida sea la situación, más ganas tienes de completar la operación.\n\nCuando otro superviviente pierda un estado de salud en un radio de 32 metros de ti mientras estás herido, aumenta automáticamente la velocidad de curación un 40/45/50 % del progreso de curación restante.",
+      "id": "surv_curareativa",
+      "imagem": "surv/iconperks-curareativa.png",
+      "character_id": "adawong",
+      "character_imagem": "personagens/ada-wong.png"
     },
     {
       "perk_name": "Discrição",
@@ -1690,7 +2113,11 @@
         "fim de jogo"
       ],
       "perk_name_es": "Perfil bajo",
-      "descricao_es": "Se te da mejor trabajar sin compañía y sabes cómo desaparecer si estás a solas con tu perseguidor.\n\nEsta habilidad se activará cuando seas el último superviviente en pie. Las marcas de arañazos, charcos de sangre y gruñidos de dolor causados por heridas se camuflarán durante 70/80/90 segundos."
+      "descricao_es": "Se te da mejor trabajar sin compañía y sabes cómo desaparecer si estás a solas con tu perseguidor.\n\nEsta habilidad se activará cuando seas el último superviviente en pie. Las marcas de arañazos, charcos de sangre y gruñidos de dolor causados por heridas se camuflarán durante 70/80/90 segundos.",
+      "id": "surv_discricao",
+      "imagem": "surv/iconperks-discricao.png",
+      "character_id": "adawong",
+      "character_imagem": "personagens/ada-wong.png"
     },
     {
       "perk_name": "Novinho em Folha",
@@ -1705,7 +2132,11 @@
         "baú"
       ],
       "perk_name_es": "Mejor que nuevo",
-      "descricao_es": "Eres una experta en medicina de combate y siempre logras recuperar a tus pacientes.\n\nTras completar una acción curativa en otro superviviente, el superviviente que la reciba obtiene un aumento de velocidad del 40/45/50 % para curar, abrir cofres, purificar y bendecir tótems.\n\nLos supervivientes mantienen la bonificación hasta que pierden un estado de salud."
+      "descricao_es": "Eres una experta en medicina de combate y siempre logras recuperar a tus pacientes.\n\nTras completar una acción curativa en otro superviviente, el superviviente que la reciba obtiene un aumento de velocidad del 40/45/50 % para curar, abrir cofres, purificar y bendecir tótems.\n\nLos supervivientes mantienen la bonificación hasta que pierden un estado de salud.",
+      "id": "surv_novinhoemfolha",
+      "imagem": "surv/iconperks-novinhoemfolha.png",
+      "character_id": "rebeccachambers",
+      "character_imagem": "personagens/rebecca-chambers.png"
     },
     {
       "perk_name": "Reconforto",
@@ -1719,7 +2150,11 @@
         "resgate"
       ],
       "perk_name_es": "Reafirmación",
-      "descricao_es": "Tu presencia ayuda a los aliados a concentrarse y alivia el pánico provocado por situaciones extremas.\n\nCuando estés en un radio de 6 metros de un superviviente colgado, usa el botón de la habilidad activa 2 para pausar el progreso de pugna durante 20/25/30 segundos.\n\nSi está en fase de pugna, también se pausarán las pruebas de habilidad de pugna.\n\nReafirmación solo se puede activar una vez por cada superviviente que esté en un gancho."
+      "descricao_es": "Tu presencia ayuda a los aliados a concentrarse y alivia el pánico provocado por situaciones extremas.\n\nCuando estés en un radio de 6 metros de un superviviente colgado, usa el botón de la habilidad activa 2 para pausar el progreso de pugna durante 20/25/30 segundos.\n\nSi está en fase de pugna, también se pausarán las pruebas de habilidad de pugna.\n\nReafirmación solo se puede activar una vez por cada superviviente que esté en un gancho.",
+      "id": "surv_reconforto",
+      "imagem": "surv/iconperks-reconforto.png",
+      "character_id": "rebeccachambers",
+      "character_imagem": "personagens/rebecca-chambers.png"
     },
     {
       "perk_name": "Hiperfoco",
@@ -1734,7 +2169,11 @@
         "teste de perícia"
       ],
       "perk_name_es": "Hiperconcentración",
-      "descricao_es": "Te entregas por completo a tus obligaciones y buscas el modo de ser más eficiente que los demás.\n\nTras superar una prueba de habilidad excelente mientras reparas o curas, esta habilidad obtiene 1 distintivo, hasta un máximo de 6 distintivos. Cada distintivo aumenta la probabilidad de activar la prueba de habilidad un 4 %, la velocidad de cursor de las pruebas de habilidad un 4 % y la progresión adicional de las pruebas de habilidad excelentes un 10/20/30 % de su valor base.\n\nLa habilidad pierde todos los distintivos si la prueba de habilidad normal sale bien, si la prueba de habilidad falla o si la acción se detiene del modo que sea."
+      "descricao_es": "Te entregas por completo a tus obligaciones y buscas el modo de ser más eficiente que los demás.\n\nTras superar una prueba de habilidad excelente mientras reparas o curas, esta habilidad obtiene 1 distintivo, hasta un máximo de 6 distintivos. Cada distintivo aumenta la probabilidad de activar la prueba de habilidad un 4 %, la velocidad de cursor de las pruebas de habilidad un 4 % y la progresión adicional de las pruebas de habilidad excelentes un 10/20/30 % de su valor base.\n\nLa habilidad pierde todos los distintivos si la prueba de habilidad normal sale bien, si la prueba de habilidad falla o si la acción se detiene del modo que sea.",
+      "id": "surv_hiperfoco",
+      "imagem": "surv/iconperks-hiperfoco.png",
+      "character_id": "rebeccachambers",
+      "character_imagem": "personagens/rebecca-chambers.png"
     },
     {
       "perk_name": "Energia Potencial",
@@ -1748,7 +2187,11 @@
         "reparo"
       ],
       "perk_name_es": "Energía potencial",
-      "descricao_es": "Tus habilidades arcanas se han adaptado al reino del Ente tras siglos deambulando por él y te otorgan un control único sobre diversos dispositivos.\n\nAl reparar, pulsa el botón de la habilidad activa 2 para obtener distintivos en lugar de reparar el generador, con un máximo de 10/15/20 distintivos.\n\nCuando tengas al menos 1 distintivo, pulsa el botón de la habilidad activa 2 para consumir todos los distintivos y reparar el generador un 1 % por distintivo gastado.\n\nCuando pierdas un estado de salud, perderás todos los distintivos.\n\n\"Cuanto más te adentras en lo desconocido, más te das cuenta de que todo está conectado...\". (Vittorio Toscano)"
+      "descricao_es": "Tus habilidades arcanas se han adaptado al reino del Ente tras siglos deambulando por él y te otorgan un control único sobre diversos dispositivos.\n\nAl reparar, pulsa el botón de la habilidad activa 2 para obtener distintivos en lugar de reparar el generador, con un máximo de 10/15/20 distintivos.\n\nCuando tengas al menos 1 distintivo, pulsa el botón de la habilidad activa 2 para consumir todos los distintivos y reparar el generador un 1 % por distintivo gastado.\n\nCuando pierdas un estado de salud, perderás todos los distintivos.\n\n\"Cuanto más te adentras en lo desconocido, más te das cuenta de que todo está conectado...\". (Vittorio Toscano)",
+      "id": "surv_energiapotencial",
+      "imagem": "surv/iconperks-energiapotencial.png",
+      "character_id": "vittoriotoscano",
+      "character_imagem": "personagens/vittorio-toscano.png"
     },
     {
       "perk_name": "Sabedoria da Névoa",
@@ -1764,7 +2207,11 @@
         "teste de perícia"
       ],
       "perk_name_es": "Neblinoso",
-      "descricao_es": "Lo has visto todo durante estos años en la niebla y, cuando logras concentrarte, lo recuerdas casi todo.\n\nSi superas una prueba de habilidad excelente mientras reparas un generador, se te mostrará el aura del asesino durante 4/5/6 segundos.\n\n\"He visto mucha crueldad... y he hallado otro camino\". (Vittorio Toscano)"
+      "descricao_es": "Lo has visto todo durante estos años en la niebla y, cuando logras concentrarte, lo recuerdas casi todo.\n\nSi superas una prueba de habilidad excelente mientras reparas un generador, se te mostrará el aura del asesino durante 4/5/6 segundos.\n\n\"He visto mucha crueldad... y he hallado otro camino\". (Vittorio Toscano)",
+      "id": "surv_sabedoriadanevoa",
+      "imagem": "surv/iconperks-sabedoriadanevoa.png",
+      "character_id": "vittoriotoscano",
+      "character_imagem": "personagens/vittorio-toscano.png"
     },
     {
       "perk_name": "Gambito Rápido",
@@ -1780,7 +2227,11 @@
         "perseguição"
       ],
       "perk_name_es": "Táctica veloz",
-      "descricao_es": "Sabes cómo mantener la atención del asesino y los demás confían en ti para que nada ni nadie les interrumpa.\n\nCuando el asesino te persigue, ves el aura de otros supervivientes. Los supervivientes que reparan un generador obtienen un 3/4/5 % de velocidad de reparación adicional.\n\nEsta habilidad tiene un tiempo de recarga de 40 segundos cuando pierdas un estado de salud.\n\n\"No debemos recurrir a la violencia. Dejad que os lo muestre\". (Vittorio Toscano)"
+      "descricao_es": "Sabes cómo mantener la atención del asesino y los demás confían en ti para que nada ni nadie les interrumpa.\n\nCuando el asesino te persigue, ves el aura de otros supervivientes. Los supervivientes que reparan un generador obtienen un 3/4/5 % de velocidad de reparación adicional.\n\nEsta habilidad tiene un tiempo de recarga de 40 segundos cuando pierdas un estado de salud.\n\n\"No debemos recurrir a la violencia. Dejad que os lo muestre\". (Vittorio Toscano)",
+      "id": "surv_gambitorapido",
+      "imagem": "surv/iconperks-gambitorapido.png",
+      "character_id": "vittoriotoscano",
+      "character_imagem": "personagens/vittorio-toscano.png"
     },
     {
       "perk_name": "Sem Restições",
@@ -1795,7 +2246,11 @@
         "furtividade"
       ],
       "perk_name_es": "Desátame",
-      "descricao_es": "Te metes en muchos problemas, pero sabes salir de ellos. \n\nTras realizar un salto acelerado durante una persecución, se activa esta habilidad.\n\nMientras la habilidad está activa, tus saltos acelerados no harán ruido durante 4/5/6 segundos como máximo. Si logras realizar un salto acelerado en ese momento, se reinicia el temporizador.\n\nEsta habilidad tiene un tiempo de recarga de 45 segundos. \n\n\"Sé cómo podemos salir de aquí. Rápido, sígueme\". (Thalita Lyra)"
+      "descricao_es": "Te metes en muchos problemas, pero sabes salir de ellos. \n\nTras realizar un salto acelerado durante una persecución, se activa esta habilidad.\n\nMientras la habilidad está activa, tus saltos acelerados no harán ruido durante 4/5/6 segundos como máximo. Si logras realizar un salto acelerado en ese momento, se reinicia el temporizador.\n\nEsta habilidad tiene un tiempo de recarga de 45 segundos. \n\n\"Sé cómo podemos salir de aquí. Rápido, sígueme\". (Thalita Lyra)",
+      "id": "surv_semresticoes",
+      "imagem": "surv/iconperks-semresticoes.png",
+      "character_id": "thalitalyra",
+      "character_imagem": "personagens/thalita-lyra.png"
     },
     {
       "perk_name": "Competição Amigável",
@@ -1809,7 +2264,11 @@
         "reparo"
       ],
       "perk_name_es": "Rivalidad amistosa",
-      "descricao_es": "Disfrutas con el espíritu competitivo de la comunidad e inspiras a que otros hagan lo mismo.\n\nCuando terminas de reparar un generador con al menos un superviviente más, se activa esta habilidad.\n\nTú y los otros supervivientes que terminen de reparar el generador contigo obtenéis un aumento de la velocidad de progreso de reparación del 10 % durante 80/85/90 segundos.\n\nLos supervivientes solo pueden tener activa una instancia de esta habilidad al mismo tiempo.\n\n\"Venga, vamos allá\". (Thalita Lyra)"
+      "descricao_es": "Disfrutas con el espíritu competitivo de la comunidad e inspiras a que otros hagan lo mismo.\n\nCuando terminas de reparar un generador con al menos un superviviente más, se activa esta habilidad.\n\nTú y los otros supervivientes que terminen de reparar el generador contigo obtenéis un aumento de la velocidad de progreso de reparación del 10 % durante 80/85/90 segundos.\n\nLos supervivientes solo pueden tener activa una instancia de esta habilidad al mismo tiempo.\n\n\"Venga, vamos allá\". (Thalita Lyra)",
+      "id": "surv_competicaoamigavel",
+      "imagem": "surv/iconperks-competicaoamigavel.png",
+      "character_id": "thalitalyra",
+      "character_imagem": "personagens/thalita-lyra.png"
     },
     {
       "perk_name": "Trabalho em Equipe: Poder de Dois",
@@ -1825,7 +2284,11 @@
         "trabalho em equipe"
       ],
       "perk_name_es": "Trabajo en equipo: Poder dual",
-      "descricao_es": "Es difícil seguirte el ritmo, pero la gente nunca se cansa de intentarlo.\n\nCuando terminas de curar a otro superviviente, ambos obtenéis 5 % de Celeridad, siempre y cuando permanezcáis en un radio 8/12/16 metros el uno del otro\n\nEste efecto se mantiene durante 4 segundos al salir del rango de alcance.\n\nEste efecto no se acumula.\nCeleridad aumenta la velocidad de movimiento del superviviente.\n\n\"¿Estás bien? Entonces, no te detengas\". (Thalita Lyra)"
+      "descricao_es": "Es difícil seguirte el ritmo, pero la gente nunca se cansa de intentarlo.\n\nCuando terminas de curar a otro superviviente, ambos obtenéis 5 % de Celeridad, siempre y cuando permanezcáis en un radio 8/12/16 metros el uno del otro\n\nEste efecto se mantiene durante 4 segundos al salir del rango de alcance.\n\nEste efecto no se acumula.\nCeleridad aumenta la velocidad de movimiento del superviviente.\n\n\"¿Estás bien? Entonces, no te detengas\". (Thalita Lyra)",
+      "id": "surv_trabalhoemequipepoderdedois",
+      "imagem": "surv/iconperks-trabalhoemequipepoderdedois.png",
+      "character_id": "thalitalyra",
+      "character_imagem": "personagens/thalita-lyra.png"
     },
     {
       "perk_name": "Jogador Tático",
@@ -1841,7 +2304,11 @@
         "velocidade"
       ],
       "perk_name_es": "Jugador secundario",
-      "descricao_es": "No sueles ser el centro de atención. En algunos casos, resulta positivo.\n\nCuando el asesino recoge a otro superviviente, Jugador secundario se activa durante 10 segundos.\n\nCuando empiezas a correr, obtienes un 50 % de Celeridad durante 5 segundos.\n\nNo se puede usar esta habilidad mientras sufres Agotamiento.\n\nEsta habilidad provoca el efecto de estado Agotamiento durante 30/25/20 segundos. \n\nAgotamiento impide que los supervivientes activen habilidades de este tipo.\nCeleridad aumenta la velocidad de movimiento del superviviente.\n\n\"¿Te has olvidado de mí?\". (Renato Lyra)"
+      "descricao_es": "No sueles ser el centro de atención. En algunos casos, resulta positivo.\n\nCuando el asesino recoge a otro superviviente, Jugador secundario se activa durante 10 segundos.\n\nCuando empiezas a correr, obtienes un 50 % de Celeridad durante 5 segundos.\n\nNo se puede usar esta habilidad mientras sufres Agotamiento.\n\nEsta habilidad provoca el efecto de estado Agotamiento durante 30/25/20 segundos. \n\nAgotamiento impide que los supervivientes activen habilidades de este tipo.\nCeleridad aumenta la velocidad de movimiento del superviviente.\n\n\"¿Te has olvidado de mí?\". (Renato Lyra)",
+      "id": "surv_jogadortatico",
+      "imagem": "surv/iconperks-jogadortatico.png",
+      "character_id": "renatolyra",
+      "character_imagem": "personagens/renato-lyra.png"
     },
     {
       "perk_name": "Disparada Sangrenta",
@@ -1855,7 +2322,11 @@
         "gancho"
       ],
       "perk_name_es": "Torrente de sangre",
-      "descricao_es": "Tu mente y tu cuerpo se han perfeccionado para lograr grandes hazañas, lo que te permite continuar y realizar un esfuerzo adicional cuando sea necesario.\n\nTras desengancharte, Torrente de sangre se activa durante los próximos 40/50/60 segundos.\n\nMientras sufres el efecto de estado Agotamiento, pulsa el botón de la habilidad activa 1 para recuperarte de Agotamiento al instante.\n\nEsta habilidad se desactiva al usarse o realizar una acción llamativa.\n\nTorrente de sangre se desactiva si se activan las puertas de salida.\n\nAgotamiento impide que los supervivientes activen habilidades de este tipo.\n\n\"Debo... continuar\". (Renato Lyra)"
+      "descricao_es": "Tu mente y tu cuerpo se han perfeccionado para lograr grandes hazañas, lo que te permite continuar y realizar un esfuerzo adicional cuando sea necesario.\n\nTras desengancharte, Torrente de sangre se activa durante los próximos 40/50/60 segundos.\n\nMientras sufres el efecto de estado Agotamiento, pulsa el botón de la habilidad activa 1 para recuperarte de Agotamiento al instante.\n\nEsta habilidad se desactiva al usarse o realizar una acción llamativa.\n\nTorrente de sangre se desactiva si se activan las puertas de salida.\n\nAgotamiento impide que los supervivientes activen habilidades de este tipo.\n\n\"Debo... continuar\". (Renato Lyra)",
+      "id": "surv_disparadasangrenta",
+      "imagem": "surv/iconperks-disparadasangrenta.png",
+      "character_id": "renatolyra",
+      "character_imagem": "personagens/renato-lyra.png"
     },
     {
       "perk_name": "Trabalho em Equipe: Furtividade Coletiva",
@@ -1871,7 +2342,11 @@
         "trabalho em equipe"
       ],
       "perk_name_es": "Trabajo en equipo: Sigilo colectivo",
-      "descricao_es": "Cuando alguien te ayuda, reaccionas del mismo modo.\n\nCuando un superviviente termina de curarte, ninguno de los dos dejáis marcas de arañazos, siempre y cuando permanezcáis en un radio 8/12/16 metros el uno del otro.\n\nEste efecto se mantiene durante 4 segundos al salir del rango de alcance.\n\nEste efecto no se acumula.\n\n\"Estoy bien, estoy bien... Intenta no llamar la atención\". (Renato Lyra)"
+      "descricao_es": "Cuando alguien te ayuda, reaccionas del mismo modo.\n\nCuando un superviviente termina de curarte, ninguno de los dos dejáis marcas de arañazos, siempre y cuando permanezcáis en un radio 8/12/16 metros el uno del otro.\n\nEste efecto se mantiene durante 4 segundos al salir del rango de alcance.\n\nEste efecto no se acumula.\n\n\"Estoy bien, estoy bien... Intenta no llamar la atención\". (Renato Lyra)",
+      "id": "surv_trabalhoemequipefurtividadecoletiva",
+      "imagem": "surv/iconperks-trabalhoemequipefurtividadecoletiva.png",
+      "character_id": "renatolyra",
+      "character_imagem": "personagens/renato-lyra.png"
     },
     {
       "perk_name": "Feito para Isso",
@@ -1888,7 +2363,11 @@
         "velocidade"
       ],
       "perk_name_es": "Hecho para esto",
-      "descricao_es": "Has nacido para sobrevivir y te han criado para adaptarte.\n\nHecho para esto se activa cuando estás herido.\n\n\n- Después de curar a otro superviviente, obtienes el efecto de estado Resistencia durante 6/8/10 segundos.\n- Mientras tienes Herida profunda, tienes un 3 % de Celeridad.\n\nResistencia impide que se derribe a un superviviente y le causa Herida profunda.\nHerida profunda hará que el superviviente entre en estado agonizante excepto si se recupera antes de que se acabe el tiempo.\nCeleridad aumenta la velocidad de movimiento del superviviente.\n\n\"No he venido para ser la merienda de ningún robot\". (Gabriel Soma)"
+      "descricao_es": "Has nacido para sobrevivir y te han criado para adaptarte.\n\nHecho para esto se activa cuando estás herido.\n\n\n- Después de curar a otro superviviente, obtienes el efecto de estado Resistencia durante 6/8/10 segundos.\n- Mientras tienes Herida profunda, tienes un 3 % de Celeridad.\n\nResistencia impide que se derribe a un superviviente y le causa Herida profunda.\nHerida profunda hará que el superviviente entre en estado agonizante excepto si se recupera antes de que se acabe el tiempo.\nCeleridad aumenta la velocidad de movimiento del superviviente.\n\n\"No he venido para ser la merienda de ningún robot\". (Gabriel Soma)",
+      "id": "surv_feitoparaisso",
+      "imagem": "surv/iconperks-feitoparaisso.png",
+      "character_id": "gabrielsoma",
+      "character_imagem": "personagens/gabriel-soma.png"
     },
     {
       "perk_name": "Sucateiro",
@@ -1905,7 +2384,11 @@
         "item"
       ],
       "perk_name_es": "Buscador",
-      "descricao_es": "Donde otros ven chatarra, tú ves valiosas herramientas improvisadas.\n\nMientras sostienes una caja de herramientas vacía, se activa Buscador.\n\nSi superas una prueba de habilidad excelente mientras reparas, obtienes 1 distintivo, con un máximo de 5.\n\nCuando consigues la cantidad máxima de distintivos, pierdes todos los distintivos y tu caja de herramientas se recarga automáticamente del todo. A continuación, tu velocidad de reparación de generadores es un 50 % más lenta durante 40/35/30 segundos.\n\nEsta habilidad te otorga la habilidad de inspeccionar un cofre abierto una vez por partida y conseguirás una caja de herramientas básica garantizada.\n\n\"Me parece increíble las cosas que tira la gente por aquí\". (Gabriel Soma)"
+      "descricao_es": "Donde otros ven chatarra, tú ves valiosas herramientas improvisadas.\n\nMientras sostienes una caja de herramientas vacía, se activa Buscador.\n\nSi superas una prueba de habilidad excelente mientras reparas, obtienes 1 distintivo, con un máximo de 5.\n\nCuando consigues la cantidad máxima de distintivos, pierdes todos los distintivos y tu caja de herramientas se recarga automáticamente del todo. A continuación, tu velocidad de reparación de generadores es un 50 % más lenta durante 40/35/30 segundos.\n\nEsta habilidad te otorga la habilidad de inspeccionar un cofre abierto una vez por partida y conseguirás una caja de herramientas básica garantizada.\n\n\"Me parece increíble las cosas que tira la gente por aquí\". (Gabriel Soma)",
+      "id": "surv_sucateiro",
+      "imagem": "surv/iconperks-sucateiro.png",
+      "character_id": "gabrielsoma",
+      "character_imagem": "personagens/gabriel-soma.png"
     },
     {
       "perk_name": "Solução de Problemas",
@@ -1921,7 +2404,11 @@
         "barricada"
       ],
       "perk_name_es": "Solucionador de problemas",
-      "descricao_es": "No existe distracción que pueda alejarte de tu tarea principal.\n\nCuando te persigue el asesino, se activa Solucionador de problemas.\n\n\n- Verás el aura del generador con más progreso. \n- También verás el aura del asesino durante 4/5/6 segundos tras hacer caer un palé.\nEl efecto dura 6/8/10 segundos después de estar en una persecución, y entonces se desactiva.\n\n\"Si no lo hago yo, aquí nadie mueve un dedo\". (Gabriel Soma)"
+      "descricao_es": "No existe distracción que pueda alejarte de tu tarea principal.\n\nCuando te persigue el asesino, se activa Solucionador de problemas.\n\n\n- Verás el aura del generador con más progreso. \n- También verás el aura del asesino durante 4/5/6 segundos tras hacer caer un palé.\nEl efecto dura 6/8/10 segundos después de estar en una persecución, y entonces se desactiva.\n\n\"Si no lo hago yo, aquí nadie mueve un dedo\". (Gabriel Soma)",
+      "id": "surv_solucaodeproblemas",
+      "imagem": "surv/iconperks-solucaodeproblemas.png",
+      "character_id": "gabrielsoma",
+      "character_imagem": "personagens/gabriel-soma.png"
     },
     {
       "perk_name": "Dramaturgia",
@@ -1938,7 +2425,11 @@
         "velocidade"
       ],
       "perk_name_es": "Dramaturgia",
-      "descricao_es": "Cuando la gente te llama para un proyecto, es porque esperan que le des un toque mágico a tu actuación.\n\nDramaturgia se activa mientras estás ileso.\n\nMientras corres, pulsa el botón de la habilidad activa 2 para correr levantando las rodillas durante 0,5 segundos y después obtener un 25 % de Celeridad durante 2 segundos, seguido de un efecto desconocido.\n\n- Obtienes Vulnerabilidad durante 12 segundos.\n- Obtienes un 25 % de Celeridad durante 2 segundos.\n- Gritas, pero no pasa nada.\n- Consigues un segundo objeto raro con accesorios aleatorios y sueltas el objeto que lleves sujeto.El mismo efecto no puede ocurrir dos veces seguidas.\n\nDramaturgia provoca Agotamiento durante 60/50/40 segundos. No se puede usar mientras sufres Agotamiento.\n\nLos supervivientes con Vulnerabilidad se derribarán con ataques básicos aunque no tengan heridas.\nCeleridad aumenta la velocidad de movimiento del superviviente.\nAgotamiento impide que los supervivientes activen habilidades que provoquen Agotamiento.\n\n\"Me dijeron que aceptara el papel, que sería una buena película y que qué sería lo peor que podría pasar...\". (Nicolas Cage)"
+      "descricao_es": "Cuando la gente te llama para un proyecto, es porque esperan que le des un toque mágico a tu actuación.\n\nDramaturgia se activa mientras estás ileso.\n\nMientras corres, pulsa el botón de la habilidad activa 2 para correr levantando las rodillas durante 0,5 segundos y después obtener un 25 % de Celeridad durante 2 segundos, seguido de un efecto desconocido.\n\n- Obtienes Vulnerabilidad durante 12 segundos.\n- Obtienes un 25 % de Celeridad durante 2 segundos.\n- Gritas, pero no pasa nada.\n- Consigues un segundo objeto raro con accesorios aleatorios y sueltas el objeto que lleves sujeto.El mismo efecto no puede ocurrir dos veces seguidas.\n\nDramaturgia provoca Agotamiento durante 60/50/40 segundos. No se puede usar mientras sufres Agotamiento.\n\nLos supervivientes con Vulnerabilidad se derribarán con ataques básicos aunque no tengan heridas.\nCeleridad aumenta la velocidad de movimiento del superviviente.\nAgotamiento impide que los supervivientes activen habilidades que provoquen Agotamiento.\n\n\"Me dijeron que aceptara el papel, que sería una buena película y que qué sería lo peor que podría pasar...\". (Nicolas Cage)",
+      "id": "surv_dramaturgia",
+      "imagem": "surv/iconperks-dramaturgia.png",
+      "character_id": "nicolascage",
+      "character_imagem": "personagens/nicolas-cage.png"
     },
     {
       "perk_name": "Reviravolta",
@@ -1956,7 +2447,11 @@
         "morrendo"
       ],
       "perk_name_es": "Giro argumental",
-      "descricao_es": "Los grandes momentos son algo vital, pero sabes que, a veces, un toque de sutileza puede tener el mismo efecto. \n\nGiro argumental se activa cuando te hieren.\n\nPulsa el botón de la habilidad 2 mientras estás inmóvil y de cuclillas para entrar sigilosamente en el estado agonizante.\n\nCuando utilizas Giro argumental para entrar en estado agonizante: no dejas charcos de sangre ni haces ruido, y puedes recuperarte del todo del estado agonizante con un 25 % más de velocidad.\n\nCuando te recuperas por tu cuenta utilizando Giro argumental, te curas al instante y obtienes un 50 % de Celeridad durante 2/3/4 segundos.\n\nEsta habilidad se desactiva si te recuperas por tu cuenta del modo que sea.\nEsta habilidad se vuelve a activar cuando se activen las puertas de salida.\nCeleridad aumenta la velocidad de movimiento del superviviente.\n\n\"Creo que este lugar de rodaje te va a resultar... cautivador\". (Pauline Stamper)"
+      "descricao_es": "Los grandes momentos son algo vital, pero sabes que, a veces, un toque de sutileza puede tener el mismo efecto. \n\nGiro argumental se activa cuando te hieren.\n\nPulsa el botón de la habilidad 2 mientras estás inmóvil y de cuclillas para entrar sigilosamente en el estado agonizante.\n\nCuando utilizas Giro argumental para entrar en estado agonizante: no dejas charcos de sangre ni haces ruido, y puedes recuperarte del todo del estado agonizante con un 25 % más de velocidad.\n\nCuando te recuperas por tu cuenta utilizando Giro argumental, te curas al instante y obtienes un 50 % de Celeridad durante 2/3/4 segundos.\n\nEsta habilidad se desactiva si te recuperas por tu cuenta del modo que sea.\nEsta habilidad se vuelve a activar cuando se activen las puertas de salida.\nCeleridad aumenta la velocidad de movimiento del superviviente.\n\n\"Creo que este lugar de rodaje te va a resultar... cautivador\". (Pauline Stamper)",
+      "id": "surv_reviravolta",
+      "imagem": "surv/iconperks-reviravolta.png",
+      "character_id": "nicolascage",
+      "character_imagem": "personagens/nicolas-cage.png"
     },
     {
       "perk_name": "Parceiro de Cena",
@@ -1971,7 +2466,11 @@
         "notificação"
       ],
       "perk_name_es": "Compañero de escena",
-      "descricao_es": "Te encierras con tu coprotagonista, os metéis en el papel y reaccionáis mutuamente a un nivel más profundo.\n\nCompañero de escena se activa cuando estés en el radio de terror del asesino.\n\nCada vez que miras al asesino, gritas y después ves el aura del asesino durante 4/5/6 segundos.\n\nHay una probabilidad de que vuelvas a gritar otra vez. Si lo haces, verás el aura del asesino durante 2 segundos adicionales.\n\nA continuación, Compañero de escena tiene un tiempo de recarga de 40 segundos.\n\n\"¡Esto no está en el guion!\". (Nicolas Cage)"
+      "descricao_es": "Te encierras con tu coprotagonista, os metéis en el papel y reaccionáis mutuamente a un nivel más profundo.\n\nCompañero de escena se activa cuando estés en el radio de terror del asesino.\n\nCada vez que miras al asesino, gritas y después ves el aura del asesino durante 4/5/6 segundos.\n\nHay una probabilidad de que vuelvas a gritar otra vez. Si lo haces, verás el aura del asesino durante 2 segundos adicionales.\n\nA continuación, Compañero de escena tiene un tiempo de recarga de 40 segundos.\n\n\"¡Esto no está en el guion!\". (Nicolas Cage)",
+      "id": "surv_parceirodecena",
+      "imagem": "surv/iconperks-parceirodecena.png",
+      "character_id": "nicolascage",
+      "character_imagem": "personagens/nicolas-cage.png"
     },
     {
       "perk_name": "Estrela da Sorte",
@@ -1989,7 +2488,11 @@
         "rastro"
       ],
       "perk_name_es": "Estrella de la suerte",
-      "descricao_es": "Sabes cómo mantener la calma ante un peligro incomprensible.\n\nCuando te escondes en una taquilla, no emites gruñidos de dolor.\n\nTras salir de la taquilla, ves el aura del generador más cercano y de todos los supervivientes, no dejas charcos de sangre ni emites gruñidos de dolor durante 30 segundos.\n\nEsta habilidad tiene un tiempo de recarga de 35/30/25 segundos.\n\n\"Tú eres... mi estrella de la suerte...\". (Ellen Ripley)"
+      "descricao_es": "Sabes cómo mantener la calma ante un peligro incomprensible.\n\nCuando te escondes en una taquilla, no emites gruñidos de dolor.\n\nTras salir de la taquilla, ves el aura del generador más cercano y de todos los supervivientes, no dejas charcos de sangre ni emites gruñidos de dolor durante 30 segundos.\n\nEsta habilidad tiene un tiempo de recarga de 35/30/25 segundos.\n\n\"Tú eres... mi estrella de la suerte...\". (Ellen Ripley)",
+      "id": "surv_estreladasorte",
+      "imagem": "surv/iconperks-estreladasorte.png",
+      "character_id": "ellenripley",
+      "character_imagem": "personagens/ellen-ripley.png"
     },
     {
       "perk_name": "Pés Leves",
@@ -2003,7 +2506,11 @@
         "velocidade"
       ],
       "perk_name_es": "Ligera de pies",
-      "descricao_es": "Has aprendido a ser discreta por haberte encontrado en tu camino a asesinos letales.\n\nEsta habilidad se activa cuando estás ilesa.\n\nTus pisadas al correr no emiten ningún sonido.\n\nEsta habilidad tiene un tiempo de recarga de 14/12/10 segundos tras realizar una acción rápida.\n\n\"Vamos, gatito\". (Ellen Ripley)"
+      "descricao_es": "Has aprendido a ser discreta por haberte encontrado en tu camino a asesinos letales.\n\nEsta habilidad se activa cuando estás ilesa.\n\nTus pisadas al correr no emiten ningún sonido.\n\nEsta habilidad tiene un tiempo de recarga de 14/12/10 segundos tras realizar una acción rápida.\n\n\"Vamos, gatito\". (Ellen Ripley)",
+      "id": "surv_pesleves",
+      "imagem": "surv/iconperks-pesleves.png",
+      "character_id": "ellenripley",
+      "character_imagem": "personagens/ellen-ripley.png"
     },
     {
       "perk_name": "Armadilha Química",
@@ -2021,7 +2528,11 @@
         "velocidade"
       ],
       "perk_name_es": "Trampa química",
-      "descricao_es": "En la niebla, una oficial tiene que saber aprovechar los materiales de los que dispone.\n\nTrampa química se activa tras completar un 20 % de progreso de los generadores en total.\n\nCuando te sitúes junto a un palé derribado, pulsa el botón de la habilidad activa 2 para instalar una trampa que permanecerá activa durante 40/50/60 segundos.\n\nLos palés afectados se mostrarán a los supervivientes con un aura amarilla. Solo puede haber activa una trampa química en un palé.\n\nCuando el asesino realiza la acción de romper en el palé, la trampa química explota y sufre un 50 % de Entorpecimiento durante 4 segundos.\n\nEntorpecimiento reduce la velocidad de movimiento del asesino.\n\n\"¿Cómo lo matamos, Ash?\". (Ellen Ripley)"
+      "descricao_es": "En la niebla, una oficial tiene que saber aprovechar los materiales de los que dispone.\n\nTrampa química se activa tras completar un 20 % de progreso de los generadores en total.\n\nCuando te sitúes junto a un palé derribado, pulsa el botón de la habilidad activa 2 para instalar una trampa que permanecerá activa durante 40/50/60 segundos.\n\nLos palés afectados se mostrarán a los supervivientes con un aura amarilla. Solo puede haber activa una trampa química en un palé.\n\nCuando el asesino realiza la acción de romper en el palé, la trampa química explota y sufre un 50 % de Entorpecimiento durante 4 segundos.\n\nEntorpecimiento reduce la velocidad de movimiento del asesino.\n\n\"¿Cómo lo matamos, Ash?\". (Ellen Ripley)",
+      "id": "surv_armadilhaquimica",
+      "imagem": "surv/iconperks-armadilhaquimica.png",
+      "character_id": "ellenripley",
+      "character_imagem": "personagens/ellen-ripley.png"
     },
     {
       "perk_name": "Campeão da Luz",
@@ -2037,7 +2548,11 @@
         "velocidade"
       ],
       "perk_name_es": "Campeón de la luz",
-      "descricao_es": "El brillo de la linterna parece diferente, como si despidiera algo de calor.\n\nCuando alumbras con una linterna, obtienes un 50 % de Celeridad.\n\nCuando logras cegar al asesino, este también sufre un 20 % de Entorpecimiento durante 6 segundos. \n\nDespués esta habilidad tiene un tiempo de recarga de 60/50/40 segundos.\n\nCeleridad aumenta la velocidad de movimiento del superviviente.\nEntorpecimiento reduce la velocidad de movimiento del asesino.\n\n\"Agarré la linterna como si me fuera la vida en ello, decidido a impedir que se acercase más\". (Departure)"
+      "descricao_es": "El brillo de la linterna parece diferente, como si despidiera algo de calor.\n\nCuando alumbras con una linterna, obtienes un 50 % de Celeridad.\n\nCuando logras cegar al asesino, este también sufre un 20 % de Entorpecimiento durante 6 segundos. \n\nDespués esta habilidad tiene un tiempo de recarga de 60/50/40 segundos.\n\nCeleridad aumenta la velocidad de movimiento del superviviente.\nEntorpecimiento reduce la velocidad de movimiento del asesino.\n\n\"Agarré la linterna como si me fuera la vida en ello, decidido a impedir que se acercase más\". (Departure)",
+      "id": "surv_campeaodaluz",
+      "imagem": "surv/iconperks-campeaodaluz.png",
+      "character_id": "alanwake",
+      "character_imagem": "personagens/alan-wake.png"
     },
     {
       "perk_name": "Bênção: Iluminação",
@@ -2055,7 +2570,11 @@
         "totem abençoado"
       ],
       "perk_name_es": "Bendición: Iluminación",
-      "descricao_es": "Tu percepción es algo que merece la pena compartir con los demás.\n\nMantén pulsado el botón de la habilidad 1 cerca de un tótem de maleficio o apagado para bendecirlo y crear un tótem benefactor. El suave sonido del carillón resuena en un radio de 32 metros.\n\nLos supervivientes en el alcance de tu tótem benefactor verán el aura de todos los cofres y generadores en azul.\n\nSi has encendido un tótem benefactor, purificas o bendices tótems un 150/175/200 % más rápido.\n\nSolo puedes bendecir un tótem a la vez. Todas las habilidades de bendición equipadas estarán activas en el tótem benefactor.\n\n\"Una alteración en la realidad, cargada de significados ocultos\". (Retorno)"
+      "descricao_es": "Tu percepción es algo que merece la pena compartir con los demás.\n\nMantén pulsado el botón de la habilidad 1 cerca de un tótem de maleficio o apagado para bendecirlo y crear un tótem benefactor. El suave sonido del carillón resuena en un radio de 32 metros.\n\nLos supervivientes en el alcance de tu tótem benefactor verán el aura de todos los cofres y generadores en azul.\n\nSi has encendido un tótem benefactor, purificas o bendices tótems un 150/175/200 % más rápido.\n\nSolo puedes bendecir un tótem a la vez. Todas las habilidades de bendición equipadas estarán activas en el tótem benefactor.\n\n\"Una alteración en la realidad, cargada de significados ocultos\". (Retorno)",
+      "id": "surv_bencaoiluminacao",
+      "imagem": "surv/iconperks-bencaoiluminacao.png",
+      "character_id": "alanwake",
+      "character_imagem": "personagens/alan-wake.png"
     },
     {
       "perk_name": "Prazo Final",
@@ -2070,7 +2589,11 @@
         "teste de perícia"
       ],
       "perk_name_es": "Fecha límite",
-      "descricao_es": "La desesperación se filtra en tu interior y te obligas a trabajar más duro.\n\nEsta habilidad se activa cuando estás herido.\n\nLas pruebas de habilidad aparecen con un 6/8/10 % más de frecuencia al reparar o curar, y en lugares aleatorios.\n\nLa penalización por pruebas de habilidad sin realizar se reduce un 50 %.\n\n\"La noche fue una sucesión de situaciones desesperadas.\" (\"La partida\")"
+      "descricao_es": "La desesperación se filtra en tu interior y te obligas a trabajar más duro.\n\nEsta habilidad se activa cuando estás herido.\n\nLas pruebas de habilidad aparecen con un 6/8/10 % más de frecuencia al reparar o curar, y en lugares aleatorios.\n\nLa penalización por pruebas de habilidad sin realizar se reduce un 50 %.\n\n\"La noche fue una sucesión de situaciones desesperadas.\" (\"La partida\")",
+      "id": "surv_prazofinal",
+      "imagem": "surv/iconperks-prazofinal.png",
+      "character_id": "alanwake",
+      "character_imagem": "personagens/alan-wake.png"
     },
     {
       "perk_name": "Força nas sombras",
@@ -2085,7 +2608,11 @@
         "porão"
       ],
       "perk_name_es": "Fuerza en las sombras",
-      "descricao_es": "Una oportunidad de obtener nuevas energías en el lugar donde el peligro está más a gusto.\n\nEsta habilidad se activa cuando estás en el sótano.\n\nDesbloquea la habilidad Fuerza en las sombras, que te permite curarte sin un botiquín a un 30 % de la velocidad de curación normal.\n\nCuando terminas una curación en el sótano, ves el aura del asesino durante 6/8/10 segundos.\n\n\"Voy a salir de aquí, aunque sea lo último que haga\". (Sable)"
+      "descricao_es": "Una oportunidad de obtener nuevas energías en el lugar donde el peligro está más a gusto.\n\nEsta habilidad se activa cuando estás en el sótano.\n\nDesbloquea la habilidad Fuerza en las sombras, que te permite curarte sin un botiquín a un 30 % de la velocidad de curación normal.\n\nCuando terminas una curación en el sótano, ves el aura del asesino durante 6/8/10 segundos.\n\n\"Voy a salir de aquí, aunque sea lo último que haga\". (Sable)",
+      "id": "surv_forcanassombras",
+      "imagem": "surv/iconperks-forcanassombras.png",
+      "character_id": "sableward",
+      "character_imagem": "personagens/sable-ward.png"
     },
     {
       "perk_name": "Invocação: Aranhas Tecelãs",
@@ -2103,7 +2630,11 @@
         "invocação"
       ],
       "perk_name_es": "Invocación: Arañas tejedoras",
-      "descricao_es": "El lugar donde las úlceras del miedo y las pisadas del terror también es el sitio donde se puede obtener el don si se cruza el velo.\n\nCuando estés en el sótano cerca del círculo, pulsa el botón de la habilidad 1 para iniciar la invocación.\n\nLas invocaciones tardan 120 segundos. Otros supervivientes verán tu aura mientras tanto y podrán unirse a la interacción en curso.\n\nCuando se haya completado la invocación:\n\n- Quedas en estado herido y obtienes el efecto de estado Desesperanza durante el resto de la partida.\n- Reduce las cargas máximas necesarias de generador para los generadores restantes en 8/9/10.\nSi se completa la invocación, se desactivará esa habilidad en todos los supervivientes.\n\nDesesperanza impide que los supervivientes se curen.\n\n\"¡Llamo a los espíritus de la noche para que nos ayuden a escapar!\". (Sable)"
+      "descricao_es": "El lugar donde las úlceras del miedo y las pisadas del terror también es el sitio donde se puede obtener el don si se cruza el velo.\n\nCuando estés en el sótano cerca del círculo, pulsa el botón de la habilidad 1 para iniciar la invocación.\n\nLas invocaciones tardan 120 segundos. Otros supervivientes verán tu aura mientras tanto y podrán unirse a la interacción en curso.\n\nCuando se haya completado la invocación:\n\n- Quedas en estado herido y obtienes el efecto de estado Desesperanza durante el resto de la partida.\n- Reduce las cargas máximas necesarias de generador para los generadores restantes en 8/9/10.\nSi se completa la invocación, se desactivará esa habilidad en todos los supervivientes.\n\nDesesperanza impide que los supervivientes se curen.\n\n\"¡Llamo a los espíritus de la noche para que nos ayuden a escapar!\". (Sable)",
+      "id": "surv_invocacaoaranhastecelas",
+      "imagem": "surv/iconperks-invocacaoaranhastecelas.png",
+      "character_id": "sableward",
+      "character_imagem": "personagens/sable-ward.png"
     },
     {
       "perk_name": "Perversidade",
@@ -2119,7 +2650,11 @@
         "resgate"
       ],
       "perk_name_es": "Embrujada",
-      "descricao_es": "Pueden tratar de hacerte daño, pero no caerás tan fácilmente.\n\nTus intentos de desengancharte por tus propios medios en el sótano siempre saldrán bien.\n\nCuando otro superviviente te desenganche o te desenganches por tus propios medios, verás el aura del asesino durante 16/18/20 segundos.\n\n\"Nunca he permitido que nadie se interpusiera en mi camino, y eso no va a cambiar ahora\". (Sable)"
+      "descricao_es": "Pueden tratar de hacerte daño, pero no caerás tan fácilmente.\n\nTus intentos de desengancharte por tus propios medios en el sótano siempre saldrán bien.\n\nCuando otro superviviente te desenganche o te desenganches por tus propios medios, verás el aura del asesino durante 16/18/20 segundos.\n\n\"Nunca he permitido que nadie se interpusiera en mi camino, y eso no va a cambiar ahora\". (Sable)",
+      "id": "surv_perversidade",
+      "imagem": "surv/iconperks-perversidade.png",
+      "character_id": "sableward",
+      "character_imagem": "personagens/sable-ward.png"
     },
     {
       "perk_name": "Ilusão Espelhada",
@@ -2137,7 +2672,11 @@
         "furtividade"
       ],
       "perk_name_es": "Espejismo",
-      "descricao_es": "Un hechizo familiar, desconocido en este lugar corrupto.\n\nEsta habilidad se activa tras completar un 20 % en total de reparaciones de generadores.\n\nPulsa el botón de la habilidad 2 cuando estés cerca de un generador, tótem, cofre o la puerta de salida para crear un espejismo estático que dura 40/50/60 segundos. \n\nDespués la habilidad se desactivará.\n\n\"Quédate ahí... ¡Perfecto!\". (Baermar)"
+      "descricao_es": "Un hechizo familiar, desconocido en este lugar corrupto.\n\nEsta habilidad se activa tras completar un 20 % en total de reparaciones de generadores.\n\nPulsa el botón de la habilidad 2 cuando estés cerca de un generador, tótem, cofre o la puerta de salida para crear un espejismo estático que dura 40/50/60 segundos. \n\nDespués la habilidad se desactivará.\n\n\"Quédate ahí... ¡Perfecto!\". (Baermar)",
+      "id": "surv_ilusaoespelhada",
+      "imagem": "surv/iconperks-ilusaoespelhada.png",
+      "character_id": "aestriyazarebaermaruraz",
+      "character_imagem": "personagens/aestri-yazar-e-baermar-uraz.png"
     },
     {
       "perk_name": "Inspiração de Bardo",
@@ -2152,7 +2691,11 @@
         "sorte"
       ],
       "perk_name_es": "Inspiración bárdica",
-      "descricao_es": "Es hora de darle un espectáculo al público. ¿Lograrás que se pongan en pie o será un estrepitoso fracaso?\n\nMantén pulsado el botón de la habilidad 1 cuando estés sin moverte para activar la interacción de actuación que dura un máximo de 15 segundos y potencia a los supervivientes en un radio de 16 metros. Tira un dado de 20. Este efecto dura 90 segundos si se completa la actuación.\n\n- 1 | Gritas, pero no ocurre nada.\n- 2-10 | Las pruebas de habilidad otorgan +1 % de progreso.\n- 11-19 | Las pruebas de habilidad otorgan +2 % de progreso.\n- 20 | Las pruebas de habilidad otorgan +3 % de progreso.\nCuando se cancela la habilidad o se completa la actuación, entrará en tiempo de recarga durante 110/100/90 segundos.\n\n\"¡Escucha con atención! ¡Estoy a punto de salvarte la vida!\". (Aestri)"
+      "descricao_es": "Es hora de darle un espectáculo al público. ¿Lograrás que se pongan en pie o será un estrepitoso fracaso?\n\nMantén pulsado el botón de la habilidad 1 cuando estés sin moverte para activar la interacción de actuación que dura un máximo de 15 segundos y potencia a los supervivientes en un radio de 16 metros. Tira un dado de 20. Este efecto dura 90 segundos si se completa la actuación.\n\n- 1 | Gritas, pero no ocurre nada.\n- 2-10 | Las pruebas de habilidad otorgan +1 % de progreso.\n- 11-19 | Las pruebas de habilidad otorgan +2 % de progreso.\n- 20 | Las pruebas de habilidad otorgan +3 % de progreso.\nCuando se cancela la habilidad o se completa la actuación, entrará en tiempo de recarga durante 110/100/90 segundos.\n\n\"¡Escucha con atención! ¡Estoy a punto de salvarte la vida!\". (Aestri)",
+      "id": "surv_inspiracaodebardo",
+      "imagem": "surv/iconperks-inspiracaodebardo.png",
+      "character_id": "aestriyazarebaermaruraz",
+      "character_imagem": "personagens/aestri-yazar-e-baermar-uraz.png"
     },
     {
       "perk_name": "Visão Estática",
@@ -2167,7 +2710,11 @@
         "baú"
       ],
       "perk_name_es": "Visión estática",
-      "descricao_es": "Una mente calmada y un temperamento tranquilo siempre encontrarán la manera de escapar.\n\nTras pasar 4/3/2 segundos sin moverte, esta habilidad se activará.\n\nHasta que empieces a moverte, verás el aura del asesino además de todos los generadores y cofres en un radio de 24 metros.\n\n\"Inhala, exhala. Ahora abre los ojos\". (Baermar)"
+      "descricao_es": "Una mente calmada y un temperamento tranquilo siempre encontrarán la manera de escapar.\n\nTras pasar 4/3/2 segundos sin moverte, esta habilidad se activará.\n\nHasta que empieces a moverte, verás el aura del asesino además de todos los generadores y cofres en un radio de 24 metros.\n\n\"Inhala, exhala. Ahora abre los ojos\". (Baermar)",
+      "id": "surv_visaoestatica",
+      "imagem": "surv/iconperks-visaoestatica.png",
+      "character_id": "aestriyazarebaermaruraz",
+      "character_imagem": "personagens/aestri-yazar-e-baermar-uraz.png"
     },
     {
       "perk_name": "Enrijecido",
@@ -2183,7 +2730,11 @@
         "furtividade"
       ],
       "perk_name_es": "Curtida",
-      "descricao_es": "Vive el suficiente tiempo, y el instinto de supervivencia correrá por tus venas.\n\nEsta habilidad se activa después de completar lo siguiente:\n\n\n- Desbloquear un cofre\n- Y purificar o bendecir un tótem.\nDurante el resto de la partida, cada vez que grites, se revela el aura del asesino durante 3/4/5 segundos.\n\n\"Silencio. Esa cosa sigue ahí fuera\". (Lara Croft)"
+      "descricao_es": "Vive el suficiente tiempo, y el instinto de supervivencia correrá por tus venas.\n\nEsta habilidad se activa después de completar lo siguiente:\n\n\n- Desbloquear un cofre\n- Y purificar o bendecir un tótem.\nDurante el resto de la partida, cada vez que grites, se revela el aura del asesino durante 3/4/5 segundos.\n\n\"Silencio. Esa cosa sigue ahí fuera\". (Lara Croft)",
+      "id": "surv_enrijecido",
+      "imagem": "surv/iconperks-enrijecido.png",
+      "character_id": "laracroft",
+      "character_imagem": "personagens/lara-croft.png"
     },
     {
       "perk_name": "Especialista",
@@ -2199,7 +2750,11 @@
         "teste de perícia"
       ],
       "perk_name_es": "Especialista",
-      "descricao_es": "Aventura, exploración, excavaciones... Estás en tu elemento.\n\nCada vez que abres o rebuscas un cofre, obtienes 1 distintivo, con un máximo de 6.\n\nCuando realices una prueba de habilidad excelente en un generador, se consumen todos los distintivos. A continuación, por cada distintivo consumido, reduce el progreso máximo necesario del generador en 2/3/4.\n\n\"Vaya, vaya... ¿No te resulta familiar?\". (Lara Croft)"
+      "descricao_es": "Aventura, exploración, excavaciones... Estás en tu elemento.\n\nCada vez que abres o rebuscas un cofre, obtienes 1 distintivo, con un máximo de 6.\n\nCuando realices una prueba de habilidad excelente en un generador, se consumen todos los distintivos. A continuación, por cada distintivo consumido, reduce el progreso máximo necesario del generador en 2/3/4.\n\n\"Vaya, vaya... ¿No te resulta familiar?\". (Lara Croft)",
+      "id": "surv_especialista",
+      "imagem": "surv/iconperks-especialista.png",
+      "character_id": "laracroft",
+      "character_imagem": "personagens/lara-croft.png"
     },
     {
       "perk_name": "Finesse",
@@ -2213,7 +2768,11 @@
         "barricada"
       ],
       "perk_name_es": "Sutileza",
-      "descricao_es": "La amenaza del peligro puede hacer que cualquier criatura incremente su resolución.\n\nEsta habilidad se activa cuando estás ilesa.\n\n\n- Tus saltos rápidos son un 20 % más rápido.\nEsta habilidad tiene un tiempo de recarga de 40/35/30 segundos tras realizar un salto rápido.\n\n\"Solo debo esforzarme un poco más\". (Lara Croft)"
+      "descricao_es": "La amenaza del peligro puede hacer que cualquier criatura incremente su resolución.\n\nEsta habilidad se activa cuando estás ilesa.\n\n\n- Tus saltos rápidos son un 20 % más rápido.\nEsta habilidad tiene un tiempo de recarga de 40/35/30 segundos tras realizar un salto rápido.\n\n\"Solo debo esforzarme un poco más\". (Lara Croft)",
+      "id": "surv_finesse",
+      "imagem": "surv/iconperks-finesse.png",
+      "character_id": "laracroft",
+      "character_imagem": "personagens/lara-croft.png"
     },
     {
       "perk_name": "Exultação",
@@ -2228,7 +2787,11 @@
         "item"
       ],
       "perk_name_es": "Exultación",
-      "descricao_es": "La fortuna favorece a los valientes, incluso en los rincones más oscuros de la existencia.\n\nAturdir al asesino con un palé mejorará la rareza del objeto que lleves hasta el siguiente nivel, y recargará un 75 % de las cargas máximas del objeto.\n\nEsta habilidad tiene un tiempo de recarga de 30/25/20 segundos.\n\n\"¡No me darás muerte hoy!\". (Trevor)"
+      "descricao_es": "La fortuna favorece a los valientes, incluso en los rincones más oscuros de la existencia.\n\nAturdir al asesino con un palé mejorará la rareza del objeto que lleves hasta el siguiente nivel, y recargará un 75 % de las cargas máximas del objeto.\n\nEsta habilidad tiene un tiempo de recarga de 30/25/20 segundos.\n\n\"¡No me darás muerte hoy!\". (Trevor)",
+      "id": "surv_exultacao",
+      "imagem": "surv/iconperks-exultacao.png",
+      "character_id": "trevorbelmont",
+      "character_imagem": "personagens/trevor-belmont.png"
     },
     {
       "perk_name": "Momento de Glória",
@@ -2243,7 +2806,11 @@
         "baú"
       ],
       "perk_name_es": "Momento de gloria",
-      "descricao_es": "Un héroe siempre debería tener la oportunidad de regresar.\n\nEsta habilidad se activa tras abrir o rebuscar en 1 cofres.\n\nCuando te hieren, también sufres Desesperanza.\n\nTe cura automáticamente 1 estado de salud tras 80/70/60 segundos. Después, esta habilidad se desactiva.\n\nEste efecto se cancela si entras en estado agonizante.\nEsta habilidad no se activará si ya sufres el efecto de estado Desesperanza.\n\nDesesperanza impide que los supervivientes se curen.\n\n\"Nunca pierdas la esperanza de que el mañana será mejor\". (Trevor)"
+      "descricao_es": "Un héroe siempre debería tener la oportunidad de regresar.\n\nEsta habilidad se activa tras abrir o rebuscar en 1 cofres.\n\nCuando te hieren, también sufres Desesperanza.\n\nTe cura automáticamente 1 estado de salud tras 80/70/60 segundos. Después, esta habilidad se desactiva.\n\nEste efecto se cancela si entras en estado agonizante.\nEsta habilidad no se activará si ya sufres el efecto de estado Desesperanza.\n\nDesesperanza impide que los supervivientes se curen.\n\n\"Nunca pierdas la esperanza de que el mañana será mejor\". (Trevor)",
+      "id": "surv_momentodegloria",
+      "imagem": "surv/iconperks-momentodegloria.png",
+      "character_id": "trevorbelmont",
+      "character_imagem": "personagens/trevor-belmont.png"
     },
     {
       "perk_name": "Olhos de Belmont",
@@ -2257,7 +2824,11 @@
         "gerador"
       ],
       "perk_name_es": "Ojos de Belmont",
-      "descricao_es": "Su pasado como cazadores de vampiros le confiere ciertas facultades al linaje.\n\nCuando se completa un generador, se te revela el aura del asesino durante 1/2/3 segundos.\n\nCuando se revela el aura del asesino durante un tiempo determinado, ese tiempo aumenta en 2 segundos.\n\n\"¡Ja! ¡Se ha revelado tu secreto!\". (Trevor)"
+      "descricao_es": "Su pasado como cazadores de vampiros le confiere ciertas facultades al linaje.\n\nCuando se completa un generador, se te revela el aura del asesino durante 1/2/3 segundos.\n\nCuando se revela el aura del asesino durante un tiempo determinado, ese tiempo aumenta en 2 segundos.\n\n\"¡Ja! ¡Se ha revelado tu secreto!\". (Trevor)",
+      "id": "surv_olhosdebelmont",
+      "imagem": "surv/iconperks-olhosdebelmont.png",
+      "character_id": "trevorbelmont",
+      "character_imagem": "personagens/trevor-belmont.png"
     },
     {
       "perk_name": "Suportar o Fardo",
@@ -2272,7 +2843,11 @@
         "resgate"
       ],
       "perk_name_es": "Carga sobre los hombros",
-      "descricao_es": "Nacida para ser discípula. Preparada para entregarse a una causa mayor. Es decisión tuya.\n\nUna vez por partida, siempre y cuando no estés a un solo gancho de morir, pulsa el botón de la habilidad 2 frente a un superviviente enganchado para desengancharlo.\n\nCuando esté desenganchado, este pierde 1 estado de gancho y tú obtienes 1 estado de gancho. Además, gritas y obtienes el efecto de estado Vulnerabilidad durante 60/50/40 segundos.\n\nLos supervivientes con Vulnerabilidad se derribarán con ataques básicos aunque no tengan heridas.\n\n\"Aún no ha llegado tu hora. ¡Vamos, continúa!\". (Taurie Cain)"
+      "descricao_es": "Nacida para ser discípula. Preparada para entregarse a una causa mayor. Es decisión tuya.\n\nUna vez por partida, siempre y cuando no estés a un solo gancho de morir, pulsa el botón de la habilidad 2 frente a un superviviente enganchado para desengancharlo.\n\nCuando esté desenganchado, este pierde 1 estado de gancho y tú obtienes 1 estado de gancho. Además, gritas y obtienes el efecto de estado Vulnerabilidad durante 60/50/40 segundos.\n\nLos supervivientes con Vulnerabilidad se derribarán con ataques básicos aunque no tengan heridas.\n\n\"Aún no ha llegado tu hora. ¡Vamos, continúa!\". (Taurie Cain)",
+      "id": "surv_suportarofardo",
+      "imagem": "surv/iconperks-suportarofardo.png",
+      "character_id": "tauriekane",
+      "character_imagem": "personagens/taurie-kane.png"
     },
     {
       "perk_name": "Invocação: Corvos Traiçoeiros",
@@ -2288,7 +2863,11 @@
         "invocação"
       ],
       "perk_name_es": "Invocación: Cuervos traicioneros",
-      "descricao_es": "Alguien con conocimiento arcano no tiene motivos para temer a esos pájaros vigilantes.\n\nCuando estés en el sótano cerca del círculo, pulsa el botón de la habilidad 2 para iniciar la invocación.\n\nLas invocaciones tardan 120 segundos. Otros supervivientes verán tu aura mientras tanto y podrán unirse a la interacción en curso.\n\nCuando se haya completado la invocación:\n\n- Quedas herida y obtienes el efecto de estado Desesperanza durante el resto de la partida.\n- Cuando un superviviente está en el radio de terror y el asesino asusta a un cuervo, el aura del asesino se revelará a todos los supervivientes durante 1/1.5/2 segundos.\nSi se completa la invocación, se desactivará esa habilidad en todos los supervivientes.\n\nDesesperanza impide que los supervivientes se curen.\n\n\"Recuerda tu entrenamiento. Te enseñaron todo lo que se puede saber sobre los cuervos\". (Taurie Cain)"
+      "descricao_es": "Alguien con conocimiento arcano no tiene motivos para temer a esos pájaros vigilantes.\n\nCuando estés en el sótano cerca del círculo, pulsa el botón de la habilidad 2 para iniciar la invocación.\n\nLas invocaciones tardan 120 segundos. Otros supervivientes verán tu aura mientras tanto y podrán unirse a la interacción en curso.\n\nCuando se haya completado la invocación:\n\n- Quedas herida y obtienes el efecto de estado Desesperanza durante el resto de la partida.\n- Cuando un superviviente está en el radio de terror y el asesino asusta a un cuervo, el aura del asesino se revelará a todos los supervivientes durante 1/1.5/2 segundos.\nSi se completa la invocación, se desactivará esa habilidad en todos los supervivientes.\n\nDesesperanza impide que los supervivientes se curen.\n\n\"Recuerda tu entrenamiento. Te enseñaron todo lo que se puede saber sobre los cuervos\". (Taurie Cain)",
+      "id": "surv_invocacaocorvostraicoeiros",
+      "imagem": "surv/iconperks-invocacaocorvostraicoeiros.png",
+      "character_id": "tauriekane",
+      "character_imagem": "personagens/taurie-kane.png"
     },
     {
       "perk_name": "Corte Limpo",
@@ -2302,7 +2881,11 @@
         "cura"
       ],
       "perk_name_es": "Separación limpia",
-      "descricao_es": "Al final, cada persona debe cuidar de sí misma.\n\nTras terminar de curar a otro superviviente, mientras te esté curando otro superviviente, pulsa el botón de la habilidad 1 para obtener el efecto de estado Desesperanza.\n\nTras 75/60/45 segundos, volverás a estar ilesa.\n\nEsta habilidad no se activa si ya sufres Desesperanza. El efecto se cancela si entras en estado agonizante.\n\nDesesperanza impide que los supervivientes se curen.\n\n\"¡No me pasará nada! No te juegues el pellejo por mí\". (Taurie Cain)"
+      "descricao_es": "Al final, cada persona debe cuidar de sí misma.\n\nTras terminar de curar a otro superviviente, mientras te esté curando otro superviviente, pulsa el botón de la habilidad 1 para obtener el efecto de estado Desesperanza.\n\nTras 75/60/45 segundos, volverás a estar ilesa.\n\nEsta habilidad no se activa si ya sufres Desesperanza. El efecto se cancela si entras en estado agonizante.\n\nDesesperanza impide que los supervivientes se curen.\n\n\"¡No me pasará nada! No te juegues el pellejo por mí\". (Taurie Cain)",
+      "id": "surv_cortelimpo",
+      "imagem": "surv/iconperks-cortelimpo.png",
+      "character_id": "tauriekane",
+      "character_imagem": "personagens/taurie-kane.png"
     },
     {
       "perk_name": "Resposta Rápida",
@@ -2317,7 +2900,11 @@
         "armário"
       ],
       "perk_name_es": "Respuesta rápida",
-      "descricao_es": "Cuando llega el momento, te vuelcas al máximo. Tu supervivencia depende de ello.\n\nAl salir rápidamente de una taquilla, sufres el efecto de estado Agotamiento durante 30/25/20 segundos.\n\nCuando obtienes Agotamiento, verás el aura del asesino durante 2 segundos.\n\nAgotamiento impide que los supervivientes activen habilidades que provoquen Agotamiento.\n\n\"Venga, tú puedes. Tres, dos, uno... ¡Vamos!\". (Orela Rose)"
+      "descricao_es": "Cuando llega el momento, te vuelcas al máximo. Tu supervivencia depende de ello.\n\nAl salir rápidamente de una taquilla, sufres el efecto de estado Agotamiento durante 30/25/20 segundos.\n\nCuando obtienes Agotamiento, verás el aura del asesino durante 2 segundos.\n\nAgotamiento impide que los supervivientes activen habilidades que provoquen Agotamiento.\n\n\"Venga, tú puedes. Tres, dos, uno... ¡Vamos!\". (Orela Rose)",
+      "id": "surv_respostarapida",
+      "imagem": "surv/iconperks-respostarapida.png",
+      "character_id": "orelarose",
+      "character_imagem": "personagens/orela-rose.png"
     },
     {
       "perk_name": "Dever de Cuidar",
@@ -2332,7 +2919,11 @@
         "velocidade"
       ],
       "perk_name_es": "Deber de socorro",
-      "descricao_es": "Cada día de tu vida se rige por un código de conducta y, gracias a eso, has logrado sobrevivir.\n\nCuando recibes un golpe por protección estando ileso, los demás supervivientes en un radio de 12 metros obtienen un 25 % de Celeridad durante 4/5/6 segundos.\n\nCeleridad aumenta la velocidad de movimiento del superviviente.\n\n\"No te preocupes por mí. Sé salir de situaciones difíciles\". \n(Orela Rose)"
+      "descricao_es": "Cada día de tu vida se rige por un código de conducta y, gracias a eso, has logrado sobrevivir.\n\nCuando recibes un golpe por protección estando ileso, los demás supervivientes en un radio de 12 metros obtienen un 25 % de Celeridad durante 4/5/6 segundos.\n\nCeleridad aumenta la velocidad de movimiento del superviviente.\n\n\"No te preocupes por mí. Sé salir de situaciones difíciles\". \n(Orela Rose)",
+      "id": "surv_deverdecuidar",
+      "imagem": "surv/iconperks-deverdecuidar.png",
+      "character_id": "orelarose",
+      "character_imagem": "personagens/orela-rose.png"
     },
     {
       "perk_name": "Não Faça Mal",
@@ -2347,7 +2938,11 @@
         "teste de perícia"
       ],
       "perk_name_es": "No hacer daño",
-      "descricao_es": "Ayudar a quienes lo necesitan te sale de manera natural, por muy dura que sea la situación.\n\nCuando curas a otro superviviente, por cada estado de gancho que tenga, se cura un 30/35/40 % más rápido y obtiene un 3 % de progreso por superar pruebas de habilidad excelentes.\n\n\"Mírame: me llamo Orela, y voy a asegurarme de que te recuperarás\". (Orela Rose)"
+      "descricao_es": "Ayudar a quienes lo necesitan te sale de manera natural, por muy dura que sea la situación.\n\nCuando curas a otro superviviente, por cada estado de gancho que tenga, se cura un 30/35/40 % más rápido y obtiene un 3 % de progreso por superar pruebas de habilidad excelentes.\n\n\"Mírame: me llamo Orela, y voy a asegurarme de que te recuperarás\". (Orela Rose)",
+      "id": "surv_naofacamal",
+      "imagem": "surv/iconperks-naofacamal.png",
+      "character_id": "orelarose",
+      "character_imagem": "personagens/orela-rose.png"
     },
     {
       "perk_name": "Engenhosidade Apocalíptica",
@@ -2362,7 +2957,11 @@
         "baú"
       ],
       "perk_name_es": "Ingenio apocalíptico",
-      "descricao_es": "Recoges lo poco que queda para defender a tu equipo.\n\nTras abrir o rebuscar en 1 cofres, pulsa el botón de la habilidad 1 durante 3 segundos junto a un palé roto para construir un palé frágil.\n\nVerás las auras de los palés rotos en un radio de 24/28/32 metros.\n\nLos palés frágiles se destruyen al derribarlos.\n\n\"Sin las vallas, este lugar no vale nada\". (Rick Grimes)"
+      "descricao_es": "Recoges lo poco que queda para defender a tu equipo.\n\nTras abrir o rebuscar en 1 cofres, pulsa el botón de la habilidad 1 durante 3 segundos junto a un palé roto para construir un palé frágil.\n\nVerás las auras de los palés rotos en un radio de 24/28/32 metros.\n\nLos palés frágiles se destruyen al derribarlos.\n\n\"Sin las vallas, este lugar no vale nada\". (Rick Grimes)",
+      "id": "surv_engenhosidadeapocaliptica",
+      "imagem": "surv/iconperks-engenhosidadeapocaliptica.png",
+      "character_id": "rickgrimes",
+      "character_imagem": "personagens/rick-grimes.png"
     },
     {
       "perk_name": "Vem Me Pegar!",
@@ -2380,7 +2979,11 @@
         "rastro"
       ],
       "perk_name_es": "¡Ven a por mí!",
-      "descricao_es": "Te juegas el pellejo para salvar a los demás.\n\nTras desenganchar a un superviviente, mientras estés agachado y sin moverte, pulsa el botón de la habilidad 1 para que los supervivientes heridos y agonizantes en un radio de 24 metros no dejen marcas de arañazos ni charcos de sangre ni tampoco emite gruñidos de dolor durante 10/12.5/15 segundos.\n\nGritas y el asesino ve tu aura durante 5 segundos.\n\n\"Los que viviremos seremos nosotros\". (Rick Grimes)"
+      "descricao_es": "Te juegas el pellejo para salvar a los demás.\n\nTras desenganchar a un superviviente, mientras estés agachado y sin moverte, pulsa el botón de la habilidad 1 para que los supervivientes heridos y agonizantes en un radio de 24 metros no dejen marcas de arañazos ni charcos de sangre ni tampoco emite gruñidos de dolor durante 10/12.5/15 segundos.\n\nGritas y el asesino ve tu aura durante 5 segundos.\n\n\"Los que viviremos seremos nosotros\". (Rick Grimes)",
+      "id": "surv_vemmepegar",
+      "imagem": "surv/iconperks-vemmepegar.png",
+      "character_id": "rickgrimes",
+      "character_imagem": "personagens/rick-grimes.png"
     },
     {
       "perk_name": "Trabalho em Equipe: Fortalecimento",
@@ -2397,7 +3000,11 @@
         "trabalho em equipe"
       ],
       "perk_name_es": "Trabajo en equipo: Curtirse",
-      "descricao_es": "Mantienes la compostura incluso aunque sufras un dolor insoportable.\n\nCuando otro superviviente aturde con un palé o ciega al asesino mientras estás herido y en un radio de 24 metros, tus gruñidos de dolor, marcas de arañazos y charcos de sangre se reducen un 100 % durante 20/25/30 segundos.\n\n\"Se están metiendo con la gente equivocada\". (Rick Grimes)"
+      "descricao_es": "Mantienes la compostura incluso aunque sufras un dolor insoportable.\n\nCuando otro superviviente aturde con un palé o ciega al asesino mientras estás herido y en un radio de 24 metros, tus gruñidos de dolor, marcas de arañazos y charcos de sangre se reducen un 100 % durante 20/25/30 segundos.\n\n\"Se están metiendo con la gente equivocada\". (Rick Grimes)",
+      "id": "surv_trabalhoemequipefortalecimento",
+      "imagem": "surv/iconperks-trabalhoemequipefortalecimento.png",
+      "character_id": "rickgrimes",
+      "character_imagem": "personagens/rick-grimes.png"
     },
     {
       "perk_name": "Convicção",
@@ -2412,7 +3019,11 @@
         "morrendo"
       ],
       "perk_name_es": "Convicción",
-      "descricao_es": "A veces, el último esfuerzo marca la diferencia entre morir y sobrevivir.\n\nTras haber curado a 1 superviviente más, cuando te hayan derribado con al menos un 25 % de progreso de recuperación, pulsa el botón de la habilidad 2 para recuperarte al instante.\n\nObtienes Desesperanza, y después volverás a caer derribado tras 20/25/30 segundos.\n\nDesesperanza evita que los sobrevivientes puedan curarse.\n\n\"Es suficiente para continuar. Sigamos intentándolo. Sigamos luchando. Sigamos soñando\". (Michonne Grimes)"
+      "descricao_es": "A veces, el último esfuerzo marca la diferencia entre morir y sobrevivir.\n\nTras haber curado a 1 superviviente más, cuando te hayan derribado con al menos un 25 % de progreso de recuperación, pulsa el botón de la habilidad 2 para recuperarte al instante.\n\nObtienes Desesperanza, y después volverás a caer derribado tras 20/25/30 segundos.\n\nDesesperanza evita que los sobrevivientes puedan curarse.\n\n\"Es suficiente para continuar. Sigamos intentándolo. Sigamos luchando. Sigamos soñando\". (Michonne Grimes)",
+      "id": "surv_conviccao",
+      "imagem": "surv/iconperks-conviccao.png",
+      "character_id": "michonnegrimes",
+      "character_imagem": "personagens/michonne-grimes.png"
     },
     {
       "perk_name": "Embate Derradeiro",
@@ -2428,7 +3039,11 @@
         "raio de terror"
       ],
       "perk_name_es": "Última defensa",
-      "descricao_es": "Incluso cuando la cosa no puede ir peor, tu espíritu es indomable.\n\nDespués de pasar 120/105/90 segundos dentro del radio de terror del asesino mientras sin estar en una persecución, al realizar un salto rápido, aturde al asesino durante 3 segundos si este está en un radio de 2.5 metros.\n\nA continuación, esta habilidad se desactiva para el resto de la partida.\n\n\"Con cierto tipo de matones, se puede convivir, pero contra otros, no queda más remedio que luchar\". \n(Michonne Grimes)"
+      "descricao_es": "Incluso cuando la cosa no puede ir peor, tu espíritu es indomable.\n\nDespués de pasar 120/105/90 segundos dentro del radio de terror del asesino mientras sin estar en una persecución, al realizar un salto rápido, aturde al asesino durante 3 segundos si este está en un radio de 2.5 metros.\n\nA continuación, esta habilidad se desactiva para el resto de la partida.\n\n\"Con cierto tipo de matones, se puede convivir, pero contra otros, no queda más remedio que luchar\". \n(Michonne Grimes)",
+      "id": "surv_embatederradeiro",
+      "imagem": "surv/iconperks-embatederradeiro.png",
+      "character_id": "michonnegrimes",
+      "character_imagem": "personagens/michonne-grimes.png"
     },
     {
       "perk_name": "Trabalho em Equipe: Dê o Troco",
@@ -2446,7 +3061,11 @@
         "trabalho em equipe"
       ],
       "perk_name_es": "Trabajo en equipo: Al derribo",
-      "descricao_es": "Sabes que la mejor manera de hacer que mejore la situación es reforzar a quienes te rodean.\n\nCuando aturdes con un palé o ciegas al asesino, otros supervivientes heridos en un radio de 24 metros obtienen Resistencia y ven el aura del asesino durante 6/8/10 segundos.\n\nResistencia impide que se derribe a un superviviente y le causa Herida profunda.\nHerida profunda hará que el superviviente entre en estado agonizante excepto si se recupera antes de que se acabe el tiempo.\n\n\"Enfrentarse al mal une a la gente\". (Michonne Grimes)"
+      "descricao_es": "Sabes que la mejor manera de hacer que mejore la situación es reforzar a quienes te rodean.\n\nCuando aturdes con un palé o ciegas al asesino, otros supervivientes heridos en un radio de 24 metros obtienen Resistencia y ven el aura del asesino durante 6/8/10 segundos.\n\nResistencia impide que se derribe a un superviviente y le causa Herida profunda.\nHerida profunda hará que el superviviente entre en estado agonizante excepto si se recupera antes de que se acabe el tiempo.\n\n\"Enfrentarse al mal une a la gente\". (Michonne Grimes)",
+      "id": "surv_trabalhoemequipedeotroco",
+      "imagem": "surv/iconperks-trabalhoemequipedeotroco.png",
+      "character_id": "michonnegrimes",
+      "character_imagem": "personagens/michonne-grimes.png"
     },
     {
       "perk_name": "Vida Na Estrada",
@@ -2463,7 +3082,11 @@
         "teste de perícia"
       ],
       "perk_name_es": "Vida en la carretera",
-      "descricao_es": "Amplificadores rotos, saltos sudorosos, furgonetas averiadas... Nada te hace sentir mejor.\n\nCuando estés herido, no sufras Desesperanza y estés reparando un generador, obtienes 1 distintivo por cada prueba de habilidad excelente común completada.\n\nCuando tengas 6/5/4 distintivos, gasta todos para obtener un 10 % de velocidad de curación hasta que dejes de curarte.\n\nPierdes 1 distintivos cuando fallas una prueba de habilidad común.\n\nDesesperanza impide que los supervivientes se curen.\n\n\"Tengo que enseñarte a parchear tus propios pedales, Krit\". (Vee Boonyasak)"
+      "descricao_es": "Amplificadores rotos, saltos sudorosos, furgonetas averiadas... Nada te hace sentir mejor.\n\nCuando estés herido, no sufras Desesperanza y estés reparando un generador, obtienes 1 distintivo por cada prueba de habilidad excelente común completada.\n\nCuando tengas 6/5/4 distintivos, gasta todos para obtener un 10 % de velocidad de curación hasta que dejes de curarte.\n\nPierdes 1 distintivos cuando fallas una prueba de habilidad común.\n\nDesesperanza impide que los supervivientes se curen.\n\n\"Tengo que enseñarte a parchear tus propios pedales, Krit\". (Vee Boonyasak)",
+      "id": "surv_vidanaestrada",
+      "imagem": "surv/iconperks-vidanaestrada.png",
+      "character_id": "veeboonyasak",
+      "character_imagem": "personagens/vee-boonyasak.png"
     },
     {
       "perk_name": "Um-Dois-Três-Quatro!",
@@ -2478,7 +3101,11 @@
         "teste de perícia"
       ],
       "perk_name_es": "¡UNO, DOS, TRES, CUATRO!",
-      "descricao_es": "Un ritmo constante hace que las cosas funcionen como deben.\n\n Pulsa el botón de la habilidad activa 2 cuando estés de pie sin moverte para activar la interacción de \"actuación\" que dura hasta 15 segundos y potencia a los supervivientes en un radio de 16 metros. Obtendrás pruebas de habilidad continuamente durante la actuación. El efecto dura 90 segundos si completas la actuación.\n- Aumenta la probabilidad de obtener pruebas de habilidad de curación y reparación un 20 %.\nCuando se cancele la habilidad o completes la actuación, entra en tiempo de recarga durante 110/100/90 segundos.\n\n\"¡Somos ruidosos! ¡Somos cañeros! ¡SOMOS AXEKICK!\".\n (Vee Boonyasak)"
+      "descricao_es": "Un ritmo constante hace que las cosas funcionen como deben.\n\n Pulsa el botón de la habilidad activa 2 cuando estés de pie sin moverte para activar la interacción de \"actuación\" que dura hasta 15 segundos y potencia a los supervivientes en un radio de 16 metros. Obtendrás pruebas de habilidad continuamente durante la actuación. El efecto dura 90 segundos si completas la actuación.\n- Aumenta la probabilidad de obtener pruebas de habilidad de curación y reparación un 20 %.\nCuando se cancele la habilidad o completes la actuación, entra en tiempo de recarga durante 110/100/90 segundos.\n\n\"¡Somos ruidosos! ¡Somos cañeros! ¡SOMOS AXEKICK!\".\n (Vee Boonyasak)",
+      "id": "surv_umdoistresquatro",
+      "imagem": "surv/iconperks-umdoistresquatro.png",
+      "character_id": "veeboonyasak",
+      "character_imagem": "personagens/vee-boonyasak.png"
     },
     {
       "perk_name": "Notas Fantasma",
@@ -2493,7 +3120,11 @@
         "rastro"
       ],
       "perk_name_es": "Notas fantasmales",
-      "descricao_es": "Sabes que los mejores bajones preceden a los mayores subidones.\n\nMientras sufres Agotamiento, las marcas de arañazos desaparecen un 50 % más rápido.\n\nTe recuperas un 5/7.5/10 % más rápido de Agotamiento.\n\nAgotamiento impide que los supervivientes activen habilidades que provoquen Agotamiento.\n\n\"¡Vamos al puente!\". (Vee Boonyasak)"
+      "descricao_es": "Sabes que los mejores bajones preceden a los mayores subidones.\n\nMientras sufres Agotamiento, las marcas de arañazos desaparecen un 50 % más rápido.\n\nTe recuperas un 5/7.5/10 % más rápido de Agotamiento.\n\nAgotamiento impide que los supervivientes activen habilidades que provoquen Agotamiento.\n\n\"¡Vamos al puente!\". (Vee Boonyasak)",
+      "id": "surv_notasfantasma",
+      "imagem": "surv/iconperks-notasfantasma.png",
+      "character_id": "veeboonyasak",
+      "character_imagem": "personagens/vee-boonyasak.png"
     },
     {
       "perk_name": "Bada Bada Bum",
@@ -2509,7 +3140,11 @@
         "velocidade"
       ],
       "perk_name_es": "Bada bada bum",
-      "descricao_es": "Puede que luchar no sea lo tuyo, pero tienes maneras ingeniosas de contraatacar.\n\nTras completar un 20 % de reparaciones, pulsa el botón de la habilidad 1 cerca de una ventana para ponerle una trampa durante 40/50/60 segundos.\n\nLa trampa se activa cuando el asesino salta por la ventana y le causa un 50 % de Entorpecimiento durante 4 segundos.\n\nEntorpecimiento reduce la velocidad de movimiento del asesino.\n\n\"Nunca me digas qué probabilidades hay\". (Dustin Henderson)"
+      "descricao_es": "Puede que luchar no sea lo tuyo, pero tienes maneras ingeniosas de contraatacar.\n\nTras completar un 20 % de reparaciones, pulsa el botón de la habilidad 1 cerca de una ventana para ponerle una trampa durante 40/50/60 segundos.\n\nLa trampa se activa cuando el asesino salta por la ventana y le causa un 50 % de Entorpecimiento durante 4 segundos.\n\nEntorpecimiento reduce la velocidad de movimiento del asesino.\n\n\"Nunca me digas qué probabilidades hay\". (Dustin Henderson)",
+      "id": "surv_badabadabum",
+      "imagem": "surv/iconperks-badabadabum.png",
+      "character_id": "dustinhenderson",
+      "character_imagem": "personagens/dustin-henderson.png"
     },
     {
       "perk_name": "Mudança de Planos",
@@ -2524,7 +3159,11 @@
         "cura"
       ],
       "perk_name_es": "Cambio de planes",
-      "descricao_es": "En lugar de someterte al peligro, vuelves a calcular y ajustas tu estrategia.\n\nComienzas con 2 distintivos.\n\nMientras estás dentro de una taquilla y llevas una caja de herramientas que no sea de evento, pulsa el botón de la habilidad 2 para gastar 1 distintivo y transformar tu caja de herramientas en un botiquín de la misma rareza, con un accesorio aleatorio de la misma rareza.\n\nEl nuevo botiquín tiene un 80/90/100 % de sus cargas.\n\n\"Dios mío, dios mío, dios mío\". (Dustin Henderson)"
+      "descricao_es": "En lugar de someterte al peligro, vuelves a calcular y ajustas tu estrategia.\n\nComienzas con 2 distintivos.\n\nMientras estás dentro de una taquilla y llevas una caja de herramientas que no sea de evento, pulsa el botón de la habilidad 2 para gastar 1 distintivo y transformar tu caja de herramientas en un botiquín de la misma rareza, con un accesorio aleatorio de la misma rareza.\n\nEl nuevo botiquín tiene un 80/90/100 % de sus cargas.\n\n\"Dios mío, dios mío, dios mío\". (Dustin Henderson)",
+      "id": "surv_mudancadeplanos",
+      "imagem": "surv/iconperks-mudancadeplanos.png",
+      "character_id": "dustinhenderson",
+      "character_imagem": "personagens/dustin-henderson.png"
     },
     {
       "perk_name": "Trabalho em Equipe: Circuito Completo",
@@ -2540,7 +3179,11 @@
         "trabalho em equipe"
       ],
       "perk_name_es": "Trabajo en equipo: Circuito completo",
-      "descricao_es": "Por cada superviviente que repare un generador junto a ti, las zonas de pruebas de habilidad básicas superadas aumentan un 15/20/25 %.\n\nMientras reparas con al menos otro superviviente, reparas un 5 % más rápido."
+      "descricao_es": "Por cada superviviente que repare un generador junto a ti, las zonas de pruebas de habilidad básicas superadas aumentan un 15/20/25 %.\n\nMientras reparas con al menos otro superviviente, reparas un 5 % más rápido.",
+      "id": "surv_trabalhoemequipecircuitocompleto",
+      "imagem": "surv/iconperks-trabalhoemequipecircuitocompleto.png",
+      "character_id": "dustinhenderson",
+      "character_imagem": "personagens/dustin-henderson.png"
     },
     {
       "perk_name": "Percepção Extrassensorial",
@@ -2559,7 +3202,11 @@
         "rastro"
       ],
       "perk_name_es": "Percepción extrasensorial",
-      "descricao_es": "Al ir más despacio, concentrándote, puedes percibir al aliado y al enemigo.\n\nTe agachas durante 4 segundos para ver las auras de supervivientes, asesinos y una serie de objetos. Estas se revelan en un radio de 44 metros que se va ampliando.\n\nObtienes Esquiva e Inconsciencia.\n\nCuando dejas de agacharte, o después de que pasen 11 segundos, todos los efectos de esta habilidad finalizan y entra en un tiempo de recarga de 60/50/40 segundos.\n\nLas auras de los supervivientes con Esquiva no pueden verse, y estos no dejan marcas de arañazos, ni charcos de sangre, ni emiten gruñidos de dolor.\nInconsciencia impide que los supervivientes escuchen o les afecte el radio de terror del asesino.\n\n\"¿Qué es 'amigo'?\". (Eleven)"
+      "descricao_es": "Al ir más despacio, concentrándote, puedes percibir al aliado y al enemigo.\n\nTe agachas durante 4 segundos para ver las auras de supervivientes, asesinos y una serie de objetos. Estas se revelan en un radio de 44 metros que se va ampliando.\n\nObtienes Esquiva e Inconsciencia.\n\nCuando dejas de agacharte, o después de que pasen 11 segundos, todos los efectos de esta habilidad finalizan y entra en un tiempo de recarga de 60/50/40 segundos.\n\nLas auras de los supervivientes con Esquiva no pueden verse, y estos no dejan marcas de arañazos, ni charcos de sangre, ni emiten gruñidos de dolor.\nInconsciencia impide que los supervivientes escuchen o les afecte el radio de terror del asesino.\n\n\"¿Qué es 'amigo'?\". (Eleven)",
+      "id": "surv_percepcaoextrassensorial",
+      "imagem": "surv/iconperks-percepcaoextrassensorial.png",
+      "character_id": "onze",
+      "character_imagem": "personagens/onze.png"
     },
     {
       "perk_name": "Nós Vemos Você",
@@ -2572,7 +3219,11 @@
         "aura"
       ],
       "perk_name_es": "Te vemos",
-      "descricao_es": "Has perfeccionado tus poderes y puedes cambiar el destino de quienes tratan de encontrarte.\n\nObtienes 1 distintivo cuando el asesino revele tu aura.\n\nCuando tengas 1 distintivos, se consumen todos y se te revelará el aura del asesino y de los demás supervivientes durante 10/12.5/15 segundos.\n\nEsta habilidad tiene un tiempo de recarga de 10 segundos.\n\n\"No soy yo. Eres tú. Tú eres el monstruo\". (Eleven)"
+      "descricao_es": "Has perfeccionado tus poderes y puedes cambiar el destino de quienes tratan de encontrarte.\n\nObtienes 1 distintivo cuando el asesino revele tu aura.\n\nCuando tengas 1 distintivos, se consumen todos y se te revelará el aura del asesino y de los demás supervivientes durante 10/12.5/15 segundos.\n\nEsta habilidad tiene un tiempo de recarga de 10 segundos.\n\n\"No soy yo. Eres tú. Tú eres el monstruo\". (Eleven)",
+      "id": "surv_nosvemosvoce",
+      "imagem": "surv/iconperks-nosvemosvoce.png",
+      "character_id": "onze",
+      "character_imagem": "personagens/onze.png"
     },
     {
       "perk_name": "Trabalho em Equipe: Voz Suave",
@@ -2589,7 +3240,11 @@
         "trabalho em equipe"
       ],
       "perk_name_es": "Trabajo en equipo: Tono suave",
-      "descricao_es": "Te preocupas por tus amigos y empleas tus habilidades para protegerlos.\n\nPor cada superviviente que repare un generador junto a ti, el alcance de los ruidos del generador se reduce un 15/20/25 %.\n\nMientras reparas con al menos otro superviviente, reparas un 5 % más rápido.\n\n\"Yo pongo mis propias reglas\". (Once)"
+      "descricao_es": "Te preocupas por tus amigos y empleas tus habilidades para protegerlos.\n\nPor cada superviviente que repare un generador junto a ti, el alcance de los ruidos del generador se reduce un 15/20/25 %.\n\nMientras reparas con al menos otro superviviente, reparas un 5 % más rápido.\n\n\"Yo pongo mis propias reglas\". (Once)",
+      "id": "surv_trabalhoemequipevozsuave",
+      "imagem": "surv/iconperks-trabalhoemequipevozsuave.png",
+      "character_id": "onze",
+      "character_imagem": "personagens/onze.png"
     },
     {
       "perk_name": "No Fluxo",
@@ -2605,7 +3260,11 @@
         "gancho"
       ],
       "perk_name_es": "Estado fluido",
-      "descricao_es": "Cuando se completa un generador, obtienes 1 distintivo, hasta un máximo de 5.\n\nPor cada distintivo:\n- Bendecirás y purificarás tótems un 13/14/15 % más rápido.\n- Curarás un 13/14/15 % más rápido.\n- Desengancharás a los supervivientes un 13/14/15 % más rápido."
+      "descricao_es": "Cuando se completa un generador, obtienes 1 distintivo, hasta un máximo de 5.\n\nPor cada distintivo:\n- Bendecirás y purificarás tótems un 13/14/15 % más rápido.\n- Curarás un 13/14/15 % más rápido.\n- Desengancharás a los supervivientes un 13/14/15 % más rápido.",
+      "id": "surv_nofluxo",
+      "imagem": "surv/iconperks-nofluxo.png",
+      "character_id": "kwontaeyoung",
+      "character_imagem": "personagens/kwon-tae-young.png"
     },
     {
       "perk_name": "Um Lugar para Nós",
@@ -2621,7 +3280,11 @@
         "furtividade"
       ],
       "perk_name_es": "Un lugar para nosotros",
-      "descricao_es": "Mientras curas a otro superviviente, ambos obtenéis Esquiva.\n\nCuando termines de curar a la obsesión, los dos obtenéis Esquiva durante 20/25/30 segundos.\n\nCuando comienza la partida, es menos probable que seas la obsesión."
+      "descricao_es": "Mientras curas a otro superviviente, ambos obtenéis Esquiva.\n\nCuando termines de curar a la obsesión, los dos obtenéis Esquiva durante 20/25/30 segundos.\n\nCuando comienza la partida, es menos probable que seas la obsesión.",
+      "id": "surv_umlugarparanos",
+      "imagem": "surv/iconperks-umlugarparanos.png",
+      "character_id": "kwontaeyoung",
+      "character_imagem": "personagens/kwon-tae-young.png"
     },
     {
       "perk_name": "Cinco Passos À Frente",
@@ -2638,7 +3301,11 @@
         "velocidade"
       ],
       "perk_name_es": "Cinco pasos por delante",
-      "descricao_es": "Cuando estés en el radio de terror del asesino o te esté persiguiendo:\n- Verás las auras de 5 palés más cercanos.\n- Después de derribar un palé, empezarás a moverte un 50 % antes.\n- Cada vez que derribas un palé, el tiempo de recarga es de 40/35/30 segundos."
+      "descricao_es": "Cuando estés en el radio de terror del asesino o te esté persiguiendo:\n- Verás las auras de 5 palés más cercanos.\n- Después de derribar un palé, empezarás a moverte un 50 % antes.\n- Cada vez que derribas un palé, el tiempo de recarga es de 40/35/30 segundos.",
+      "id": "surv_cincopassosafrente",
+      "imagem": "surv/iconperks-cincopassosafrente.png",
+      "character_id": "kwontaeyoung",
+      "character_imagem": "personagens/kwon-tae-young.png"
     },
     {
       "perk_name": "Acelerando Com Tudo",
@@ -2655,7 +3322,11 @@
         "velocidade"
       ],
       "perk_name_es": "Acelerador a fondo",
-      "descricao_es": "Cada vez que saltes rápidamente un palé:\n- Obtienes un 10/12.5/15 % de Celeridad durante 3 segundos.\n- El palé se restablece, queda bloqueado durante 60 segundos y todos los supervivientes ven su aura durante ese tiempo.\n\nTiempo de recarga: 60 segundos."
+      "descricao_es": "Cada vez que saltes rápidamente un palé:\n- Obtienes un 10/12.5/15 % de Celeridad durante 3 segundos.\n- El palé se restablece, queda bloqueado durante 60 segundos y todos los supervivientes ven su aura durante ese tiempo.\n\nTiempo de recarga: 60 segundos.",
+      "id": "surv_acelerandocomtudo",
+      "imagem": "surv/iconperks-acelerandocomtudo.png",
+      "character_id": "shanewiigwaas",
+      "character_imagem": "personagens/shane-wiigwaas.png"
     },
     {
       "perk_name": "Dar Uma Mãozinha",
@@ -2669,7 +3340,11 @@
         "totem"
       ],
       "perk_name_es": "Echar una mano",
-      "descricao_es": "Cada vez que bendigas o purifiques 1 tótem, mientras estés curando a otro superviviente y solo una vez por superviviente, usa botón de habilidad activa 2 para darle 2/3/4 cargas de curación permanentes."
+      "descricao_es": "Cada vez que bendigas o purifiques 1 tótem, mientras estés curando a otro superviviente y solo una vez por superviviente, usa botón de habilidad activa 2 para darle 2/3/4 cargas de curación permanentes.",
+      "id": "surv_darumamaozinha",
+      "imagem": "surv/iconperks-darumamaozinha.png",
+      "character_id": "shanewiigwaas",
+      "character_imagem": "personagens/shane-wiigwaas.png"
     },
     {
       "perk_name": "Interrogatório",
@@ -2686,7 +3361,11 @@
         "rastro"
       ],
       "perk_name_es": "Contrainterrogatorio",
-      "descricao_es": "Mientras estés en el radio de terror del asesino y no te esté persiguiendo, este deja marcas de luz que podrás ver durante 10 segundos. Mientras estés sobre las marcas de luz del asesino, obtienes Esquiva. Esto dura 3/4/5 segundos."
+      "descricao_es": "Mientras estés en el radio de terror del asesino y no te esté persiguiendo, este deja marcas de luz que podrás ver durante 10 segundos. Mientras estés sobre las marcas de luz del asesino, obtienes Esquiva. Esto dura 3/4/5 segundos.",
+      "id": "surv_interrogatorio",
+      "imagem": "surv/iconperks-interrogatorio.png",
+      "character_id": "shanewiigwaas",
+      "character_imagem": "personagens/shane-wiigwaas.png"
     },
     {
       "perk_name": "Frutos do Seu Trabalho",
@@ -2702,7 +3381,11 @@
         "velocidade"
       ],
       "perk_name_es": "Frutos de tu esfuerzo",
-      "descricao_es": "Cuando se complete un generador, obtienes 1 distintivo.\n\nCada vez que termines de reparar un generador, por cada distintivo:\n- Obtienes un 5 % de Celeridad durante 2 segundo(s).\n- Obtienes un 10/15/20 % de progreso de curación."
+      "descricao_es": "Cuando se complete un generador, obtienes 1 distintivo.\n\nCada vez que termines de reparar un generador, por cada distintivo:\n- Obtienes un 5 % de Celeridad durante 2 segundo(s).\n- Obtienes un 10/15/20 % de progreso de curación.",
+      "id": "surv_frutosdoseutrabalho",
+      "imagem": "surv/iconperks-frutosdoseutrabalho.png",
+      "character_id": "aurorastardotter",
+      "character_imagem": "personagens/aurora-stardotter.png"
     },
     {
       "perk_name": "Benção: Inabalável",
@@ -2721,7 +3404,11 @@
         "totem abençoado"
       ],
       "perk_name_es": "Bendición: Decisión",
-      "descricao_es": "Cuando estés junto a un tótem, usa botón de habilidad activa 1 para bendecirlo y crear un tótem benefactor único que combina todas tus bendiciones.\n\nLos generadores dentro del alcance de la bendición:\n- Se revierten un 50 % más despacio.\n- Los supervivientes los reparan un 8/9/10 % más rápido.\n\nLos supervivientes dentro del alcance de la bendición verán las auras de los generadores afectados."
+      "descricao_es": "Cuando estés junto a un tótem, usa botón de habilidad activa 1 para bendecirlo y crear un tótem benefactor único que combina todas tus bendiciones.\n\nLos generadores dentro del alcance de la bendición:\n- Se revierten un 50 % más despacio.\n- Los supervivientes los reparan un 8/9/10 % más rápido.\n\nLos supervivientes dentro del alcance de la bendición verán las auras de los generadores afectados.",
+      "id": "surv_bencaoinabalavel",
+      "imagem": "surv/iconperks-bencaoinabalavel.png",
+      "character_id": "aurorastardotter",
+      "character_imagem": "personagens/aurora-stardotter.png"
     },
     {
       "perk_name": "Grito da Salvação",
@@ -2735,7 +3422,11 @@
         "perseguição"
       ],
       "perk_name_es": "Grito de salvación",
-      "descricao_es": "Cada vez que el asesino empieza a perseguirte:\n- Ves las auras de otros supervivientes durante 1/2/3 segundo(s).\n- Los supervivientes a los que no persiga ven tu aura durante 5 segundo(s).\n- Los supervivientes a los que no persiga ven el aura del asesino durante 5 segundo(s)."
+      "descricao_es": "Cada vez que el asesino empieza a perseguirte:\n- Ves las auras de otros supervivientes durante 1/2/3 segundo(s).\n- Los supervivientes a los que no persiga ven tu aura durante 5 segundo(s).\n- Los supervivientes a los que no persiga ven el aura del asesino durante 5 segundo(s).",
+      "id": "surv_gritodasalvacao",
+      "imagem": "surv/iconperks-gritodasalvacao.png",
+      "character_id": "aurorastardotter",
+      "character_imagem": "personagens/aurora-stardotter.png"
     },
     {
       "perk_name": "Fúria da Valquíria",
@@ -2752,7 +3443,11 @@
         "ptb"
       ],
       "perk_name_es": "Furia de la valquiria",
-      "descricao_es": "Después de que el asesino te persiga durante 40/35/30 segundos, la próxima vez que lo aturdas con un palé, quedará aturdido un 75 % más de tiempo."
+      "descricao_es": "Después de que el asesino te persiga durante 40/35/30 segundos, la próxima vez que lo aturdas con un palé, quedará aturdido un 75 % más de tiempo.",
+      "id": "surv_furiadavalquiria",
+      "imagem": "surv/iconperks-furiadavalquiria.png",
+      "character_id": "siennashaw",
+      "character_imagem": "personagens/sienna-shaw.png"
     },
     {
       "perk_name": "Trauma Compartilhado",
@@ -2769,7 +3464,11 @@
         "ptb"
       ],
       "perk_name_es": "Trauma compartido",
-      "descricao_es": "Cada vez que recibas un golpe por protección, todos los supervivientes que estén en un radio de 12 metros se recuperan de Agotamiento mientras corren durante 30/35/40 segundos.\n\nVes las auras de los supervivientes que sufran Agotamiento en un radio de 30/35/40 metros."
+      "descricao_es": "Cada vez que recibas un golpe por protección, todos los supervivientes que estén en un radio de 12 metros se recuperan de Agotamiento mientras corren durante 30/35/40 segundos.\n\nVes las auras de los supervivientes que sufran Agotamiento en un radio de 30/35/40 metros.",
+      "id": "surv_traumacompartilhado",
+      "imagem": "surv/iconperks-traumacompartilhado.png",
+      "character_id": "siennashaw",
+      "character_imagem": "personagens/sienna-shaw.png"
     },
     {
       "perk_name": "O Melhor Presente de Todos",
@@ -2791,7 +3490,11 @@
         "ptb"
       ],
       "perk_name_es": "El mejor regalo del mundo",
-      "descricao_es": "Al comienzo de la partida, obtienes 4/5/6 distintivos.\n\nLa primera vez que sueltes un objeto de cada tipo, gastas 1 distintivo y el objeto que hayas soltado se consume. Después, dependiendo del tipo de objeto:\n- Linterna: cada vez que aturdas al asesino, también quedará cegado durante 2 segundos.\n- Vial de niebla: cada vez que realices un salto rápido, tus marcas de arañazos desaparecerán un 50 % más rápido durante 5 segundos.\n- Llave: podrás rebuscar 1 vez/veces más en cada cofre.\n- Mapa: las auras que veas durante un tiempo permanecerán visibles 1 segundos más.\n- Botiquín: mientras cures a otro superviviente, también obtendrás progreso de curación a un 25 % de velocidad.\n- Caja de herramientas: verás las auras de los 3 generadores más cercanos entre sí."
+      "descricao_es": "Al comienzo de la partida, obtienes 4/5/6 distintivos.\n\nLa primera vez que sueltes un objeto de cada tipo, gastas 1 distintivo y el objeto que hayas soltado se consume. Después, dependiendo del tipo de objeto:\n- Linterna: cada vez que aturdas al asesino, también quedará cegado durante 2 segundos.\n- Vial de niebla: cada vez que realices un salto rápido, tus marcas de arañazos desaparecerán un 50 % más rápido durante 5 segundos.\n- Llave: podrás rebuscar 1 vez/veces más en cada cofre.\n- Mapa: las auras que veas durante un tiempo permanecerán visibles 1 segundos más.\n- Botiquín: mientras cures a otro superviviente, también obtendrás progreso de curación a un 25 % de velocidad.\n- Caja de herramientas: verás las auras de los 3 generadores más cercanos entre sí.",
+      "id": "surv_omelhorpresentedetodos",
+      "imagem": "surv/iconperks-omelhorpresentedetodos.png",
+      "character_id": "siennashaw",
+      "character_imagem": "personagens/sienna-shaw.png"
     }
   ]
 }
