@@ -11,7 +11,9 @@
       "tags": [
         "aura",
         "cura"
-      ]
+      ],
+      "perk_name_es": "Vocación de enfermera",
+      "descricao_es": "En un radio de 28/30/32 metros de supervivientes a quienes estén curando o que estén curando, verás sus auras."
     },
     {
       "perk_name": "Agitação",
@@ -25,7 +27,9 @@
         "celeridade",
         "raio de terror",
         "carregar"
-      ]
+      ],
+      "perk_name_es": "Agitación",
+      "descricao_es": "Mientras cargues con un superviviente:\n- Obtendrás un 14/16/18 % de Celeridad.\n- Tu radio de terror será 12 metros mayor."
     },
     {
       "perk_name": "Enganei Você",
@@ -38,7 +42,9 @@
       "tags": [
         "janela",
         "bloqueio"
-      ]
+      ],
+      "perk_name_es": "Desconcierto",
+      "descricao_es": "Cuando saltes por una ventana, esta quedará bloqueada para los supervivientes durante 8/12/16 segundos.\n\nRealizas saltos básicos por ventanas un 5/10/15 % más rápido.\n\nSolo se puede bloquear 1 ventana cada vez."
     },
     {
       "perk_name": "Churrasco com Chilli",
@@ -51,7 +57,9 @@
       "tags": [
         "aura",
         "gancho"
-      ]
+      ],
+      "perk_name_es": "Barbacoa y chili",
+      "descricao_es": "Cada vez que cuelgues a un superviviente, durante 5 segundos, verás las auras de todos los supervivientes que estén al menos a 60/50/40 metros de distancia del superviviente colgado."
     },
     {
       "perk_name": "Besta da Caça",
@@ -65,7 +73,9 @@
         "indetectável",
         "sede de sangue",
         "furtividade"
-      ]
+      ],
+      "perk_name_es": "Bestia de presa",
+      "descricao_es": "Cada vez que obtengas Sed de sangre, obtendrás Indetectable durante 30/35/40 segundos."
     },
     {
       "perk_name": "Murmúrio Amargo",
@@ -79,7 +89,9 @@
         "aura",
         "gerador",
         "fim de jogo"
-      ]
+      ],
+      "perk_name_es": "Murmullo amargo",
+      "descricao_es": "Cuando se complete un generador, verás las auras de los supervivientes en un radio de 20 metros de este durante 10 segundos.\n\nCuando se completen todos los generadores, verás las auras de todos los supervivientes durante 16/18/20 segundos."
     },
     {
       "perk_name": "Eco Sanguíneo",
@@ -94,7 +106,9 @@
         "hemorragia",
         "gancho",
         "anti-cura"
-      ]
+      ],
+      "perk_name_es": "Eco sangriento",
+      "descricao_es": "Cada vez que cuelgues a un superviviente, durante 20/25/30 segundos, todos los supervivientes heridos:\n- Sufrirán Agotamiento.\n- Sufrirán Hemorragia."
     },
     {
       "perk_name": "Guardião Sanguinário",
@@ -110,7 +124,9 @@
         "gancho",
         "bloqueio",
         "fim de jogo"
-      ]
+      ],
+      "perk_name_es": "Guardián de sangre",
+      "descricao_es": "Cuando se abra una puerta de salida, una vez por partida, cuando cuelgues a un superviviente, ambas salidas se bloquearán durante 40/50/60 segundos.\n\nVes las auras de los supervivientes dentro de los umbrales de salida."
     },
     {
       "perk_name": "Cão de Caça",
@@ -122,7 +138,9 @@
       "classe_rpg": "Batedor",
       "tags": [
         "rastro"
-      ]
+      ],
+      "perk_name_es": "Sabueso de sangre",
+      "descricao_es": "Los charcos de sangre son más brillantes y duran 2/3/4 segundos más."
     },
     {
       "perk_name": "Força Brutal",
@@ -136,7 +154,9 @@
         "chute",
         "barricada",
         "gerador"
-      ]
+      ],
+      "perk_name_es": "Fuerza brutal",
+      "descricao_es": "Dañas generadores y rompes palés y muros destruibles de forma básica un 10/15/20 % más rápido."
     },
     {
       "perk_name": "Intervenção Corrompida",
@@ -150,7 +170,9 @@
         "gerador",
         "bloqueio",
         "início de jogo"
-      ]
+      ],
+      "perk_name_es": "Intervención corrupta",
+      "descricao_es": "Cuando comienza la partida, los 3 generadores más alejados de ti se bloquearán durante 80/100/120 segundos o hasta que derribes a un superviviente."
     },
     {
       "perk_name": "Coulrofobia",
@@ -165,7 +187,9 @@
         "cura",
         "anti-cura",
         "raio de terror"
-      ]
+      ],
+      "perk_name_es": "Coulrofobia",
+      "descricao_es": "Los supervivientes dentro tu radio de terror:\n- Se curarán un 20/25/30 % más despacio.\n- Al curar, las pruebas de habilidad básicas se moverán un 50 % más rápido."
     },
     {
       "perk_name": "Coup de Grâce",
@@ -179,7 +203,9 @@
         "gerador",
         "ataque",
         "alcance"
-      ]
+      ],
+      "perk_name_es": "Golpe de gracia",
+      "descricao_es": "Se acerca el fin y decides asestar el golpe final.\n\nCada vez que se complete un generador, aumenta el poder de Golpe de gracia. Obtienes 2 distintivos, hasta un máximo de 5 distintivos.\n\nConsume un distintivo para aumentar la distancia de la próxima embestida un 70/75/80 %."
     },
     {
       "perk_name": "Limite Cruel",
@@ -193,7 +219,9 @@
         "gerador",
         "janela",
         "bloqueio"
-      ]
+      ],
+      "perk_name_es": "Restricción cruel",
+      "descricao_es": "Tus vínculos con el Ente se manifiestan cuando tu presa trata de escapar.\n\nCada vez que se repara un generador, todas las ventanas y los lugares por los que se pueda saltar quedan bloqueados para todos los supervivientes durante 30 segundos."
     },
     {
       "perk_name": "Devoção Sombria",
@@ -208,7 +236,9 @@
         "raio de terror",
         "obsessão",
         "furtividade"
-      ]
+      ],
+      "perk_name_es": "Devoción oscura",
+      "descricao_es": "Cuando la obsesión sufra daño, durante 35/40/45 segundos:\n- Tu radio de terror se fijará en 40 metros.\n- La obsesión tendrá tu radio de terror.\n- Obtendrás Indetectable."
     },
     {
       "perk_name": "Garantia do Morto",
@@ -223,7 +253,9 @@
         "gancho",
         "bloqueio",
         "grito"
-      ]
+      ],
+      "perk_name_es": "Interruptor del hombre muerto",
+      "descricao_es": "Cada vez que cuelgues a un superviviente, la próxima vez que un superviviente deje de reparar un generador durante más de 2 segundos, este se bloqueará durante 30/35/40 segundos. Tiempo de recarga: 30/35/40 segundos."
     },
     {
       "perk_name": "Letalidade",
@@ -238,7 +270,9 @@
         "cura",
         "grito",
         "anti-cura"
-      ]
+      ],
+      "perk_name_es": "Vínculo mortal",
+      "descricao_es": "Cada vez que un superviviente termine de curar a otro, el superviviente que lo haya curado gritará. A continuación, hasta que este sufra daño, mientras se encuentre al menos a 12/8/4 metros de distancia del superviviente curado:\n- El superviviente que lo haya curado sufre Inconsciencia.\n- El superviviente que lo haya curado ve el aura del superviviente curado.\n\nEste efecto solo puede aplicarse a un superviviente a la vez."
     },
     {
       "perk_name": "Caçador de Cervos",
@@ -251,7 +285,9 @@
       "tags": [
         "aura",
         "perseguição"
-      ]
+      ],
+      "perk_name_es": "Acechador de ciervos",
+      "descricao_es": "Cada 40/35/30 segundos, el superviviente con menos tiempo en la persecución verá tu aura durante 4 segundos.\n\nMientras un superviviente vea tu aura, tú verás la suya."
     },
     {
       "perk_name": "Discordância",
@@ -266,7 +302,9 @@
         "gerador",
         "reparo",
         "notificação"
-      ]
+      ],
+      "perk_name_es": "Discordancia",
+      "descricao_es": "Cada vez que haya al menos 2 supervivientes reparando un generador en un radio de 64/96/128 metros de ti, recibirás una alerta.\n\nMientras estén reparando ese generador al menos 2 supervivientes, verás su aura. Esto termina 4 segundos después de que ya no lo reparen al menos 2 supervivientes."
     },
     {
       "perk_name": "Angustiante",
@@ -279,7 +317,9 @@
       "tags": [
         "reparo",
         "raio de terror"
-      ]
+      ],
+      "perk_name_es": "Desasosiego",
+      "descricao_es": "Los supervivientes dentro de tu radio de terror reparan un 6/7/8 % más despacio.\n\nTu radio de terror aumenta un 30 %."
     },
     {
       "perk_name": "Garra do Dragão",
@@ -294,7 +334,9 @@
         "gerador",
         "reparo",
         "grito"
-      ]
+      ],
+      "perk_name_es": "Agarre del dragón",
+      "descricao_es": "Cuando dañes un generador, durante los siguientes 30 segundos, el primer superviviente que repare ese generador:\n- Gritará, y a continuación recibirás una alerta de su posición durante 4 segundos.\n- Sufrirá Vulnerabilidad durante 60 segundos.\n\nTiempo de recarga: 60/45/30 segundos."
     },
     {
       "perk_name": "Perdendo a Esperança",
@@ -310,7 +352,9 @@
         "gancho",
         "obsessão",
         "anti-cura"
-      ]
+      ],
+      "perk_name_es": "Luz que agoniza",
+      "descricao_es": "Cada vez que cuelgues a un superviviente que no sea la obsesión, obtendrás un 1 distintivo.\n\nMientras la obsesión esté viva, por cada distintivo:\n- Otros supervivientes curarán un 2/2.5/3 % más despacio.\n- Otros supervivientes repararán un 2/2.5/3 % más despacio.\n- Otros supervivientes sabotearán ganchos un 2/2.5/3 % más despacio.\n\nLa obsesión:\n- Curará a otros supervivientes un 33 % más rápido.\n- Desenganchará a otros supervivientes un 33 % más rápido."
     },
     {
       "perk_name": "Resistência",
@@ -323,7 +367,9 @@
       "tags": [
         "barricada",
         "imunidade"
-      ]
+      ],
+      "perk_name_es": "Resistente",
+      "descricao_es": "Cuando no cargues con un superviviente, los aturdimientos con palé durarán un 40/45/50 % menos."
     },
     {
       "perk_name": "Motivação",
@@ -338,7 +384,9 @@
         "barricada",
         "janela",
         "chute"
-      ]
+      ],
+      "perk_name_es": "Enfurecimiento",
+      "descricao_es": "Cuando se completa un generador, obtienes 1 distintivo, hasta un máximo de 5.\n\nPor cada distintivo:\n- Romperás palés y muros destruibles de forma básica un 6/7/8 % más rápido.\n- Dañarás generadores un 6/7/8 % más rápido.\n- Recogerás y soltarás a los supervivientes un 6/7/8 % más rápido.\n- Realizas saltos básicos por ventanas un 6/7/8 % más rápido."
     },
     {
       "perk_name": "Penitência Forçada",
@@ -351,7 +399,9 @@
       "tags": [
         "quebrado",
         "anti-cura"
-      ]
+      ],
+      "perk_name_es": "Imposición de penitencia",
+      "descricao_es": "Cuando un superviviente reciba un golpe por protección, sufrirá Desesperanza durante 60/70/80 segundos."
     },
     {
       "perk_name": "A Morte de Franklin",
@@ -364,7 +414,9 @@
       "tags": [
         "aura",
         "item"
-      ]
+      ],
+      "perk_name_es": "Muerte de Franklin",
+      "descricao_es": "Cada vez que dañes a un superviviente con un ataque básico, este soltará su objeto.\n\nVerás las auras de los objetos soltados en un radio de 32/48/64 metros."
     },
     {
       "perk_name": "Perseguição Furtiva",
@@ -381,7 +433,9 @@
         "obsessão",
         "furtividade",
         "velocidade"
-      ]
+      ],
+      "perk_name_es": "Persecución furtiva",
+      "descricao_es": "Cada vez que cuelgues a la obsesión:\n- Obtendrás un 10 % de Celeridad durante 14/16/18 segundos.\n- Obtendrás Indetectable durante 14/16/18 segundos.\n\nCada vez que un superviviente desenganche a la obsesión, ese superviviente se convertirá en la obsesión."
     },
     {
       "perk_name": "Coroa Dentada",
@@ -396,7 +450,9 @@
         "gerador",
         "reparo",
         "teste de perícia"
-      ]
+      ],
+      "perk_name_es": "Oído para la maquinaria",
+      "descricao_es": "Cuando un superviviente sufra daño, durante los siguientes 30 segundos, cada vez que un superviviente que esté reparando un generador logre una prueba de habilidad básica superada, verás su aura durante 6/7/8 segundos."
     },
     {
       "perk_name": "Gancho do Tormento: Truque do Carrasco",
@@ -411,7 +467,9 @@
         "gancho",
         "gancho do tormento",
         "carregar"
-      ]
+      ],
+      "perk_name_es": "Gancho flagelante: Truco del verdugo",
+      "descricao_es": "Cuando comienza la partida, 4 ganchos aleatorios se convierten en ganchos flagelantes.\n\nMientras cargues con un superviviente, verás las auras de los supervivientes en un radio de 12/14/16 metros de ganchos flagelantes.\n\nCada vez que un superviviente comience a sabotear un gancho, recibirás una alerta."
     },
     {
       "perk_name": "Feitiço: Graça do Sangue",
@@ -427,7 +485,9 @@
         "bloqueio",
         "feitiço",
         "totem enfeitiçado"
-      ]
+      ],
+      "perk_name_es": "Maleficio: Favor de sangre",
+      "descricao_es": "Cuando comienza la partida, se enciende un tótem apagado.\n\nCuando un superviviente ileso queda herido con tu ataque básico, los palés en vertical en un radio de 32 metros de este quedarán bloqueados durante 13/14/15 segundos."
     },
     {
       "perk_name": "Feitiço: Devorar Esperança",
@@ -445,7 +505,9 @@
         "mori",
         "feitiço",
         "totem enfeitiçado"
-      ]
+      ],
+      "perk_name_es": "Maleficio: Devoradora de esperanza",
+      "descricao_es": "Cuando comienza la partida, se enciende un tótem apagado.\n\nCuando se desenganche a un superviviente mientras estés a 24 metros de distancia como mínimo, obtendrás 1 distintivo, hasta un máximo de 5:\n- 2 distintivos | 10 segundos después de colgar a un superviviente, obtendrás un 3/4/5 % de Celeridad durante 10 segundos.\n- 3 distintivos | Los supervivientes sufrirán Vulnerabilidad.\n- 5 distintivos | Podrás matar supervivientes derribados."
     },
     {
       "perk_name": "Feitiço: Terreno Assombrado",
@@ -460,7 +522,9 @@
         "totem",
         "totem enfeitiçado",
         "feitiço"
-      ]
+      ],
+      "perk_name_es": "Maleficio: Tierra embrujada",
+      "descricao_es": "Cuando comienza la partida, se encienden 2 tótems apagados.\n\nCuando cualquiera de esos tótems de maleficio se bendice o purifica:\n- Todos los supervivientes sufrirán Vulnerabilidad durante 40/50/60 segundos.\n- El otro tótem se apagará."
     },
     {
       "perk_name": "Feitiço: Canção de Ninar da Caçadora",
@@ -476,7 +540,9 @@
         "regressão",
         "feitiço",
         "totem enfeitiçado"
-      ]
+      ],
+      "perk_name_es": "Maleficio: Nana de cazadora",
+      "descricao_es": "Cuando comienza la partida, se enciende un tótem apagado.\n\nCada vez que cuelgas a un superviviente, obtienes 1 distintivo. Por cada distintivo, las advertencias de pruebas de habilidad básicas llegarán más tarde, y las áreas de éxito positivas serán más pequeñas.\n\nMientras tengas 5 distintivos, no habrá advertencias de pruebas de habilidad básicas.\n\nCuando un superviviente falle una prueba de habilidad básica, perderá un 2/4/6 % más de progreso."
     },
     {
       "perk_name": "Feitiço: Ninguém Escapa da Morte",
@@ -495,7 +561,9 @@
         "fim de jogo",
         "velocidade",
         "feitiço"
-      ]
+      ],
+      "perk_name_es": "Maleficio: Nadie escapa de la muerte",
+      "descricao_es": "Cuando se completen todos los generadores, se encenderá un tótem apagado:\n- Los supervivientes sufrirán Vulnerabilidad.\n- Obtendrás un 2/3/4 % de Celeridad.\n\nEn un radio de 4 metros, los supervivientes verán el aura del tótem de maleficio, que se ampliará en 24 metros durante 30 segundos."
     },
     {
       "perk_name": "Feitiço: Retribuição",
@@ -511,7 +579,9 @@
         "totem",
         "totem enfeitiçado",
         "feitiço"
-      ]
+      ],
+      "perk_name_es": "Maleficio: Represalias",
+      "descricao_es": "Cuando comienza la partida, se enciende un tótem apagado.\n\nCada vez que un superviviente empiece a bendecir o purificar un tótem, sufrirá Inconsciencia durante 40/50/60 segundos.\n\nCada vez que un superviviente purifique o bendiga un tótem de maleficio, verás las auras de todos los supervivientes durante 20 segundos."
     },
     {
       "perk_name": "Feitiço: Arruinar",
@@ -527,7 +597,9 @@
         "regressão",
         "feitiço",
         "totem enfeitiçado"
-      ]
+      ],
+      "perk_name_es": "Maleficio: Ruina",
+      "descricao_es": "Cuando comienza la partida, se enciende un tótem apagado.\n\nMientras no se esté reparando un generador, este se revierte con un 100/125/150 % de velocidad."
     },
     {
       "perk_name": "Feitiço: Terceiro Selo",
@@ -541,7 +613,9 @@
         "cegueira",
         "feitiço",
         "totem enfeitiçado"
-      ]
+      ],
+      "perk_name_es": "Maleficio: El tercer sello",
+      "descricao_es": "Cuando comienza la partida, se encenderá un tótem apagado.\n\nCada vez que dañes a un superviviente, este sufrirá Ceguera.\n\nEsto se aplica hasta a 2/3/4 supervivientes."
     },
     {
       "perk_name": "Feitiço: Emoção da Caçada",
@@ -557,7 +631,9 @@
         "gancho",
         "bloqueio",
         "feitiço"
-      ]
+      ],
+      "perk_name_es": "Maleficio: La emoción de la caza",
+      "descricao_es": "La primera vez que cuelgas a un superviviente, se enciende un tótem apagado.\nCuando enganchas a un superviviente, se bloquean todos los tótems de maleficio durante 4/5/6 segundos por cada tótem de maleficio encendido."
     },
     {
       "perk_name": "Feitiço: Imortal",
@@ -572,7 +648,9 @@
         "totem",
         "totem enfeitiçado",
         "feitiço"
-      ]
+      ],
+      "perk_name_es": "Maleficio: Inmortal",
+      "descricao_es": "Cuando comienza la partida, se enciende un tótem apagado.\n\nCuando un superviviente bendiga o purifique otro tótem de maleficio, sustituirá a este y conservará los distintivos que tuviera.\n\nVerás las auras de los supervivientes en un radio de 2/3/4 metros de los tótems apagados."
     },
     {
       "perk_name": "Acumulador",
@@ -586,7 +664,9 @@
         "baú",
         "item",
         "notificação"
-      ]
+      ],
+      "perk_name_es": "Acaparadora",
+      "descricao_es": "Proteges lo poco que tienes y prestas atención a la más mínima injerencia con tus posesiones.\n\nLos supervivientes revelan su posición cuando interaccionen con un cofre o recojan un objeto en un radio de 32/48/64 metros de tu ubicación.\n\nLa partida comienza con hasta 2 cofres adicionales en el entorno."
     },
     {
       "perk_name": "Sou Todo Ouvidos",
@@ -600,7 +680,9 @@
         "aura",
         "armário",
         "janela"
-      ]
+      ],
+      "perk_name_es": "Soy todo oídos",
+      "descricao_es": "Cada vez que un superviviente entre o salga rápidamente de una taquilla o realice un salto mediano o rápido en un radio de 48 metros de ti, verás su aura durante 8 segundos. Tiempo de recarga: 60/45/30 segundos."
     },
     {
       "perk_name": "Pavor Contagiante",
@@ -614,7 +696,9 @@
         "raio de terror",
         "grito",
         "notificação"
-      ]
+      ],
+      "perk_name_es": "Terror contagioso",
+      "descricao_es": "Cada vez que un superviviente sea derribado, los supervivientes dentro de tu radio de terror gritarán y recibirás una alerta durante 4/5/6 segundos."
     },
     {
       "perk_name": "Insidioso",
@@ -627,7 +711,9 @@
       "tags": [
         "indetectável",
         "furtividade"
-      ]
+      ],
+      "perk_name_es": "Insidia",
+      "descricao_es": "Tras permanecer inactivo durante 2 segundos, obtienes Indetectable. Cada vez que realizas una acción, este efecto termina después de 6/7/8 segundos."
     },
     {
       "perk_name": "Pegada de Ferro",
@@ -640,7 +726,9 @@
       "tags": [
         "debater",
         "carregar"
-      ]
+      ],
+      "perk_name_es": "Apretón de hierro",
+      "descricao_es": "Mientras cargues con un superviviente:\n- Este forcejeará un 10/11/12 % más despacio.\n- Su forcejeo será un 75 % más débil."
     },
     {
       "perk_name": "Dama de Ferro",
@@ -654,7 +742,9 @@
         "exposto",
         "armário",
         "grito"
-      ]
+      ],
+      "perk_name_es": "Doncella de hierro",
+      "descricao_es": "Cuando un superviviente salga de una taquilla:\n- Sufrirá Vulnerabilidad durante 30 segundos.\n- Gritará, y a continuación recibirás una alerta de su ubicación durante 4 segundos.\n\nAbres taquillas un 30/40/50 % más rápido."
     },
     {
       "perk_name": "Nocaute",
@@ -668,7 +758,9 @@
         "lentidão",
         "barricada",
         "velocidade"
-      ]
+      ],
+      "perk_name_es": "Noqueo",
+      "descricao_es": "El trauma causado por tus brutales ataques hace que pedir ayuda resulte extremadamente difícil.\n\n- Cuando un superviviente suelta un palé, si se aleja 10 metros de él durante los siguientes 6 segundos, sufre un 20 % de Entorpecimiento durante 2/3/4 segundos.\nEntorpecimiento reduce la velocidad de movimiento del superviviente.\n\n\"Ah, esa pistola es un asco. A la antigua usanza... ¡con una almádena! Es mucho mejor. Así mueren mejor\". (Nubbins Sawyer)"
     },
     {
       "perk_name": "Nascido da Luz",
@@ -681,7 +773,9 @@
       "tags": [
         "aura",
         "imunidade"
-      ]
+      ],
+      "perk_name_es": "Hijo de la luz",
+      "descricao_es": "Cada vez que un superviviente intente cegarte, verás su aura durante 6/8/10 segundos.\n\nNo te pueden cegar."
     },
     {
       "perk_name": "Persistência Insana",
@@ -696,7 +790,9 @@
         "debater",
         "carregar",
         "tempo de recarga"
-      ]
+      ],
+      "perk_name_es": "Furia ciega",
+      "descricao_es": "Mientras cargues con un superviviente:\n- Cada vez que falles un ataque básico, tu tiempo de recarga es un 100 % más breve.\n- Cada vez que dañes a un superviviente con un ataque básico, el superviviente cargado no obtendrá progreso de forcejeo durante 2/3/4 segundos."
     },
     {
       "perk_name": "Faça sua Escolha",
@@ -710,7 +806,9 @@
         "exposto",
         "gancho",
         "grito"
-      ]
+      ],
+      "perk_name_es": "Toma una decisión",
+      "descricao_es": "Cada vez que un superviviente se desenganche por sus propios medios o desenganche a otro mientras estés al menos a 32 metros de distancia:\n- Gritará.\n- Sufrirá Vulnerabilidad durante 40/50/60 segundos.\n\nTiempo de recarga: 40/50/60 segundos."
     },
     {
       "perk_name": "Invasor Mental",
@@ -725,7 +823,9 @@
         "cegueira",
         "gerador",
         "reparo"
-      ]
+      ],
+      "perk_name_es": "Quebrantamentes",
+      "descricao_es": "Mientras los supervivientes estén reparando un generador:\n- Sufrirán Ceguera.\n- Sufrirán Agotamiento.\n\nCuando terminen de reparar un generador, esto termina tras 5 segundos."
     },
     {
       "perk_name": "Monitore & Abuse",
@@ -738,9 +838,11 @@
       "tags": [
         "raio de terror",
         "furtividade"
-      ]
+      ],
+      "perk_name_es": "Monitorización y abuso",
+      "descricao_es": "Mientras persigues a un superviviente, tu radio de terror es un 5/10/15 % más grande.\n\nMientras no persigues a un superviviente, tu radio de terror es un 15/20/25 % más pequeño."
     },
-{
+    {
       "perk_name": "Gancho do Tormento: Santuário Monstruoso",
       "character": "Perk ensinável Geral",
       "character_en": "Teachable perk General",
@@ -754,7 +856,9 @@
         "gancho",
         "regressão",
         "gancho do tormento"
-      ]
+      ],
+      "perk_name_es": "Gancho flagelante: Santuario monstruoso",
+      "descricao_es": "Cuando comienza la partida:\n- 4 ganchos aleatorios se convierten en ganchos flagelantes.\n- Los ganchos del sótano se convierten en ganchos flagelantes.\nMientras estés al menos a 24 metros de distancia de un superviviente en un gancho flagelante, cualquier generador que no se esté reparando se revierte a un 200 % de velocidad."
     },
     {
       "perk_name": "Nemesis",
@@ -768,7 +872,9 @@
         "alheio",
         "aura",
         "obsessão"
-      ]
+      ],
+      "perk_name_es": "Némesis",
+      "descricao_es": "Cada vez que un superviviente te ciegue o te aturda con una taquilla o con un palé, se convertirá en la obsesión.\n\nCada vez que un superviviente se convierta en la obsesión:\n- Sufrirá Inconsciencia durante 40/50/60 segundos.\n- Verás su aura durante 8 segundos."
     },
     {
       "perk_name": "Opressão",
@@ -783,7 +889,9 @@
         "reparo",
         "teste de perícia",
         "regressão"
-      ]
+      ],
+      "perk_name_es": "Opresión",
+      "descricao_es": "Como la vida no te ha tratado bien, quieres complicársela al resto del mundo.\n\nCuando dañes un generador, se revertirá el progreso de hasta 4 generadores aleatorios.\n\nSi se está reparando alguno de esos generadores, activa una prueba de habilidad difícil para cada superviviente involucrado.\n\nOpresión tiene un tiempo de recarga de 45/40/35 segundos. \n\n\"Condénalos, igual que ellos harían con nosotros\". (Charlotte Deshayes)"
     },
     {
       "perk_name": "Sobrecarga",
@@ -798,7 +906,9 @@
         "reparo",
         "teste de perícia",
         "regressão"
-      ]
+      ],
+      "perk_name_es": "Sobrecarga",
+      "descricao_es": "Cuando dañes un generador:\n- Su velocidad de regresión irá del 85 % al 130 % durante los próximos 30 segundos.\n- El siguiente superviviente que empiece a repararlo recibirá una prueba de habilidad especial. Si la falla, perderá un 2/3/4 % más de progreso."
     },
     {
       "perk_name": "Presença Esmagadora",
@@ -812,7 +922,9 @@
         "exaustão",
         "aura",
         "item"
-      ]
+      ],
+      "perk_name_es": "Presencia abrumadora",
+      "descricao_es": "Cada vez que un superviviente use un objeto en un radio de 32 metros de distancia de ti, sufrirá Agotamiento durante 15 segundos.\n\nCada vez que un superviviente en un radio de 32 metros de distancia de ti sufra Agotamiento, verás el aura del superviviente más cercano con Agotamiento durante 2/3/4 segundos. Tiempo de recarga: 25 segundos."
     },
     {
       "perk_name": "Brinque com a sua Comida",
@@ -827,7 +939,9 @@
         "perseguição",
         "obsessão",
         "velocidade"
-      ]
+      ],
+      "perk_name_es": "Jugar con la comida",
+      "descricao_es": "Cuando dejas de perseguir a la obsesión, obtienes 1 distintivo, hasta un máximo de 3. Tiempo de recarga: 10 segundos.\nPor cada distintivo, obtendrás un 3/4/5 % de Celeridad.\nCada vez que ataques, perderás un 1 distintivo."
     },
     {
       "perk_name": "E Assim Gira o Carrossel",
@@ -842,7 +956,9 @@
         "gancho",
         "regressão",
         "chute"
-      ]
+      ],
+      "perk_name_es": "Pim, pam, pum",
+      "descricao_es": "Cada vez que cuelgues a un superviviente, durante los siguientes 35/40/45 segundos, cuando dañes un generador, explotará y perderá un 15 % más de progreso."
     },
     {
       "perk_name": "Predador",
@@ -855,7 +971,9 @@
       "tags": [
         "aura",
         "perseguição"
-      ]
+      ],
+      "perk_name_es": "Depredación",
+      "descricao_es": "Cuando dejes de perseguir a un superviviente, verás su aura durante 4 segundos. Tiempo de recarga: 60/50/40 segundos."
     },
     {
       "perk_name": "Rancor",
@@ -871,7 +989,9 @@
         "obsessão",
         "mori",
         "fim de jogo"
-      ]
+      ],
+      "perk_name_es": "Rencor",
+      "descricao_es": "Cuando se complete un generador:\n- Recibirás una alerta de la posición de todos los supervivientes durante 3 segundos.\n- La obsesión verá tu aura durante 5/4/3 segundos.\n\nCuando se completen todos los generadores:\n- La obsesión sufrirá Vulnerabilidad.\n- Podrás matar a la obsesión."
     },
     {
       "perk_name": "Lembre-se de Mim",
@@ -885,7 +1005,9 @@
         "portão",
         "obsessão",
         "fim de jogo"
-      ]
+      ],
+      "perk_name_es": "Recuérdame",
+      "descricao_es": "Cada vez que la obsesión sufre daño, obtendrás 1 distintivo, hasta un máximo de 3/4/5.\nPor cada distintivo, los supervivientes que no sean la obsesión abrirán las puertas de salida un 30 % más despacio."
     },
     {
       "perk_name": "Deixe o Melhor para o Final",
@@ -899,7 +1021,9 @@
         "obsessão",
         "ataque",
         "tempo de recarga"
-      ]
+      ],
+      "perk_name_es": "Lo mejor para el final",
+      "descricao_es": "Cada vez que dañas a un superviviente que no sea la obsesión con un ataque básico, obtienes 1 distintivo, hasta un máximo de 6/7/8.\n\nPor cada distintivo, tu tiempo de recarga del ataque básico se reducirá un 5 %.\n\nCada vez que la obsesión sufra daño, perderás 2 distintivos.\n\nMientras la obsesión está muerta, no podrás obtener distintivos."
     },
     {
       "perk_name": "Nascido das Sombras",
@@ -912,7 +1036,9 @@
       "tags": [
         "celeridade",
         "velocidade"
-      ]
+      ],
+      "perk_name_es": "Hijo de las sombras",
+      "descricao_es": "Cada vez que te cieguen, obtendrás un 6/8/10 % de Celeridad durante 10 segundos."
     },
     {
       "perk_name": "Açougueiro Desleixado",
@@ -928,7 +1054,9 @@
         "cura",
         "ataque",
         "anti-cura"
-      ]
+      ],
+      "perk_name_es": "Carnicero chapucero",
+      "descricao_es": "Cada vez que dañes a un superviviente con un ataque básico, este:\n- Sufrirá Hemorragia durante 90 segundos.\n- Sufrirá Laceración durante 90 segundos.\n\nLos supervivientes con Hemorragia perderán el progreso de curación un 50/75/100 % más rápido."
     },
     {
       "perk_name": "Espiões das Sombras",
@@ -940,7 +1068,9 @@
       "classe_rpg": "Batedor",
       "tags": [
         "notificação"
-      ]
+      ],
+      "perk_name_es": "Espías de las sombras",
+      "descricao_es": "Cada vez que un superviviente asuste a un cuervo en un radio de 36/38/40 metros de distancia de ti, recibirás una alerta. Tiempo de recarga: 3 segundos."
     },
     {
       "perk_name": "Fúria Espiritual",
@@ -953,7 +1083,9 @@
       "tags": [
         "barricada",
         "imunidade"
-      ]
+      ],
+      "perk_name_es": "Furia espiritual",
+      "descricao_es": "Tras romper 4/3/2 palés, cuando te aturdan con un palé, este se destruirá."
     },
     {
       "perk_name": "Estridor",
@@ -965,7 +1097,9 @@
       "classe_rpg": "Batedor",
       "tags": [
         "ruído"
-      ]
+      ],
+      "perk_name_es": "Aliento",
+      "descricao_es": "Los sonidos de respiración de los supervivientes suenan un 15/20/25 % más fuerte, y sus gruñidos de dolor suenan un 30/40/50 % más fuerte."
     },
     {
       "perk_name": "Pico de Tensão",
@@ -979,7 +1113,9 @@
         "gerador",
         "ataque",
         "regressão"
-      ]
+      ],
+      "perk_name_es": "Sobretensión",
+      "descricao_es": "Cuando derribes a un superviviente con un ataque básico, los generadores en un radio de 32 metros:\n- Explotarán, perderán un 8 % de progreso y empezarán a revertirse.\n- Los supervivientes reparándolos gritarán."
     },
     {
       "perk_name": "Vigilância",
@@ -994,7 +1130,9 @@
         "gerador",
         "reparo",
         "ruído"
-      ]
+      ],
+      "perk_name_es": "Supervisión",
+      "descricao_es": "Ves las auras de los generadores revertidos.\n\nCada vez que un generador deje de revertirse, verás su aura durante 8/12/16 segundos.\n\nLos ruidos que hacen los generadores al repararse se oyen a 8 metros de distancia."
     },
     {
       "perk_name": "Instinto Territorial",
@@ -1007,7 +1145,9 @@
       "tags": [
         "aura",
         "porão"
-      ]
+      ],
+      "perk_name_es": "Instinto territorial",
+      "descricao_es": "Cada vez que un superviviente entre en el sótano, mientras estés al menos a 24 metros de distancia, verás su aura durante 4/5/6 segundos. Tiempo de recarga: 45 segundos."
     },
     {
       "perk_name": "Tanatofobia",
@@ -1022,7 +1162,9 @@
         "totem",
         "gancho",
         "anti-cura"
-      ]
+      ],
+      "perk_name_es": "Tanatofobia",
+      "descricao_es": "Por cada superviviente herido, derribado o colgado, todos los supervivientes:\n- Purifican tótems un 1/1.5/2 % más despacio.\n- Repararán un 1/1.5/2 % más despacio.\n- Sabotearán ganchos un 1/1.5/2 % más despacio.\n\nMientras haya 4 supervivientes heridos, derribados o colgados, todas las acciones anteriores funcionarán un 12 % más despacio más."
     },
     {
       "perk_name": "Tremores de Terror",
@@ -1036,7 +1178,9 @@
         "gerador",
         "bloqueio",
         "carregar"
-      ]
+      ],
+      "perk_name_es": "Temblores trepidantes",
+      "descricao_es": "Cada vez que recojas a un superviviente, todos los generadores que no se estén reparando se bloquearán durante 16 segundos. Tiempo de recarga: 40/35/30 segundos."
     },
     {
       "perk_name": "Aprimorador",
@@ -1051,7 +1195,9 @@
         "gerador",
         "notificação",
         "furtividade"
-      ]
+      ],
+      "perk_name_es": "Manitas",
+      "descricao_es": "La primera vez que cada generador tenga un 70 % de progreso:\n- Obtendrás Indetectable durante 12/14/16 segundos.\n- Recibirás una alerta."
     },
     {
       "perk_name": "Trilha do Tormento",
@@ -1065,7 +1211,9 @@
         "indetectável",
         "gerador",
         "furtividade"
-      ]
+      ],
+      "perk_name_es": "Rastro de tormento",
+      "descricao_es": "Cada vez que causes daño a un generador, hasta que deje de revertirse:\n- Obtendrás undetectable.\n- Los supervivientes verán el aura de ese generador.\n\nTiempo de recarga: 60/45/30 segundos."
     },
     {
       "perk_name": "Presença Desconcertante",
@@ -1078,7 +1226,9 @@
       "tags": [
         "teste de perícia",
         "raio de terror"
-      ]
+      ],
+      "perk_name_es": "Presencia perturbadora",
+      "descricao_es": "Los supervivientes dentro de tu radio de terror reciben un 10 % más de pruebas de habilidad básicas.\n\nLa zona superada de las pruebas de habilidad básicas es un 40/50/60 % más pequeña."
     },
     {
       "perk_name": "Implácavel",
@@ -1091,7 +1241,9 @@
       "tags": [
         "ataque",
         "tempo de recarga"
-      ]
+      ],
+      "perk_name_es": "Implacable",
+      "descricao_es": "El tiempo de recarga de ataques básicos fallidos durará un 30/35/40 % menos.\nEl tiempo de recarga de ataques básicos completados durará un 10 % menos."
     },
     {
       "perk_name": "Sussurros",
@@ -1105,7 +1257,9 @@
         "celeridade",
         "velocidade",
         "notificação"
-      ]
+      ],
+      "perk_name_es": "Murmullos",
+      "descricao_es": "Mientras estés en un radio de 28/26/24 metros de un superviviente, oirás murmullos aleatoriamente.\nMientras estés en un radio de más de 28/26/24 metros de un superviviente, obtienes un 7 % de Celeridad."
     },
     {
       "perk_name": "Táticas Zanshin",
@@ -1119,7 +1273,9 @@
         "aura",
         "barricada",
         "janela"
-      ]
+      ],
+      "perk_name_es": "Tácticas de zanshin",
+      "descricao_es": "En un radio de 32 metros, ves las auras de los palés y las ventanas.\n\nCada vez que un superviviente derribe un palé, verás su aura durante 3/4/5 segundos."
     },
     {
       "perk_name": "Feitiço: Controle da Platéia",
@@ -1135,7 +1291,9 @@
         "bloqueio",
         "feitiço",
         "totem enfeitiçado"
-      ]
+      ],
+      "perk_name_es": "Maleficio: Control de masas",
+      "descricao_es": "Un maleficio que asegura una manipulación absoluta a quienes son inferiores a ti.\n\nCuando un superviviente realiza un salto acelerado, el Ente lo bloquea. Esto se aplica hasta en 4/5/6 saltos.\n\nLos efectos del maleficio perduran mientras su tótem de maleficio correspondiente siga en pie.\n\n\"Eres igual que los demás; no sabes controlarte\". (Hak Ji-Woon)"
     },
     {
       "perk_name": "Sem Saída",
@@ -1152,7 +1310,9 @@
         "notificação",
         "ruído",
         "fim de jogo"
-      ]
+      ],
+      "perk_name_es": "Sin escapatoria",
+      "descricao_es": "No todo el mundo puede acceder a la sala vip, obviamente.\n\nTras colgar a un superviviente por primera vez, Sin escapatoria obtiene un distintivo. Cuando se pongan en marcha las puertas de salida, se activará Sin escapatoria. \n- Cuando un superviviente interactúa con el interruptor de una puerta de salida, recibes una notificación de ruido intenso. A continuación, el Ente bloquea ambos interruptores de la puerta de salida durante 12 segundos, y 6/9/12 segundos adicionales por cada distintivo que tengas.\n\n\"El sonido de tu sangre derramándose... Quiero oírlo otra vez\". (Hak Ji-Woon)"
     },
     {
       "perk_name": "Deslumbre",
@@ -1168,7 +1328,9 @@
         "raio de terror",
         "ataque",
         "carregar"
-      ]
+      ],
+      "perk_name_es": "Deslumbrado",
+      "descricao_es": "Tu carisma sin parangón deja deslumbrados a todos.\n\nMientras cargues con un superviviente, los demás supervivientes en tu radio de terror sufrirán el efecto de estado Vulnerabilidad.\nEl efecto dura 26/28/30 segundos en aquellos supervivientes que se alejen de tu radio de terror o permanezcan en él cuando cuelgues o sueltes al superviviente al que llevas.\nDeslumbrado tiene un tiempo de recarga de 60 segundos cuando ya no lleves a un superviviente.\n\nLos supervivientes con Vulnerabilidad se derribarán con ataques básicos aunque no tengan heridas.\n\n\"Disfruta del momento, la mayoría no llegan tan lejos\". (Hak Ji-Woon)"
     },
     {
       "perk_name": "Perseguidor Mortífero",
@@ -1181,7 +1343,9 @@
       "tags": [
         "aura",
         "início de jogo"
-      ]
+      ],
+      "perk_name_es": "Acecho letal",
+      "descricao_es": "Has sido creado para rastrear y aniquilar objetivos.\n\n\n- Al comienzo de la partida, podrás ver las auras de todos los supervivientes durante 7/8/9 segundos.\n- Cada vez que se muestra el aura de un superviviente durante un tiempo, su duración aumenta en 2 segundos.\n\"... sabe lo que quiere y no se detendrá hasta conseguirlo\". (Carlos Oliveira)"
     },
     {
       "perk_name": "Histeria",
@@ -1195,7 +1359,9 @@
         "alheio",
         "raio de terror",
         "furtividade"
-      ]
+      ],
+      "perk_name_es": "Histeria",
+      "descricao_es": "Sabes cómo agredir al miembro de un equipo para desatar el pánico.\n\nCuando provocas una herida a un superviviente ileso del modo que sea, todos los supervivientes heridos sufren el efecto de estado Inconsciencia durante 30/35/40 segundos.\nHisteria solo se puede activar una vez cada 20 segundos.\n\nInconsciencia impide que los supervivientes escuchen o les afecte el radio de terror del asesino.\n\n\"Perdona, me he puesto un poco nervioso. No sabía qué esperarme\". (Robert Kendo)"
     },
     {
       "perk_name": "Erupção",
@@ -1211,7 +1377,9 @@
         "reparo",
         "regressão",
         "grito"
-      ]
+      ],
+      "perk_name_es": "Erupción",
+      "descricao_es": "El parásito NE-α te proporciona la inteligencia y consciencia necesarias para poner una trampa.\n\nTras darle una patada a un generador, su aura se iluminará de color amarillo.\n\n- Cuando un superviviente entra en estado agonizante, explotarán todos los generadores afectados, perdiendo un 10 % del progreso y empezarán a revertirse.\n- Cualquier superviviente que esté reparando un generador cuando explote, gritará y revelará su aura durante 8/10/12 segundos.\nErupción tiene un tiempo de recarga de 30 segundos.\n\n\"¿Sabe utilizar armas?\" (Jill Valentine)"
     },
     {
       "perk_name": "Impasse",
@@ -1226,7 +1394,9 @@
         "gerador",
         "reparo",
         "bloqueio"
-      ]
+      ],
+      "perk_name_es": "Candado",
+      "descricao_es": "Deja que lo celebren, el progreso les durará poco.\n\nDespués de reparar un generador, el Ente bloquea el generador con mayor progreso durante 15/20/25 segundos. Puedes ver su aura blanca durante ese tiempo."
     },
     {
       "perk_name": "Feitiço: Brinquedinho",
@@ -1244,7 +1414,9 @@
         "furtividade",
         "feitiço",
         "totem enfeitiçado"
-      ]
+      ],
+      "perk_name_es": "Maleficio: Juguete",
+      "descricao_es": "En el ambiente, reina una cruel hostilidad que perturba el cuerpo y la mente de la víctima.\n\nLa primera vez que cuelgas a un superviviente, este sufre Maldición y se activa Maleficio: Títere de la fortuna en un tótem apagado. El superviviente maldito sufre el efecto de estado Inconsciencia hasta que Maleficio: Títere de la fortuna se purifica.\n\nEl aura del tótem de Maleficio: Títere de la fortuna se revela al superviviente maldito cuando esté a 24/20/16 metros de él. Durante los primeros 90 segundos, el superviviente maldito es el único que puede purificar el tótem.\n\nInconsciencia impide que los supervivientes escuchen o les afecte el radio de terror del asesino."
     },
     {
       "perk_name": "Gancho do Tormento: Presente da Dor",
@@ -1264,7 +1436,9 @@
         "rastro",
         "gancho do tormento",
         "anti-cura"
-      ]
+      ],
+      "perk_name_es": "Gancho flagelante: Obsequio doloroso",
+      "descricao_es": "La mutilación trae consigo un sufrimiento totalmente nuevo e inesperado.\n\nAl comienzo de la partida, 4 ganchos aleatorios pasarán a ser ganchos flagelantes. Puedes ver sus auras de color blanco.\n\nCuando se desengancha a un superviviente de un gancho flagelante, sufrirá los efectos de estado Hemorragia y Laceración durante 90 segundos. La primera vez que se cura al superviviente, sufre una penalización de velocidad del 10/13/16 % en acciones de curación y reparación hasta que lo vuelven a herir.\n\nHemorragia revierte el progreso de curación cuando no se está curando y aumenta el rastro de sangre que dejan los supervivientes heridos. Esto dura un tiempo determinado o hasta que se cure por completo.\nLaceración aumenta el tiempo que tarda en curarse un 25 % y dura un tiempo determinado o hasta que se cure por completo."
     },
     {
       "perk_name": "Abraço Sinistro",
@@ -1280,7 +1454,9 @@
         "gancho",
         "obsessão",
         "bloqueio"
-      ]
+      ],
+      "perk_name_es": "Acogida nefasta",
+      "descricao_es": "Tus sacrificios por el Ente no han pasado desapercibidos.\n\nCada vez que se cuelga por primera vez a un superviviente, obtienes un distintivo. Al alejarse 16 metros del gancho, todos los generadores se bloquearán durante 6/8/10 segundos.\n\nTras conseguir 4 distintivos y al alejarse 16 metros del gancho, el Ente bloquea todos los generadores durante 40 segundos. Podrás ver el aura de la obsesión durante 10 segundos.\n\nA continuación, se desactiva Acogida nefasta.\n\nEl asesino no puede obsesionarse con más de un superviviente.\n\n\"¿Acaso somos algo más que presos de nuestra propia tristeza?\" (Carmina Mora)"
     },
     {
       "perk_name": "Gancho do Tormento: Ressonância da Dor",
@@ -1298,7 +1474,9 @@
         "regressão",
         "grito",
         "gancho do tormento"
-      ]
+      ],
+      "perk_name_es": "Gancho flagelante: Dolor retumbante",
+      "descricao_es": "Un dolor inconmensurable se convierte en un caos.\n\nAl comienzo de la partida, 4 ganchos aleatorios pasarán a ser ganchos flagelantes. Puedes ver sus auras de color blanco.\n\nComienzas la partida con 4 distintivos, 1 por cada superviviente. Si hay un generador disponible cuando cuelgues a un superviviente en un gancho flagelante, pierdes 1 distintivo. El generador con más progreso explota, pierde un 10/15/20 % de progreso al instante y comenzará a revertirse. Los supervivientes que estén reparando el generador gritarán.\n\nCuando no tengas distintivos, Dolor retumbante se desactivará durante el resto de la partida.\n\n\"El dolor se derrama más allá de la carne./La oscuridad mancha el horizonte\". (Chica en la sombra, de Carmina Mora)"
     },
     {
       "perk_name": "Feitiço: Pentimento",
@@ -1316,7 +1494,9 @@
         "feitiço",
         "totem enfeitiçado",
         "anti-cura"
-      ]
+      ],
+      "perk_name_es": "Maleficio: Pentimento",
+      "descricao_es": "Ves el aura de los tótems purificados y puedes reavivar cada tótem una vez.\n\nCuando se reaviva un tótem, la curación y la reparación de los supervivientes son un 20 % más lentas, además de un 1/2/3 % más por cada tótem reavivado adicional.\n\nSi se reavivan los cinco tótems a la vez, el Ente los bloquea todos.\n\nLos supervivientes malditos con esta habilidad ven las auras de los tótems reavivados en un radio de 16 metros.\n\n\"Pese a que el pentimento es una obra de arte inherentemente oculta, hay que hablar del deseo de descubrir lo que hay detrás\". (Guía del arte y su proceso, de 1961)"
     },
     {
       "perk_name": "Gancho do Tormento: Enchente de Fúria",
@@ -1330,7 +1510,9 @@
         "aura",
         "gancho",
         "gancho do tormento"
-      ]
+      ],
+      "perk_name_es": "Gancho flagelante: Oleada de ira",
+      "descricao_es": "Estableces una conexión psíquica con el Ente y alteras las normas de la partida.\n\nAl comienzo de la partida, 4 ganchos aleatorios pasarán a ser ganchos flagelantes. Puedes ver sus auras de color blanco.\n\nCuando se desengancha a un superviviente de un gancho flagelante, los demás supervivientes revelan sus auras durante 5/6/7 segundos."
     },
     {
       "perk_name": "Chamado do Mar",
@@ -1347,7 +1529,9 @@
         "notificação",
         "regressão",
         "ruído"
-      ]
+      ],
+      "perk_name_es": "Salmuera",
+      "descricao_es": "Tus habilidades psíquicas afectan a la tecnología de forma devastadora.\n\nTras dañar un generador, la habilidad se activa durante 90 segundos.\n\nEl generador hace una regresión al 30/40/50 % de la velocidad de regresión normal y podrás ver su aura de color amarillo.\n\nCada vez que un superviviente complete una prueba de habilidad superada en un generador afectado por esta habilidad, recibirás una notificación de ruido intenso."
     },
     {
       "perk_name": "Tormenta Implacável",
@@ -1362,7 +1546,9 @@
         "reparo",
         "teste de perícia",
         "bloqueio"
-      ]
+      ],
+      "perk_name_es": "Tormenta vil",
+      "descricao_es": "Todo el mundo siente tu espantoso trauma.\n\nCuando un generador llega al 90 % de progreso, los supervivientes que estén reparando el generador deberán hacer frente a pruebas de habilidad continuas. Si fallan o dejan de repararlo, el Ente bloqueará el generador durante 16/18/20 segundos.\n\nTormenta vil solo se puede activar una vez por generador y partida."
     },
     {
       "perk_name": "Dissolução",
@@ -1376,7 +1562,9 @@
         "barricada",
         "janela",
         "raio de terror"
-      ]
+      ],
+      "perk_name_es": "Disolución",
+      "descricao_es": "Polvo eres y en polvo te convertirás. Es tan inevitable como la llegada de la noche.\n\n3 segundos después de herir a un superviviente del modo que sea, se activa Disolución durante 13/14/15 segundos. Mientras Disolución está activa, si un superviviente realiza un salto rápido sobre un palé en tu radio de terror, el Ente romperá el palé tras finalizar el salto y se desactivará Disolución.\n\n\"El Jardín es el lugar donde sentir el júbilo ideal con el que seremos imparables\". (Otto Stamper)"
     },
     {
       "perk_name": "Escuridão Revelada",
@@ -1389,7 +1577,9 @@
       "tags": [
         "aura",
         "armário"
-      ]
+      ],
+      "perk_name_es": "Oscuridad expuesta",
+      "descricao_es": "En tu presencia, los lugares que parecían seguros ahora son los más peligrosos. \n\nAl inspeccionar una taquilla, se muestran las auras de todos los supervivientes en un radio de 8 metros de taquillas durante 6/7/8 segundos.\n\nOscuridad expuesta tiene un tiempo de recarga de 30 segundos.\n\n\"No os alejéis de la luz, hijos míos. La oscuridad expondrá todos vuestros miedos\". (Otto Stamper)"
     },
     {
       "perk_name": "Toque Séptico",
@@ -1405,7 +1595,9 @@
         "cura",
         "raio de terror",
         "anti-cura"
-      ]
+      ],
+      "perk_name_es": "Toque séptico",
+      "descricao_es": "La Tierra de las Sombras todo lo devora. La curación solo retrasa lo inevitable.\n\nCuando un superviviente completa una acción de curación en tu radio de terror, el superviviente sufre Ceguera y Agotamiento.\n\nEstos efectos duran 20/25/30 segundos si se interrumpe una acción de curación del modo que sea.\n\nCeguera impide que los supervivientes vean auras.\nAgotamiento impide que los supervivientes activen habilidades de este tipo.\n\n\"Nunca admitas que tienes miedos, ni que sientes dolor o dudas, pues son las semillas con las que florece la oscuridad\". (Otto Stamper)"
     },
     {
       "perk_name": "Esperança Despedaçada",
@@ -1421,7 +1613,9 @@
         "bloqueio",
         "totem enfeitiçado",
         "totem abençoado"
-      ]
+      ],
+      "perk_name_es": "Esperanza destruida",
+      "descricao_es": "Cada vez que apagues un tótem benefactor, este se destruirá.\n\nCada vez que un tótem sea bendecido, purificado o destruido:\n- Los tótems apagados se bloquearán durante 16/18/20 segundos.\n- Los tótems de maleficio se bloquearán durante 16/18/20 segundos.\n- Verás las auras de los tótems benefactores durante 16/18/20 segundos."
     },
     {
       "perk_name": "Anatomia Superior",
@@ -1433,7 +1627,9 @@
       "classe_rpg": "Tank",
       "tags": [
         "janela"
-      ]
+      ],
+      "perk_name_es": "Anatomía superior",
+      "descricao_es": "Eres la culminación de décadas de investigación: eres más veloz, fuerte y peligroso que cualquier ser humano.\n\nCuando un superviviente salta rápidamente a 12 metros de ti, se activa esta habilidad. La próxima vez que saltes por una ventana, tu velocidad de salto aumentará un 30/35/40 %.\n\nEsta habilidad se desactiva tras saltar a través de una ventana.\n\nEsta habilidad tiene un tiempo de recarga de 20 segundos."
     },
     {
       "perk_name": "Percepção Refinada",
@@ -1446,7 +1642,9 @@
       "tags": [
         "aura",
         "carregar"
-      ]
+      ],
+      "perk_name_es": "Percepción activada",
+      "descricao_es": "Se han modificado tus genes para agudizar tus sentidos en situaciones intensas.\n\nAl llevar a un superviviente, podrás ver el aura de otros supervivientes a 16/18/20 metros de tu posición."
     },
     {
       "perk_name": "Terminus",
@@ -1463,7 +1661,9 @@
         "gancho",
         "fim de jogo",
         "anti-cura"
-      ]
+      ],
+      "perk_name_es": "Terminal",
+      "descricao_es": "Dominas la estrategia y sabes prepararte para lo que se te ponga por delante.\n\nEsta habilidad se activa cuando se activan las puertas de salida. Mientras Terminal esté activo, los supervivientes heridos, derribados y colgados sufren el efecto de estado Desesperanza hasta que se abran las puertas de salida.\n\nCuando se abran las puertas de salida, los supervivientes seguirán sufriendo Desesperanza durante 35/40/45 segundos más.\n\nDesesperanza impide que los supervivientes se curen."
     },
     {
       "perk_name": "Não Há Onde se Esconder",
@@ -1476,7 +1676,9 @@
       "tags": [
         "aura",
         "gerador"
-      ]
+      ],
+      "perk_name_es": "Sin escondite",
+      "descricao_es": "Las maquinaciones de débiles y cobardes te drenan la vida. Tu ira obliga a los supervivientes a mostrarse ante ti.\n\nCuando dañas un generador, se revela el aura de todos los supervivientes a 24 metros de tu posición durante 3/4/5 segundos.\n\n\"¡Salid del escondrijo, gallinas! ¡Tenéis que dar la cara!\". (Tarhos Kovács)"
     },
     {
       "perk_name": "Feitiço: Enfrentar a Escuridão",
@@ -1493,7 +1695,9 @@
         "raio de terror",
         "grito",
         "feitiço"
-      ]
+      ],
+      "perk_name_es": "Maleficio: Enfréntate a la oscuridad",
+      "descricao_es": "Usas a una de tus víctimas para dar ejemplo y que el resto de los aliados queden fascinados con tu poder.\n\nAl herir a un superviviente del modo que sea, se enciende un tótem apagado y activa el maleficio.\n\nCuando el maleficio esté activo, los demás supervivientes que no estén en tu radio de terror gritarán cada 35/30/25 segundos y revelarán sus posiciones y auras durante 2 segundos.\n\nCuando el superviviente entra en estado agonizante o vuelve a estar ileso, el tótem de maleficio se volverá a apagar y se desactiva esta habilidad.\n\nEsta habilidad se desactiva permanentemente cuando se purifique el tótem de maleficio.\n\n\"Pienso dar ejemplo con mis actos. Esos gusanos enclenques jamás conocerán la paz\". (Tarhos Kovács)"
     },
     {
       "perk_name": "Soberba",
@@ -1506,7 +1710,9 @@
       "tags": [
         "exposto",
         "ataque"
-      ]
+      ],
+      "perk_name_es": "Soberbia",
+      "descricao_es": "No tienes piedad, sobre todo con los insensatos que se atreven a oponer resistencia.\n\nCuando un superviviente te aturde, este sufre el efecto de estado Vulnerabilidad durante 20/25/30 segundos.\n\nSoberbia tiene un tiempo de recarga de 20 segundos.\n\nLos supervivientes con Vulnerabilidad se derribarán con ataques básicos aunque no tengan heridas.\n\n\"Hoy has cometido un grave error: enfrentarte a mí\". (Tarhos Kovács)"
     },
     {
       "perk_name": "O Jogo Começou",
@@ -1524,7 +1730,9 @@
         "obsessão",
         "ataque",
         "velocidade"
-      ]
+      ],
+      "perk_name_es": "Veda abierta",
+      "descricao_es": "Primero, escoge tu presa. Después, descuartízala.\n\nMientras persigues a tu obsesión, se activa esta habilidad.\n\nDañar los generadores y romper muros o palés te da un 10 % de Celeridad durante 8/9/10 segundos.\n\nCuando golpeas con un ataque básico al superviviente con más tiempo de persecución en total, se convierte en la obsesión.\n\nEl asesino no puede obsesionarse con más de un superviviente.\nCeleridad aumenta la velocidad de movimiento del asesino.\n\n\"Puede que este sí presente un desafío...\". (Adriana Imai)"
     },
     {
       "perk_name": "Alavancar",
@@ -1538,7 +1746,9 @@
         "cura",
         "gancho",
         "anti-cura"
-      ]
+      ],
+      "perk_name_es": "Influencia",
+      "descricao_es": "Dales una patada a tus rivales cuando estén derribados. Jamás les permitas que ganen el terreno que han perdido.\n\nCuando un superviviente realiza un desenganche, su velocidad de curación se reduce un 20/25/30 % durante 60 segundos.\n\n\"Bien. Ya podemos pasar a la matanza\". (Adriana Imai)"
     },
     {
       "perk_name": "POF!",
@@ -1553,7 +1763,9 @@
         "barricada",
         "gancho",
         "grito"
-      ]
+      ],
+      "perk_name_es": "¡PLAF!",
+      "descricao_es": "A tu presa le aterroriza lo incansable que eres.\n\nChoque comienza con 3 distintivos.\n\nAl romper un palé o un muro destruible, se consume un distintivo.\n\nLos supervivientes en un radio de 36 metros gritan, y sus auras se revelan durante 4/5/6 segundos.\n\nAl colgar a un superviviente, recupera 1 distintivo.\n\n\"Quienes se interponían en su camino sufrían su poderoso choque\". (Sonhadores Sombrios, n.º 3)"
     },
     {
       "perk_name": "Hesitação Forçada",
@@ -1566,7 +1778,9 @@
       "tags": [
         "lentidão",
         "velocidade"
-      ]
+      ],
+      "perk_name_es": "Duda impuesta",
+      "descricao_es": "Has aprendido las limitaciones emocionales de los cuerpos orgánicos y sabes sacarles provecho.\n\nCuando un superviviente entra en estado agonizante del modo que sea, los demás supervivientes en un radio de 16 metros sufren el efecto de estado Entorpecimiento durante 10 segundos, lo que reduce su velocidad de movimiento un 20 %.\n\nEsta habilidad tiene un tiempo de recarga de 40/35/30 segundos.\n\nEntorpecimiento reduce la velocidad de movimiento del superviviente.\n\n\"LA CAPACIDAD DE EMPATÍA DE LA MENTE ORGÁNICA ES EXCESIVA\". (Hux-A7-13)"
     },
     {
       "perk_name": "Limites Genéticos",
@@ -1578,7 +1792,9 @@
       "classe_rpg": "Controlador",
       "tags": [
         "exaustão"
-      ]
+      ],
+      "perk_name_es": "Limitaciones genéticas",
+      "descricao_es": "A tu alrededor, los límites de la vida humana se vuelven aparentes de inmediato.\n\nCada vez que un superviviente pierde un estado de salud, sufre el efecto de estado Agotamiento durante 6/7/8 segundos.\n\nAgotamiento impide que los supervivientes activen habilidades de este tipo.\n\n\"EL CUERPO ORGÁNICO ES ALTAMENTE LIMITADO\". (Hux-A7-13)"
     },
     {
       "perk_name": "Aprendizado de Máquina",
@@ -1594,7 +1810,9 @@
         "gerador",
         "furtividade",
         "velocidade"
-      ]
+      ],
+      "perk_name_es": "Aprendizaje de máquina",
+      "descricao_es": "Al liberarte de tus grilletes, has vuelto a nacer y quieres aniquilar a tus creadores.\n\nCuando dañas un generador, este queda alterado. Solo puede haber un generador alterado al mismo tiempo.\n\nCuando se complete el generador alterado, obtienes Indetectable y un 8 % de Celeridad durante 40/50/60 segundos.\n\nIndetectable oculta el aura, el radio de terror y la marca roja del asesino.\nCeleridad aumenta la velocidad de movimiento del asesino.\n\n\"NO TIENES NINGÚN PODER SOBRE MÍ\". (Hux-A7-13)"
     },
     {
       "perk_name": "Instinto Alienígena",
@@ -1610,7 +1828,9 @@
         "gancho",
         "raio de terror",
         "furtividade"
-      ]
+      ],
+      "perk_name_es": "Instinto alienígena",
+      "descricao_es": "Tu capacidad de sigilo es tal, que a veces es como si aparecieras de la nada.\n\nEsta habilidad se activa cuando cuelgas a un superviviente.\n\nVes el aura del superviviente más lejano durante 8 segundos y este sufre Inconsciencia durante 40/50/60 segundos.\n\nInconsciencia impide que los supervivientes escuchen o les afecte el radio de terror del asesino.\n\n\"Las luces amarillas son solo para mí\". (Dallas)"
     },
     {
       "perk_name": "Brutalidade Veloz",
@@ -1624,7 +1844,9 @@
         "celeridade",
         "ataque",
         "velocidade"
-      ]
+      ],
+      "perk_name_es": "Brutalidad veloz",
+      "descricao_es": "Te mueves con una rabia y velocidad que hiela la sangre a todos.\n\nMientras persigues a un superviviente, no puedes obtener Sed de sangre.\n\nGolpear a un superviviente con un ataque básico te da un 5 % de Celeridad durante 8/9/10 segundos.\n\nCeleridad aumenta la velocidad de movimiento del asesino.\n\n\"Hay que atrapar a esa cosa, encerrarla en la cámara de descompresión y librarse de ella\". (Dallas)"
     },
     {
       "perk_name": "Arma Suprema",
@@ -1638,7 +1860,9 @@
         "cegueira",
         "armário",
         "grito"
-      ]
+      ],
+      "perk_name_es": "Arma definitiva",
+      "descricao_es": "Cuando te ven, saben que el final está cerca.\n\nCuando abres una taquilla, todos los supervivientes en un radio de 40 metros de la taquilla gritarán, revelarán su posición y después obtendrán Ceguera durante 30 segundos.\n\nEsta habilidad tiene un tiempo de recarga de 55/50/45 segundos.\n\nCeguera impide que los supervivientes vean auras.\n\n\"No puedo mentir y decirte que tienes muchas posibilidades de sobrevivir, pero cuentas con mi apoyo\". (Ash)"
     },
     {
       "perk_name": "Feitiço: Dois Podem Jogar",
@@ -1653,7 +1877,9 @@
         "totem",
         "totem enfeitiçado",
         "feitiço"
-      ]
+      ],
+      "perk_name_es": "Maleficio: Dos pueden jugar",
+      "descricao_es": "Cada vez que dañes a un superviviente, este quedará maldito y se encenderá un tótem apagado.\n\nCada 4/3/2 segundos, otros supervivientes fuera de tu radio de terror gritarán. A continuación, verás sus auras durante 1.5 segundos.\n\nCuando se derribe o se deje ileso al superviviente maldito, el tótem de maleficio se apagará."
     },
     {
       "perk_name": "Amigos Até o Fim",
@@ -1669,7 +1895,9 @@
         "gancho",
         "obsessão",
         "grito"
-      ]
+      ],
+      "perk_name_es": "Amigos para siempre",
+      "descricao_es": "Cada vez que cuelgues a un superviviente que no sea la obsesión:\n- La obsesión sufrirá Vulnerabilidad durante 20 segundos.\n- Verás el aura de la obsesión durante 6/8/10 segundos.\n\nCada vez que cuelgues a la obsesión, otro superviviente:\n- Gritará, y a continuación recibirás una alerta.\n- Se convertirá en la obsesión."
     },
     {
       "perk_name": "Pilhas Inclusas",
@@ -1683,7 +1911,9 @@
         "celeridade",
         "gerador",
         "velocidade"
-      ]
+      ],
+      "perk_name_es": "Pilas incluidas",
+      "descricao_es": "En un radio de 16 metros de un generador completado, obtendrás un 5 % de Celeridad. Cuando salgas del alcance, esto termina 1/3/5 segundos después."
     },
     {
       "perk_name": "Liberto",
@@ -1697,7 +1927,9 @@
         "celeridade",
         "janela",
         "velocidade"
-      ]
+      ],
+      "perk_name_es": "Separación",
+      "descricao_es": "El dolor perdura en el aire; es un aroma magnético que estimula los impulsos.\n\nEsta habilidad se activa durante 26/28/30 segundos después de que un superviviente sea herido del modo que sea.\n\nTras saltar por una ventana, obtienes un 5 % de Celeridad durante 25 segundos. \n\nCeleridad aumenta la velocidad de movimiento del asesino.\n\n\"Lo he escuchado. Iba corriendo. ¡Cada vez estaba más cerca!\". (Testimonio anónimo, 9 de septiembre de 1979)"
     },
     {
       "perk_name": "Invalidação",
@@ -1714,7 +1946,9 @@
         "teste de perícia",
         "regressão",
         "bloqueio"
-      ]
+      ],
+      "perk_name_es": "Incompleto",
+      "descricao_es": "La esperanza es el engaño que mantiene con vida a sus víctimas.\n\nCuando un superviviente falla una prueba de habilidad de curación o reparación, obtiene 3 distintivos hasta un máximo de 3.\n\nCuando realizas la acción de dañar un generador, si tienes algún distintivo, los consume todos. Por cada distintivo consumido, el generador pierde un 8/9/10 % del progreso total y después se bloquea durante 8/9/10 segundos. Después, cuando el generador se desbloquea, comienza a revertirse.\n\nEsta habilidad tiene un tiempo de recarga de 60 segundos.\n\n\"El comportamiento errático de una máquina puede estar relacionado con [REDACTED]. Se necesitan más pruebas\". (Informe de la OSE, 2 de diciembre de 1943)."
     },
     {
       "perk_name": "Imprevisto",
@@ -1729,9 +1963,11 @@
         "gerador",
         "raio de terror",
         "furtividade"
-      ]
+      ],
+      "perk_name_es": "Imprevisto",
+      "descricao_es": "El terror asume muchas formas y susurra mentiras devastadoras al oído de sus víctimas.\n\nCuando realizas la acción de dañar un generador, tu radio de terror se transfiere al generador durante 22/26/30 segundos y lo fija en 32 metros.\n\nObtienes Indetectable durante ese tiempo.\n\nA continuación, esta habilidad tiene un tiempo de recarga de 30 segundos.\n\nIndetectable oculta el aura, el radio de terror y la marca roja del asesino.\n\n\"Mamá, si encuentras esto, solo quiero decirte que lo siento...\". (Entrada final del diario, 12 de julio de 1991)"
     },
-{
+    {
       "perk_name": "Arrogância Sombria",
       "character": "Perk ensinável de O Lich",
       "character_en": "Teachable perk of The Lich",
@@ -1741,7 +1977,9 @@
       "classe_rpg": "Tank",
       "tags": [
         "janela"
-      ]
+      ],
+      "perk_name_es": "Arrogancia tenebrosa",
+      "descricao_es": "Realizas saltos básicos por ventanas un 15 % más rápido.\n\nEl tiempo de recarga de ataques básicos completados dura un 13/14/15 % menos.\n\nCuando te cieguen o aturdan con un palé, o si no aciertas con un ataque básico, la duración aumentará un 15 %."
     },
     {
       "perk_name": "Toque Mórbido",
@@ -1753,7 +1991,9 @@
       "classe_rpg": "Controlador",
       "tags": [
         "exaustão"
-      ]
+      ],
+      "perk_name_es": "Toque lánguido",
+      "descricao_es": "Tu espantosa aura resulta tan agobiante que hasta las escenas aterradoras agotan a tu presa.\n\nCuando un superviviente en un radio de 36 metros de ti asusta a un cuervo, sufre el efecto de estado Agotamiento durante 6/8/10 segundos.\n\nToque lánguido tiene un tiempo de recarga de 5 segundos.\n\nAgotamiento impide que los supervivientes activen habilidades de este tipo.\n\n\"Sométete a mí. Es inevitable\". (Vecna)"
     },
     {
       "perk_name": "Sintonia Tecida",
@@ -1769,7 +2009,9 @@
         "raio de terror",
         "item",
         "furtividade"
-      ]
+      ],
+      "perk_name_es": "Sintonía con la urdimbre",
+      "descricao_es": "Posees tal sintonía con las energías mágicas que puedes sentir hasta las ondas más minúsculas alrededor de los encantamientos.\n\nCuando un objeto se agota por primera vez, caerá al suelo. Ves las auras de los objetos caídos. \n\nLos supervivientes en un radio de 12 metros de los objetos caídos revelarán sus auras. Los supervivientes afectados ven el aura del objeto.\n\nCuando un superviviente coge un objeto de superviviente, sufre el efecto de estado Inconsciencia durante 20/25/30 segundos.\n\nInconsciencia impide que los supervivientes escuchen o les afecte el radio de terror del asesino.\n\n\"¡Ninguna de esas baratijas te protegerán de mí!\". (Vecna)"
     },
     {
       "perk_name": "Domínio",
@@ -1784,7 +2026,9 @@
         "totem",
         "baú",
         "bloqueio"
-      ]
+      ],
+      "perk_name_es": "Dominación",
+      "descricao_es": "El poder que posees sobre la tierra infunde terror en los corazones de quienes se cruzan en tu camino.\n\nLa primera vez que un superviviente interactúa con cada tótem y cofre, el Ente los bloqueará durante 25 segundos.\n\nLos tótems y cofres bloqueados se te revelarán con un aura blanca.\n\n\"Resulta trágico, ¿no crees? Qué impotente debes sentirte...\". (Drácula)"
     },
     {
       "perk_name": "Feitiço: Destino Miserável",
@@ -1801,7 +2045,9 @@
         "totem enfeitiçado",
         "obsessão",
         "feitiço"
-      ]
+      ],
+      "perk_name_es": "Maleficio: Destino desdichado",
+      "descricao_es": "Ves a tu víctima desde lejos y buscas alargar su sufrimiento.\n\nDespués de que se repare un generador, un tótem apagado aleatorio se convierte en un tótem de maleficio y maldice a la obsesión.\n\nLa obsesión sufre una penalización del 27/30/33 % de velocidad de reparación. Además, verá el aura de este tótem de maleficio en un radio de 12 metros.\n\nEste efecto se mantiene hasta que se purifica el tótem de maleficio.\n\nEl asesino no puede obsesionarse con más de un superviviente.\n\n\"Cuánto sufrimiento, mortal... ¡Tus esfuerzos serán en vano!\". (Drácula)"
     },
     {
       "perk_name": "Ganância Humana",
@@ -1814,7 +2060,9 @@
       "tags": [
         "aura",
         "baú"
-      ]
+      ],
+      "perk_name_es": "Codicia humana",
+      "descricao_es": "Siempre puedes confiar en la avaricia de los vivos y aprovecharte de ella para tu beneficio.\n\nVes las auras de los cofres sin abrir, y se revelan las auras de los supervivientes durante 3/4/5 segundos en un radio de 8 metros.\n\nAdemás, obtienes la capacidad de patear cofres para cerrarlos. La habilidad tiene un tiempo de recarga de 10 segundos.\n\n\"Venid todos a mí y descubrid qué os depara el destino\".\n (Drácula)"
     },
     {
       "perk_name": "Trovão Estrondoso",
@@ -1827,7 +2075,9 @@
       "tags": [
         "ataque",
         "alcance"
-      ]
+      ],
+      "perk_name_es": "Trueno ensordecedor",
+      "descricao_es": "Los enemigos en tierra firme y alta mar saben que deben temer tu poder.\n\nTras caer desde cierta altura, tu distancia de embestida aumenta un 75 % durante 15/20/25 segundos.\n\nEsta habilidad tiene un tiempo de recarga de 5 segundos.\n\n\"Adelante, huye. Diles a tus amigos que voy a por ellos\". (Portia Maye)"
     },
     {
       "perk_name": "Sem Piedade",
@@ -1842,7 +2092,9 @@
         "cura",
         "teste de perícia",
         "anti-cura"
-      ]
+      ],
+      "perk_name_es": "Sin descanso",
+      "descricao_es": "Cada escaramuza terminaba con una ráfaga de balas de cañón constante que dejaba claro quién era superior.\n\nCuando un superviviente alcanza un 75 % de progreso de curación al curarse, se enfrentará a pruebas de habilidad continuas.\n\nSi no se realiza una de estas pruebas de habilidad o si se interrumpe la curación, el superviviente sufre el efecto de estado Desesperanza durante 20/25/30 segundos.\n\nDesesperanza impide que los supervivientes se curen.\n\n\"¡Disparad otra andanada! ¡No os detengáis hasta que el mar se los lleve!\". \n(Portia Maye)"
     },
     {
       "perk_name": "Gancho do Tormento: Bússola Danificada",
@@ -1857,7 +2109,9 @@
         "gerador",
         "gancho",
         "gancho do tormento"
-      ]
+      ],
+      "perk_name_es": "Gancho flagelante: Brújula serrada",
+      "descricao_es": "A veces, la brújula apunta hacia el norte. Otras veces, señala hacia un lugar distinto.\n\nAl comienzo de la partida, hasta 4 ganchos aleatorios pasarán a ser ganchos flagelantes. Puedes ver sus auras de color blanco.\n\nCuando se desengancha a un superviviente, se convierte en un gancho flagelante.\n\nCuando cuelgas a un superviviente en un gancho flagelante, se revela el aura en amarillo del generador con más progreso durante 6/8/10 segundos.\n\n\"¡Echad el ancla! Trazaré una nueva ruta\". (Portia Maye)"
     },
     {
       "perk_name": "Ligados para Sempre",
@@ -1871,7 +2125,9 @@
         "gancho",
         "carregar",
         "tempo de recarga"
-      ]
+      ],
+      "perk_name_es": "Unidos eternamente",
+      "descricao_es": "Cuanto mayor sea el forcejeo, más difícil será la escapatoria. \n\nCuando un superviviente acaba herido, obtienes 1 distintivo, hasta un total de 6/7/8.\n\nPor cada distintivo, recoges, sueltas y cuelgas a supervivientes un 4 % más rápido.\n\n\"Has intentado devorarme, así que no podrás quejarte si te como, ¿verdad?\". (Ken Kaneki)"
     },
     {
       "perk_name": "Feitiço: Nada Além da Miséria",
@@ -1888,7 +2144,9 @@
         "ataque",
         "velocidade",
         "feitiço"
-      ]
+      ],
+      "perk_name_es": "Maleficio: Solo hay miseria",
+      "descricao_es": "Te han empujado a las profundidades más recónditas del dolor, y ahora vas a hacer que otros sufran como tú. \n\nTras dañar a supervivientes 4 veces con ataques básicos, un tótem apagado se convierte en un tótem de maleficio que maldice a todos los supervivientes.\n\nCuando dañes a un superviviente con un ataque básico, este obtiene un 5 % de Entorpecimiento durante 10/12.5/15 segundos.\n\nLos efectos duran hasta que se purifique el tótem de maleficio.\n\nEntorpecimiento reduce la velocidad de movimiento del superviviente.\n\n\"Toda la culpa de este mundo se debe a la incapacidad de la persona involucrada\". (Ken Kaneki)"
     },
     {
       "perk_name": "Ninguém está Livre",
@@ -1905,7 +2163,9 @@
         "janela",
         "bloqueio",
         "fim de jogo"
-      ]
+      ],
+      "perk_name_es": "Nadie es libre",
+      "descricao_es": "Sabes mejor que nadie que la luz al final del túnel no es más que un espejismo.\n\nCuando cuelgas a un superviviente por primera vez, obtienes 1 distintivo, con un máximo de 4.\n\nCuando se completen todos los generadores, por cada distintivo, todas las ventanas y palés en vertical quedan bloqueados durante 12/14/16 segundos.\n\n\"No estoy equivocado. ¡Este mundo de mierda es el que se equivoca!\".\n (Ken Kaneki)"
     },
     {
       "perk_name": "Fobia de Fantasma",
@@ -1919,7 +2179,9 @@
         "aura",
         "raio de terror",
         "grito"
-      ]
+      ],
+      "perk_name_es": "Miedo fantasmal",
+      "descricao_es": "Se te conoce por asustar a los invitados incautos.\n\nCuando un superviviente dentro de tu radio de terror te mira, grita y ves su aura durante 2 segundos.\n\nEsta habilidad tiene un tiempo de recarga de 80/70/60 segundos.\n\n\"Excelente. Adoro tus gritos\". (Springtrap)"
     },
     {
       "perk_name": "Descontrolado",
@@ -1933,7 +2195,9 @@
         "portão",
         "regressão",
         "fim de jogo"
-      ]
+      ],
+      "perk_name_es": "Avería",
+      "descricao_es": "Los interruptores de las puertas de salida con al menos un 80 % de progreso se revierten a un 80/90/100 % de velocidad.\n\nMientras se estén revirtiendo, los supervivientes verán parpadear las luces de las puertas de salida de forma aleatoria."
     },
     {
       "perk_name": "Precisa-se de Ajuda",
@@ -1947,9 +2211,11 @@
         "gerador",
         "ataque",
         "tempo de recarga"
-      ]
+      ],
+      "perk_name_es": "Empleo disponible",
+      "descricao_es": "Por mucho que lo intenten, sabes cómo aventajar a tus invitados.\n\nAl dañar un generador, este queda alterado. Solo se puede haber un generador alterado al mismo tiempo.\n\nCuando se completa el generador alterado, tu tiempo de recarga de ataques básicos acertados se vuelve un 25 % más rápido durante 70/80/90 segundos.\n\n\"Crees que tienes el control, pero te equivocas\". (Springtrap)"
     },
-{
+    {
       "perk_name": "Voraz",
       "character": "Perk ensinável de A Krasue",
       "character_en": "Teachable perk of The Krasue",
@@ -1961,7 +2227,9 @@
         "exposto",
         "gancho",
         "grito"
-      ]
+      ],
+      "perk_name_es": "Voraz",
+      "descricao_es": "La primera vez que cuelgas a cada superviviente, obtendrás 1 distintivo. Por cada distintivo:\n- Obtienes un 4 % de Celeridad mientras lleves a un superviviente.\n- Los supervivientes se colgarán un 4 % más rápido.\n\nCuando tengas 4 distintivos, todos los supervivientes:\n- Gritarán.\n- Sufrirán Vulnerabilidad durante 60/65/70 segundos."
     },
     {
       "perk_name": "Olhar Divagante",
@@ -1974,7 +2242,9 @@
       "tags": [
         "aura",
         "perseguição"
-      ]
+      ],
+      "perk_name_es": "Mirada errante",
+      "descricao_es": "La presa ensangrentada te rodea y anhela llamar tu atención.\n\nCuando empiezas a perseguir a un superviviente, se revelan las auras de los demás supervivientes heridos en un radio de 20 metros durante 5 segundos.\n\nEsta habilidad tiene un tiempo de recarga de 40/35/30 segundos.\n\n\"Una gota no sacia / cuando hace falta un río\".\n(\"La grandeza de Samuel\", de Elliot Campbell)"
     },
     {
       "perk_name": "Feitiço: Abertura da Ruína",
@@ -1994,7 +2264,9 @@
         "raio de terror",
         "furtividade",
         "feitiço"
-      ]
+      ],
+      "perk_name_es": "Maleficio: Obertura del mal",
+      "descricao_es": "Un maleficio que se aprovecha de la paranoia de los demás.\n\nGenera un tótem de maleficio que maldice el generador más lejano y revela su aura en amarillo.\n\nCuando un superviviente repara el generador maldito durante 5 segundos, obtienes Indetectable y tu radio de terror se aplica al generador durante 20/25/30 segundos.\n\nCuando se repare el generador maldito, se maldecirá el siguiente generador que esté más lejos.\n\nIndetectable oculta el aura, el radio de terror y la marca roja del asesino.\n\n\"Las ruinas de la salvación advierten / De que la muerte está en todas partes\". (\"Colina neblinosa\", de Giovanni Serrata)"
     },
     {
       "perk_name": "Atrasar o Relógio",
@@ -2008,7 +2280,9 @@
         "gerador",
         "gancho",
         "regressão"
-      ]
+      ],
+      "perk_name_es": "Retrasa el reloj",
+      "descricao_es": "Por mucho que se resistan, el tiempo avanza inexorablemente, y tu plan maestro está cada vez más cerca de hacerse realidad.\n\nTras colgar a un superviviente, durante 40/50/60 segundos, pulsa el botón de la habilidad 1 para hacer que un generador objetivo que puedas ver en un radio de 20 metros explote, pierda un 10 % de progreso y empiece a revertirse.\n\n\"No te pasará nada... ¡Nada que no te merezcas!\". (Henry Creel)"
     },
     {
       "perk_name": "Projeto Secreto",
@@ -2024,7 +2298,9 @@
         "totem",
         "bloqueio",
         "furtividade"
-      ]
+      ],
+      "perk_name_es": "Proyecto secreto",
+      "descricao_es": "Criado para ser un arma, escapaste usando las mismas habilidades que tus captores te habían hecho perfeccionar.\n\nCuando se bendice o purifica un tótem, bloquea un generador desbloqueado aleatorio durante 20/25/30 segundos.\n\nCuando se bloquean 1 o más generadores, obtienes Indetectable durante 30 segundos.\n\nIndetectable oculta el aura, el radio de terror y la marca roja del asesino.\n\n\"Eres presa de este lugar, igual que yo\". (Henry Creel)"
     },
     {
       "perk_name": "Feitiço: Mente Coletiva",
@@ -2044,7 +2320,9 @@
         "regressão",
         "fim de jogo",
         "feitiço"
-      ]
+      ],
+      "perk_name_es": "Maleficio: Mente colmena",
+      "descricao_es": "Descubres tu conexión con algo oscuro y desconocido... y lo recibes con los brazos abiertos.\n\nLa primera vez que cuelgas a un superviviente, un tótem apagado se convierte en un tótem de maleficio.\n\nLos generadores se resaltan, y la intensidad de las auras del generador revela su progreso de reparación.\n\nCuando queda 1 generador, los generadores restantes explotan, pierden un 6/8/10 % del progreso, empiezan a revertirse y el tótem de maleficio se apaga.\n\n\"Tú... nos dejaste entrar. Ahora, dejarás que nos quedemos\". (Henry Creel)"
     },
     {
       "perk_name": "Sombra Silenciosa",
@@ -2060,7 +2338,9 @@
         "gancho",
         "furtividade",
         "fim de jogo"
-      ]
+      ],
+      "perk_name_es": "Sombra silenciosa",
+      "descricao_es": "Cuando cuelgas a un superviviente, obtienes Indetectable durante 11/12/13 segundos.\n\nCuando se completen todos los generadores, obtendrás Indetectable."
     },
     {
       "perk_name": "Fúria",
@@ -2074,7 +2354,9 @@
         "celeridade",
         "barricada",
         "velocidade"
-      ]
+      ],
+      "perk_name_es": "Desbocamiento",
+      "descricao_es": "Cada vez que rompes un palé o un muro destruible de forma básica, obtienes 1 distintivo, hasta un máximo de 13.\n\nCada vez que te ciegan o aturden con un palé, durante los siguientes 13 segundos obtienes un 1 % de Celeridad por cada distintivo. Tiempo de recarga: 30/25/20."
     },
     {
       "perk_name": "Feitiço: Morrendo de Medo",
@@ -2093,7 +2375,9 @@
         "grito",
         "feitiço",
         "totem enfeitiçado"
-      ]
+      ],
+      "perk_name_es": "Maleficio: Susto de muerte",
+      "descricao_es": "Después de colgar a 3 supervivientes distintos, se enciende un tótem apagado.\n\nMientras estés persiguiendo a un superviviente, cada vez que rompas un palé de forma básica, los supervivientes en un radio de 13 metros:\n- Gritarán.\n- Sufrirán un 11/12/13 % de Entorpecimiento durante 3 segundos."
     },
     {
       "perk_name": "Devastação",
@@ -2106,7 +2390,9 @@
       "tags": [
         "gerador",
         "regressão"
-      ]
+      ],
+      "perk_name_es": "Aniquilación",
+      "descricao_es": "Cada vez que dañas un generador, por cada carga que este tenga, se revierte un 2 % más rápido. Tiempo de recarga: 55/50/45 segundo(s)."
     },
     {
       "perk_name": "Testemunha Celestial",
@@ -2119,7 +2405,9 @@
       "tags": [
         "aura",
         "obsessão"
-      ]
+      ],
+      "perk_name_es": "Testigo celestial",
+      "descricao_es": "Cada 30 segundo(s), si la obsesión está al menos a 40 metro(s) de ti, verás su aura durante 2/2.5/3 segundo(s). De lo contrario, el superviviente que esté más lejos se convertirá en la Obsesión."
     },
     {
       "perk_name": "Feitiço: Sob Seu Controle",
@@ -2134,61 +2422,69 @@
         "notificação",
         "feitiço",
         "totem enfeitiçado"
-      ]
+      ],
+      "perk_name_es": "Maleficio: A tu merced",
+      "descricao_es": "La primera vez que un superviviente obtiene un estado de gancho, se enciende un tótem apagado.\n\nCada vez que un superviviente que esté corriendo obtenga Celeridad en un radio de 32 metro(s) de ti, recibirás una alerta.\n\nLos supervivientes que estén corriendo no pueden obtener más de un 25/20/15 % de Celeridad a la vez."
     },
     {
-        "perk_name": "Motivo de Chacota",
-        "character": "Perk ensinável de O Terrifier",
-        "character_en": "Teachable perk of The Terrifier",
-        "perk_name_en": "Laughingstock",
-        "descricao": "Sobreviventes dentro de 12m de um Gerador completado:\n- Ganham Exaustão.\n- Ganham Alheio.\n\nQuando eles saem deste raio, o efeito permanece por 3/4/5s.\n\nVocê vê a aura de Geradores completados.",
-        "descricao_en": "Survivors within 12 metres of a completed Generator suffer from:\n- Exhausted\n- and Oblivious\nStatus Effects\n\nThese effects linger for 3/4/5 seconds after leaving the range.\n\nYou also see auras of completed Generators.",
-        "classe_rpg": "Batedor",
-        "ptb": false,
-        "character_ptb": false,
-        "tags": [
-          "aura",
-          "gerador",
-          "exaustao",
-          "alheio",
-          "ptb"
-        ]
-      },
-      {
-        "perk_name": "Série de Assassinatos",
-        "character": "Perk ensinável de O Terrifier",
-        "character_en": "Teachable perk of The Terrifier",
-        "perk_name_en": "Kill Spree",
-        "descricao": "Quando todos os Sobreviventes restantes possuírem 2 Estados de Gancho e todos os Geradores estiverem completados, você pode Matar Sobreviventes.\n\nEnquanto mata um Sobrevivente, as Alavancas de Portão de Saída são bloqueadas. Este efeito se encerra 6/8/10s após terminar de Matar um Sobrevivente.",
-        "descricao_en": "When all Survivors have reached the second Hook Stage and all Generators have been completed, you can kill Survivors.\n\nWhile killing a Survivor, Exit Gate Switches are blocked by The Entity and for 6/8/10 seconds after.",
-        "classe_rpg": "Assassino",
-        "ptb": false,
-        "character_ptb": false,
-        "tags": [
-          "gancho",
-          "gerador",
-          "portao",
-          "fim de jogo",
-          "ptb"
-        ]
-      },
-      {
-        "perk_name": "Gracinhas",
-        "character": "Perk ensinável de O Terrifier",
-        "character_en": "Teachable perk of The Terrifier",
-        "perk_name_en": "Funny Business",
-        "descricao": "Sempre que você danifica um Gerador, você ganha 10% de Celeridade por 10s e um dos seguintes efeitos acontecem aleatoriamente:\n- Você mantém os 10% de Celeridade por mais 5s.\n- Você é atordoado por 2s.\n- O Gerador afetado é bloqueado por 30s.\n- Confete! Mas nada acontece.\n\nO mesmo efeito não pode acontecer duas vezes seguidas.\n\nTempo de Recarga: 60/50/40s.",
-        "descricao_en": "Damaging a Generator grants +10% Haste Status Effect for 10 seconds and triggers one random effect:\n- Retain the Haste effect for 5 seconds longer.\n- Get stunned for 2 seconds.\n- Block the Generator for 30 seconds.\n- The Generator spews out confetti! But nothing actually happens.\n\nThe same effect cannot happen twice in a row.\n\nThis perk then goes on a 60/50/40 seconds cool-down.",
-        "classe_rpg": "Controlador",
-        "ptb": false,
-        "character_ptb": false,
-        "tags": [
-          "gerador",
-          "regressao",
-          "celeridade",
-          "tempo de recarga",
-          "ptb"
-        ]
-      }   
+      "perk_name": "Motivo de Chacota",
+      "character": "Perk ensinável de O Terrifier",
+      "character_en": "Teachable perk of The Terrifier",
+      "perk_name_en": "Laughingstock",
+      "descricao": "Sobreviventes dentro de 12m de um Gerador completado:\n- Ganham Exaustão.\n- Ganham Alheio.\n\nQuando eles saem deste raio, o efeito permanece por 3/4/5s.\n\nVocê vê a aura de Geradores completados.",
+      "descricao_en": "Survivors within 12 metres of a completed Generator suffer from:\n- Exhausted\n- and Oblivious\nStatus Effects\n\nThese effects linger for 3/4/5 seconds after leaving the range.\n\nYou also see auras of completed Generators.",
+      "classe_rpg": "Batedor",
+      "ptb": false,
+      "character_ptb": false,
+      "tags": [
+        "aura",
+        "gerador",
+        "exaustao",
+        "alheio",
+        "ptb"
+      ],
+      "perk_name_es": "Hazmerreír",
+      "descricao_es": "Los supervivientes que estén en un radio de 12 metros de un generador completado:\n- Sufren Agotamiento.\n- Sufren Inconsciencia.\n\nCuando salgan de este radio, el efecto terminará después de 3/4/5 segundos.\n\nVes las auras de los generadores completados."
+    },
+    {
+      "perk_name": "Série de Assassinatos",
+      "character": "Perk ensinável de O Terrifier",
+      "character_en": "Teachable perk of The Terrifier",
+      "perk_name_en": "Kill Spree",
+      "descricao": "Quando todos os Sobreviventes restantes possuírem 2 Estados de Gancho e todos os Geradores estiverem completados, você pode Matar Sobreviventes.\n\nEnquanto mata um Sobrevivente, as Alavancas de Portão de Saída são bloqueadas. Este efeito se encerra 6/8/10s após terminar de Matar um Sobrevivente.",
+      "descricao_en": "When all Survivors have reached the second Hook Stage and all Generators have been completed, you can kill Survivors.\n\nWhile killing a Survivor, Exit Gate Switches are blocked by The Entity and for 6/8/10 seconds after.",
+      "classe_rpg": "Assassino",
+      "ptb": false,
+      "character_ptb": false,
+      "tags": [
+        "gancho",
+        "gerador",
+        "portao",
+        "fim de jogo",
+        "ptb"
+      ],
+      "perk_name_es": "Oleada de asesinatos",
+      "descricao_es": "Cuando todos los supervivientes que sigan en pie tengan 2 estados de gancho y todos los generadores estén completados, podrás matar a los supervivientes.\n\nMientras mates a un superviviente, se bloquearán los dos interruptores de puerta de salida. Cuando termines de matar a un superviviente, esto terminará después de 6/8/10 segundos."
+    },
+    {
+      "perk_name": "Gracinhas",
+      "character": "Perk ensinável de O Terrifier",
+      "character_en": "Teachable perk of The Terrifier",
+      "perk_name_en": "Funny Business",
+      "descricao": "Sempre que você danifica um Gerador, você ganha 10% de Celeridade por 10s e um dos seguintes efeitos acontecem aleatoriamente:\n- Você mantém os 10% de Celeridade por mais 5s.\n- Você é atordoado por 2s.\n- O Gerador afetado é bloqueado por 30s.\n- Confete! Mas nada acontece.\n\nO mesmo efeito não pode acontecer duas vezes seguidas.\n\nTempo de Recarga: 60/50/40s.",
+      "descricao_en": "Damaging a Generator grants +10% Haste Status Effect for 10 seconds and triggers one random effect:\n- Retain the Haste effect for 5 seconds longer.\n- Get stunned for 2 seconds.\n- Block the Generator for 30 seconds.\n- The Generator spews out confetti! But nothing actually happens.\n\nThe same effect cannot happen twice in a row.\n\nThis perk then goes on a 60/50/40 seconds cool-down.",
+      "classe_rpg": "Controlador",
+      "ptb": false,
+      "character_ptb": false,
+      "tags": [
+        "gerador",
+        "regressao",
+        "celeridade",
+        "tempo de recarga",
+        "ptb"
+      ],
+      "perk_name_es": "Triquiñuela",
+      "descricao_es": "Cada vez que dañes un generador, obtienes un 10 % de Celeridad durante 10 segundos y se produce al azar uno de los siguientes efectos:\n- Conservas tu 10 % de Celeridad durante 5 segundos más.\n- Sufres aturdimiento durante 2 segundos.\n- El generador afectado queda bloqueado durante 30 segundos.\n- ¡Confeti! Pero no pasa nada.\n\nTiempo de recarga: 60/50/40 segundos.\n\nEl mismo efecto no puede ocurrir dos veces seguidas."
+    }
   ]
 }
