@@ -14,44 +14,52 @@
             {
                 k: 'Healer', pt: 'Healer', en: 'Healer', icon: 'fa-kit-medical',
                 descPt: 'Cura, recuperação, velocidade de cura e bênçãos de cura.',
-                descEn: 'Healing, recovery, healing speed, and healing boons.'
+                descEn: 'Healing, recovery, healing speed, and healing boons.',
+                descEs: "Curación, recuperación, velocidad de curación y dones de curación."
             },
             {
                 k: 'Tank', pt: 'Tank', en: 'Tank', icon: 'fa-shield-halved',
                 descPt: 'Sobrevivência, resistência, fuga de gancho e todos os perks ofensivos contra o killer (atordoar, cegar, lentidão, armadilhas, bloquear, sabotar).',
-                descEn: 'Survivability, endurance, hook escapes, and all offensive perks against the killer (stun, blind, hinder, traps, bodyblock, sabotage).'
+                descEn: 'Survivability, endurance, hook escapes, and all offensive perks against the killer (stun, blind, hinder, traps, bodyblock, sabotage).',
+                descEs: "Supervivencia, resistencia, escapes de ganchos y habilidades ofensivas contra el asesino, como aturdir, cegar, entorpecer, atrapar, bloquear y sabotear."
             },
             {
                 k: 'Suporte', pt: 'Suporte', en: 'Support', icon: 'fa-handshake-angle',
                 descPt: 'Auras e visão, furtividade, mobilidade, itens e baús, buffs de equipe e utilidades.',
-                descEn: 'Auras and vision, stealth, mobility, items and chests, team buffs, and utility.'
+                descEn: 'Auras and vision, stealth, mobility, items and chests, team buffs, and utility.',
+                descEs: "Auras y visión, sigilo, movilidad, objetos, cofres y ayudas al equipo."
             },
             {
                 k: 'Objetivo', pt: 'Objetivo', en: 'Objective', icon: 'fa-bolt',
                 descPt: 'Geradores, testes de perícia, totens, portões e fim de jogo ligado ao objetivo.',
-                descEn: 'Generators, skill checks, totems, exit gates, and objective-focused endgame.'
+                descEn: 'Generators, skill checks, totems, exit gates, and objective-focused endgame.',
+                descEs: "Generadores, pruebas de habilidad, tótems, puertas y objetivos de final de partida."
             }
         ],
         killer: [
             {
                 k: 'Assassino', pt: 'Assassino', en: 'Assassin', icon: 'fa-skull',
                 descPt: 'Dano e burst: Exposto, mori, ataques e ganchos mais rápidos.',
-                descEn: 'Damage and burst: Exposed, mori, attacks, and faster hooks.'
+                descEn: 'Damage and burst: Exposed, mori, attacks, and faster hooks.',
+                descEs: "Daño rápido, Vulnerabilidad, moris, ataques y enganches más rápidos."
             },
             {
                 k: 'Controlador', pt: 'Controlador', en: 'Controller', icon: 'fa-hat-wizard',
                 descPt: 'Regressão e bloqueio de geradores, feitiços, anti-cura e debuffs (Exaustão, Cegueira, Quebrado).',
-                descEn: 'Generator regression and blocking, hexes, anti-healing, and debuffs (Exhausted, Blindness, Broken).'
+                descEn: 'Generator regression and blocking, hexes, anti-healing, and debuffs (Exhausted, Blindness, Broken).',
+                descEs: "Regresión y bloqueo de generadores, maleficios y penalizaciones a la curación, como Agotamiento, Ceguera y Desesperanza."
             },
             {
                 k: 'Batedor', pt: 'Batedor', en: 'Scout', icon: 'fa-eye',
                 descPt: 'Auras, alertas e furtividade (Indetectável, Alheio, Raio de Terror).',
-                descEn: 'Auras, alerts, and stealth (Undetectable, Oblivious, Terror Radius).'
+                descEn: 'Auras, alerts, and stealth (Undetectable, Oblivious, Terror Radius).',
+                descEs: "Auras, alertas y sigilo: Indetectable, Inconsciencia y radio de terror."
             },
             {
                 k: 'Tank', pt: 'Tank', en: 'Tank', icon: 'fa-shield-halved',
                 descPt: 'Celeridade, imunidade a atordoamento, cegueira e barricadas, e velocidade em perseguição.',
-                descEn: 'Haste, stun/blind/pallet resistance, and chase speed.'
+                descEn: 'Haste, stun/blind/pallet resistance, and chase speed.',
+                descEs: "Celeridad, resistencia a aturdimientos, cegueras y palés, y velocidad de persecución."
             }
         ]
     };
@@ -68,8 +76,8 @@
     let crSpinning = false;
     let crLocks = { char: false, perks: [false, false, false, false], item: false };
 
-    const t = (pt, en) => (currentLang === 'pt' ? pt : en);
-    const slotLabel = s => (currentLang === 'pt' ? s.pt : s.en);
+    const t = _L;
+    const slotLabel = s => t(s.pt, s.en, ({ Healer: 'Sanador', Tank: 'Tanque', Suporte: 'Apoyo', Objetivo: 'Objetivo', Assassino: 'Asesino', Controlador: 'Controlador', Batedor: 'Explorador' })[s.k]);
     const classOf = (p, role) => {
         const v = norm(p.classe || '');
         const s = SLOTS[role].find(x => norm(x.k) === v);
@@ -87,33 +95,33 @@
 
     // ---------- Textos ----------
     const LABELS = {
-        crNav: ['Roleta de Classes', 'Class Roulette'],
-        crLblChar: ['Randomizar Personagem', 'Randomize Character'],
-        crLblItems: ['Item / Poder + Addons', 'Item / Power + Add-ons'],
-        crLblSound: ['Efeito Sonoro de Roleta', 'Roulette Sound Effect'],
-        crLblSpin: ['GIRAR ROLETA DE CLASSES', 'SPIN CLASS ROULETTE'],
-        crLblHint: ['Sempre 1 perk de cada classe:', 'Always 1 perk from each class:'],
-        crLblResult: ['Resultado por Classes', 'Class Loadout Result'],
-        crBtnSave: ['Salvar Build', 'Save Build'],
-        crBtnImg: ['Imagem', 'Image'],
-        crBtnLink: ['Compartilhar Link', 'Share Link'],
-        crLblPerks: ['Vantagens (1 por classe)', 'Perks (1 per class)'],
-        crLblItemTitle: ['Item / Poder', 'Item / Power'],
-        crTip: ['Os filtros do Acervo de Conteúdo também valem aqui.', 'Content Pool filters also apply here.'],
-        crHistTitle: ['Histórico de Sorteios', 'Roll History'],
-        crHistClear: ['Limpar histórico', 'Clear history'],
-        crObsTitle: ['Overlay para OBS (Modo Streamer)', 'OBS Overlay (Streamer Mode)'],
-        crObsHint: ['Adicione cada link como "Fonte de Navegador" no OBS. Cada vez que a página carrega (ou você atualiza a fonte), sai uma build por classes nova. Clicar na página ou apertar R também sorteia de novo.', 'Add each link as a "Browser Source" in OBS. Every time the page loads (or you refresh the source) a new class build is rolled. Clicking the page or pressing R also rerolls.'],
-        crObsLblSurv: ['Link Survivor', 'Survivor link'],
-        crObsLblKill: ['Link Killer', 'Killer link'],
-        crObsOptSpin: ['Animação de roleta', 'Roulette animation'],
-        crObsOptNames: ['Mostrar nomes', 'Show names'],
-        crObsLblScale: ['Tamanho', 'Size'],
-        crObsLblLayout: ['Layout', 'Layout'],
-        crObsLblAuto: ['Sortear sozinho a cada (s, 0 = não)', 'Auto-roll every (s, 0 = off)']       
+        crNav: ['Roleta de Classes', 'Class Roulette', "Ruleta de clases"],
+        crLblChar: ['Randomizar Personagem', 'Randomize Character', "Sortear personaje"],
+        crLblItems: ['Item / Poder + Addons', 'Item / Power + Add-ons', "Objeto / Poder y accesorios"],
+        crLblSound: ['Efeito Sonoro de Roleta', 'Roulette Sound Effect', "Sonido de la ruleta"],
+        crLblSpin: ['GIRAR ROLETA DE CLASSES', 'SPIN CLASS ROULETTE', "GIRAR RULETA DE CLASES"],
+        crLblHint: ['Sempre 1 perk de cada classe:', 'Always 1 perk from each class:', "Siempre una habilidad de cada clase:"],
+        crLblResult: ['Resultado por Classes', 'Class Loadout Result', "Resultado por clases"],
+        crBtnSave: ['Salvar Build', 'Save Build', "Guardar configuración"],
+        crBtnImg: ['Imagem', 'Image', "Imagen"],
+        crBtnLink: ['Compartilhar Link', 'Share Link', "Compartir enlace"],
+        crLblPerks: ['Vantagens (1 por classe)', 'Perks (1 per class)', "Habilidades (una por clase)"],
+        crLblItemTitle: ['Item / Poder', 'Item / Power', "Objeto / Poder"],
+        crTip: ['Os filtros do Acervo de Conteúdo também valem aqui.', 'Content Pool filters also apply here.', "Aquí también se aplican los filtros de contenido."],
+        crHistTitle: ['Histórico de Sorteios', 'Roll History', "Historial de sorteos"],
+        crHistClear: ['Limpar histórico', 'Clear history', "Limpiar historial"],
+        crObsTitle: ['Overlay para OBS (Modo Streamer)', 'OBS Overlay (Streamer Mode)', "Overlay de OBS (modo streamer)"],
+        crObsHint: ['Adicione cada link como "Fonte de Navegador" no OBS. Cada vez que a página carrega (ou você atualiza a fonte), sai uma build por classes nova. Clicar na página ou apertar R também sorteia de novo.', 'Add each link as a "Browser Source" in OBS. Every time the page loads (or you refresh the source) a new class build is rolled. Clicking the page or pressing R also rerolls.', "Añade cada enlace como fuente de navegador en OBS. Cada vez que se carga la página se sortea una configuración por clases. También puedes hacer clic o pulsar R."],
+        crObsLblSurv: ['Link Survivor', 'Survivor link', "Enlace de superviviente"],
+        crObsLblKill: ['Link Killer', 'Killer link', "Enlace de asesino"],
+        crObsOptSpin: ['Animação de roleta', 'Roulette animation', "Animación de la ruleta"],
+        crObsOptNames: ['Mostrar nomes', 'Show names', "Mostrar nombres"],
+        crObsLblScale: ['Tamanho', 'Size', "Tamaño"],
+        crObsLblLayout: ['Layout', 'Layout', "Diseño"],
+        crObsLblAuto: ['Sortear sozinho a cada (s, 0 = não)', 'Auto-roll every (s, 0 = off)', "Sorteo automático cada (s, 0 = desactivado)"]       
     };
     function applyLabels() {
-        Object.keys(LABELS).forEach(id => { const el = $(id); if (el) el.textContent = t(LABELS[id][0], LABELS[id][1]); });
+        Object.keys(LABELS).forEach(id => { const el = $(id); if (el) el.textContent = t(...LABELS[id]); });
     }
 
 // ---------- HTML da aba (alinhado ao novo Design System) ----------
@@ -230,7 +238,7 @@
                         </div>
                         <div class="flex items-start gap-4">
                             <div class="flex flex-col items-center w-24 text-center gap-1.5">
-                                <div id="crAddon1" class="w-16 h-16 rounded-lg bg-neutral-900 border border-neutral-800 flex items-center justify-center text-neutral-400 p-1.5" title="Add-on 1">
+                                <div id="crAddon1" data-addon-tooltip class="w-16 h-16 rounded-lg bg-neutral-900 border border-neutral-800 flex items-center justify-center text-neutral-400 p-1.5" title="Add-on 1">
                                     <img id="crAddonImg1" src="" class="w-full h-full object-contain hidden">
                                     <i class="fa-solid fa-puzzle-piece text-lg"></i>
                                 </div>
@@ -238,7 +246,7 @@
                                 <button type="button" id="crRerollAddon1" class="bd-reroll bd-reroll-sm" title="Rerrolar só este add-on" aria-label="Rerrolar só este add-on"><i class="fa-solid fa-dice"></i></button>
                             </div>
                             <div class="flex flex-col items-center w-24 text-center gap-1.5">
-                                <div id="crAddon2" class="w-16 h-16 rounded-lg bg-neutral-900 border border-neutral-800 flex items-center justify-center text-neutral-400 p-1.5" title="Add-on 2">
+                                <div id="crAddon2" data-addon-tooltip class="w-16 h-16 rounded-lg bg-neutral-900 border border-neutral-800 flex items-center justify-center text-neutral-400 p-1.5" title="Add-on 2">
                                     <img id="crAddonImg2" src="" class="w-full h-full object-contain hidden">
                                     <i class="fa-solid fa-puzzle-piece text-lg"></i>
                                 </div>
@@ -366,13 +374,15 @@
 
         // item / poder + addons
         $('crItemBox').classList.toggle('spinning-reel', !!(spinning && parts && parts.items));
-        $('crItemName').textContent = res ? nm(item) : t('Nenhum', 'None');
+        $('crItemName').textContent = res ? nm(item) : t('Nenhum', 'None', "Ninguno");
         setImg($('crItemImg'), res ? entryImgs(item) : [], item.icon || 'fa-toolbox', 'text-4xl text-dbd-cyan');
         [1, 2].forEach(n => {
-            const a = (item.addons || [])[n - 1];
+            const a = addonDetailsFor((item.addons || [])[n - 1], res?.character);
             const box = $('crAddon' + n), nameEl = $('crAddonName' + n);
-            nameEl.textContent = a ? nm(a) : 'Add-on ' + n;
-            box.title = a ? nm(a) : 'Add-on ' + n;
+            box.addonDetails = a;
+            box.tabIndex = a && descriptionFor(a) ? 0 : -1;
+            nameEl.textContent = a ? nm(a) : t('Complemento', 'Add-on', 'Accesorio') + ' ' + n;
+            box.title = a && descriptionFor(a) ? '' : a ? nm(a) : t('Complemento', 'Add-on', 'Accesorio') + ' ' + n;
             setImg($('crAddonImg' + n), a ? entryImgs(a) : [], 'fa-puzzle-piece', 'text-xl text-neutral-400');
         });
 
@@ -405,26 +415,26 @@
             const b = $(id);
             if (!b) return;
             b.disabled = !!disabled;
-            const tx = disabled ? t('Destrave para rerrolar', 'Unlock to reroll') : label;
+            const tx = disabled ? t('Destrave para rerrolar', 'Unlock to reroll', "Desbloquea para volver a sortear") : label;
             b.title = tx;
             b.setAttribute('aria-label', tx);
         };
         const killer = crRole === 'killer';
         set('crRerollChar', crLocks.char, killer
-            ? t('Rerrolar só o personagem (o poder muda junto)', 'Reroll only the character (the power changes too)')
-            : t('Rerrolar só o personagem', 'Reroll only the character'));
-        [0, 1, 2, 3].forEach(i => set('crRerollPerk' + i, crLocks.perks[i], t('Rerrolar só este perk', 'Reroll only this perk')));
+            ? t('Rerrolar só o personagem (o poder muda junto)', 'Reroll only the character (the power changes too)', "Volver a sortear solo el personaje (también cambia el poder)")
+            : t('Rerrolar só o personagem', 'Reroll only the character', "Volver a sortear solo el personaje"));
+        [0, 1, 2, 3].forEach(i => set('crRerollPerk' + i, crLocks.perks[i], t('Rerrolar só este perk', 'Reroll only this perk', "Volver a sortear solo esta habilidad")));
         set('crRerollItem', crLocks.item, killer
-            ? t('Rerrolar os add-ons do poder', 'Reroll the power add-ons')
-            : t('Rerrolar só o item (e add-ons)', 'Reroll only the item (and add-ons)'));
-        [1, 2].forEach(n => set('crRerollAddon' + n, crLocks.item, t('Rerrolar só este add-on', 'Reroll only this add-on')));
+            ? t('Rerrolar os add-ons do poder', 'Reroll the power add-ons', "Volver a sortear los accesorios del poder")
+            : t('Rerrolar só o item (e add-ons)', 'Reroll only the item (and add-ons)', "Volver a sortear solo el objeto y sus accesorios"));
+        [1, 2].forEach(n => set('crRerollAddon' + n, crLocks.item, t('Rerrolar só este add-on', 'Reroll only this add-on', "Volver a sortear solo este accesorio")));
     }
 
     function crRerollOne(kind, idx) {
         if (crSpinning) return;
         const cur = crResult;
         if (!cur || cur.role !== crRole) {
-            showToast(t('Gire a roleta antes de rerrolar!', 'Spin the roulette before rerolling!'), 'error');
+            showToast(t('Gire a roleta antes de rerrolar!', 'Spin the roulette before rerolling!', "¡Gira la ruleta antes de volver a sortear!"), 'error');
             return;
         }
         const role = crRole;
@@ -432,7 +442,7 @@
             || (kind === 'perk' && crLocks.perks[idx])
             || ((kind === 'item' || kind === 'addon') && crLocks.item);
         if (locked) {
-            showToast(t('Esse slot está travado. Destrave para rerrolar.', 'This slot is locked. Unlock it to reroll.'), 'error');
+            showToast(t('Esse slot está travado. Destrave para rerrolar.', 'This slot is locked. Unlock it to reroll.', "Esta casilla está bloqueada. Desbloquéala para volver a sortear."), 'error');
             return;
         }
 
@@ -442,7 +452,7 @@
         if (kind === 'char') {
             const pool = chars(role).filter(c => !cur.character || c.id !== cur.character.id);
             if (!pool.length) {
-                showToast(t('Não há outro personagem ativo no acervo.', 'No other active character in the pool.'), 'error');
+                showToast(t('Não há outro personagem ativo no acervo.', 'No other active character in the pool.', "No hay otro personaje activo."), 'error');
                 return;
             }
             parts.char = true;
@@ -459,7 +469,7 @@
             const mine = cur.perks[idx] && cur.perks[idx].id;
             const pool = pools(role)[idx].filter(p => p.id !== mine);
             if (!pool.length) {
-                showToast(t(`Não há outro perk ativo da classe ${slotLabel(SLOTS[role][idx])}.`, `No other active ${slotLabel(SLOTS[role][idx])} perk.`), 'error');
+                showToast(t(`Não há outro perk ativo da classe ${slotLabel(SLOTS[role][idx])}.`, `No other active ${slotLabel(SLOTS[role][idx])} perk.`, `No hay otra habilidad activa de ${slotLabel(SLOTS[role][idx])}.`), 'error');
                 return;
             }
             parts.perks[idx] = true;
@@ -487,7 +497,7 @@
                 addCrHistory(crResult);
                 announceBuild(crResult);
                 beep(880);
-                showToast(t('Rerrolado!', 'Rerolled!'), 'success');
+                showToast(t('Rerrolado!', 'Rerolled!', "¡Nuevo sorteo listo!"), 'success');
             },
             beep,
             () => crRole === role
@@ -495,7 +505,7 @@
     }
     function toggleLock(kind, idx) {
         if (!crResult || crResult.role !== crRole) {
-            showToast(t('Gire a roleta antes de travar!', 'Spin the roulette before locking!'), 'error');
+            showToast(t('Gire a roleta antes de travar!', 'Spin the roulette before locking!', "¡Gira la ruleta antes de bloquear!"), 'error');
             return;
         }
         if (kind === 'char') crLocks.char = !crLocks.char;
@@ -552,30 +562,30 @@
         const rollItemFlag = (chkItems && !crLocks.item) || (role === 'killer' && rollChar);
 
         if (!rollChar && !rollSlots.some(Boolean) && !rollItemFlag) {
-            showToast(t('Tudo está travado!', 'Everything is locked!'), 'error');
+            showToast(t('Tudo está travado!', 'Everything is locked!', "¡Todo está bloqueado!"), 'error');
             return;
         }
 
         // perks sem classe no JSON?
         if (!perksByRole(role).some(p => classOf(p, role))) {
-            showToast(t('Os JSON de perks ainda não têm o campo "classe_rpg".', 'The perk JSON files have no "classe_rpg" field yet.'), 'error');
+            showToast(t('Os JSON de perks ainda não têm o campo "classe_rpg".', 'The perk JSON files have no "classe_rpg" field yet.', "Aún falta el campo «classe_rpg» en los archivos JSON de habilidades."), 'error');
             return;
         }
         const pl = pools(role);
         const empty = slots.findIndex((s, i) => rollSlots[i] && !pl[i].length);
         if (empty >= 0) {
-            showToast(t(`Nenhum perk ativo da classe ${slotLabel(slots[empty])} no acervo!`, `No active ${slotLabel(slots[empty])} perk in the pool!`), 'error');
+            showToast(t(`Nenhum perk ativo da classe ${slotLabel(slots[empty])} no acervo!`, `No active ${slotLabel(slots[empty])} perk in the pool!`, `¡No hay habilidades activas de ${slotLabel(slots[empty])}!`), 'error');
             return;
         }
 
         const cl = chars(role);
         let fixedChar = null;
         if (rollChar) {
-            if (!cl.length) { showToast(t('Selecione ao menos 1 personagem ativo no acervo!', 'Enable at least 1 character in the pool!'), 'error'); return; }
+            if (!cl.length) { showToast(t('Selecione ao menos 1 personagem ativo no acervo!', 'Enable at least 1 character in the pool!', "¡Activa al menos un personaje!"), 'error'); return; }
         } else {
             fixedChar = prev ? prev.character : null;
             if (!fixedChar) {
-                if (!cl.length) { showToast(t('Selecione ao menos 1 personagem ativo no acervo!', 'Enable at least 1 character in the pool!'), 'error'); return; }
+                if (!cl.length) { showToast(t('Selecione ao menos 1 personagem ativo no acervo!', 'Enable at least 1 character in the pool!', "¡Activa al menos un personaje!"), 'error'); return; }
                 fixedChar = pick(cl);
             }
         }
@@ -612,27 +622,27 @@
                 announceBuild(crResult);
                 beep(880);               
                 beep(880);
-                showToast(t('Novo Loadout por classes gerado!', 'New class loadout generated!'), 'success');
+                showToast(t('Novo Loadout por classes gerado!', 'New class loadout generated!', "¡Configuración por clases sorteada!"), 'success');
             }
         })();
     }
 
     // ---------- Botões do resultado ----------
     function saveBuild() {
-        if (!crResult) { showToast(t('Gire a roleta primeiro!', 'Spin the roulette first!'), 'error'); return; }
+        if (!crResult) { showToast(t('Gire a roleta primeiro!', 'Spin the roulette first!', "¡Gira la ruleta primero!"), 'error'); return; }
         savedBuilds.unshift({ id: Date.now(), ...crResult });
         persistSavedBuilds();
         renderSavedBuilds();
-        showToast(t('Build salva com sucesso!', 'Build saved!'), 'success');
+        showToast(t('Build salva com sucesso!', 'Build saved!', "¡Configuración guardada!"), 'success');
     }
     async function shareImage() {
-        if (!crResult) { showToast(t('Gire a roleta antes de gerar a imagem!', 'Spin the roulette first!'), 'error'); return; }
+        if (!crResult) { showToast(t('Gire a roleta antes de gerar a imagem!', 'Spin the roulette first!', "¡Gira la ruleta primero!"), 'error'); return; }
         const backup = currentRollResult;
         currentRollResult = crResult;       // shareBuildImage lê currentRollResult
         try { await shareBuildImage(); } finally { currentRollResult = backup; }
     }
     function shareLink() {
-        if (!crResult) { showToast(t('Gire a roleta antes de compartilhar!', 'Spin the roulette before sharing!'), 'error'); return; }
+        if (!crResult) { showToast(t('Gire a roleta antes de compartilhar!', 'Spin the roulette before sharing!', "¡Gira la ruleta antes de compartir!"), 'error'); return; }
         if (typeof window.copyBuildLink === 'function') window.copyBuildLink(crResult);
     }
 
@@ -652,14 +662,14 @@
 
             const pt = currentLang === 'pt';
             const roleLabel = role === 'survivor' ? 'Survivor' : 'Killer';
-            const desc = pt ? slot.descPt : slot.descEn;
+            const desc = t(slot.descPt, slot.descEn, slot.descEs);
 
             tip.style.setProperty('--cc', COLORS[slot.k] || '#888');
             tip.innerHTML = `
                 <div class="perk-tip-head">
                     <div class="perk-tip-name"><i class="fa-solid ${slot.icon}"></i> ${esc(slotLabel(slot))}</div>
                     <div class="perk-tip-sub">
-                        <span>${pt ? 'Classe RPG' : 'RPG Class'}</span>
+                        <span>${_L('Classe RPG', 'RPG Class', "Clase de rol")}</span>
                         <span>${roleLabel}</span>
                     </div>
                 </div>
@@ -726,7 +736,7 @@
         if (!box) return;
         $('crHistoryCount').textContent = crHistory.length;
         if (!crHistory.length) {
-            box.innerHTML = `<div class="bd-hint">${t('Nenhum sorteio ainda. Gire a roleta!', 'No rolls yet. Spin the roulette!')}</div>`;
+            box.innerHTML = `<div class="bd-hint">${t('Nenhum sorteio ainda. Gire a roleta!', 'No rolls yet. Spin the roulette!', "No hay sorteos. ¡Gira la ruleta!")}</div>`;
             return;
         }
         box.innerHTML = crHistory.map((h, i) => {
@@ -736,7 +746,7 @@
                 </div>`).join('');
             const it = h.item || EMPTY_ITEM;
             return `
-            <button type="button" class="bd-hist" data-cr-hist="${i}" title="${t('Voltar para esta build', 'Restore this build')}">
+            <button type="button" class="bd-hist" data-cr-hist="${i}" title="${t('Voltar para esta build', 'Restore this build', "Restaurar esta configuración")}">
                 <span class="bd-badge ${h.role === 'survivor' ? 'surv' : 'kill'}">${h.role === 'survivor' ? 'SURV' : 'KILL'}</span>
                 <div class="char-card w-11 shrink-0${ptbCls(h.character)} flex items-center justify-center text-dbd-cyan text-lg">
                     ${imgTag(entryImgs(h.character), 'w-full h-full object-contain', h.character.icon || 'fa-user', 'text-lg')}
@@ -755,12 +765,13 @@
         crHistory = [];
         try { localStorage.removeItem(CR_HIST_KEY); } catch (e) {}
         renderCrHistory();
-        showToast(t('Histórico limpo!', 'History cleared!'), 'info');
+        showToast(t('Histórico limpo!', 'History cleared!', "¡Historial borrado!"), 'info');
     }
 
     // ---------- Links do Overlay para OBS ----------
     function crObsUrl(role) {
         const q = new URLSearchParams();
+        q.set('lang', currentLang);
         q.set('role', role);
         q.set('mode', 'classes');
         if (!$('crObsSpin').checked) q.set('spin', '0');
@@ -794,7 +805,7 @@
             document.execCommand('copy');
             ta.remove();
         }
-        showToast(t('Link do overlay copiado!', 'Overlay link copied!'), 'success');
+        showToast(t('Link do overlay copiado!', 'Overlay link copied!', "¡Enlace del overlay copiado!"), 'success');
     }   
 
     // ---------- Montagem ----------
@@ -864,6 +875,8 @@
         window.setLanguage = function (l) {
             origLang(l);
             applyLabels();
+            updateCrObsLinks();
+            renderCrHistory();
             render(crResult);
             renderLegend();
         };

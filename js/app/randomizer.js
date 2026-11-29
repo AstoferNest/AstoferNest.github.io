@@ -51,7 +51,7 @@ const IMG_REMOTE = 'https://astofernest.github.io/css/img/';
 const GENERAL_NAME = 'perk ensinável geral';
 let initialData = { survivors: [], killers: [], survivorPerks: [], killerPerks: [] };
 let itemsData = { surv: {}, kill: {} };
-const EMPTY_ITEM = { namePt: 'Nenhum', nameEn: 'None', addons: [], icon: 'fa-toolbox' };
+const EMPTY_ITEM = { namePt: 'Nenhum', nameEn: 'None', nameEs: 'Ninguno', addons: [], icon: 'fa-toolbox' };
 const ITEM_TYPE_ICON = { 'Chaves': 'fa-key', 'Lanternas': 'fa-lightbulb', 'Mapas': 'fa-map', 'Kit Médico': 'fa-kit-medical', 'Caixa de Ferramenta': 'fa-toolbox', 'Frasco de Névoa': 'fa-flask' };
 
 // ====== PTB ======
@@ -139,7 +139,7 @@ function buildCharacters(perks, role) {
         return hit ? cleanCharEn(hit.character_en) : n;
     };
     return Object.keys(own).sort((a, b) => a.localeCompare(b)).map(n => ({
-        id: fmt(n), namePt: n, nameEn: enName(n),
+        id: fmt(n), namePt: n, nameEn: enName(n), nameEs: own[n].find(p => p.character_es)?.character_es || n,
         rel: 'personagens/' + charPhotoSlug(n) + '.png',
         icon: role === 'survivor' ? 'fa-user' : 'fa-skull',
         // PTB se algum perk marcar character_ptb, ou se TODOS os perks dele forem PTB
@@ -161,6 +161,7 @@ function buildPerks(perks, role) {
             nameEn: p.perk_name_en || p.perk_name,
             charName: c,
             charNameEn: cleanCharEn(p.character_en) || c,
+            charNameEs: p.character_es || c,
             desc: p.descricao || '',
             descEn: p.descricao_en || '',
             nameEs: p.perk_name_es,
@@ -204,14 +205,16 @@ async function loadFeatured() {
     }
 }
 
+const ITEM_TYPE_ES = { Chaves: 'Llaves', Lanternas: 'Linternas', Mapas: 'Mapas', 'Kit Médico': 'Botiquines', 'Caixa de Ferramenta': 'Cajas de herramientas', 'Frasco de Névoa': 'Viales de niebla' };
 const ITEM_TYPE_EN = {
     'Chaves': 'Keys', 'Lanternas': 'Flashlights', 'Mapas': 'Maps',
     'Kit Médico': 'Med-Kits', 'Caixa de Ferramenta': 'Toolboxes', 'Frasco de Névoa': 'Fog Vials'
 };
-const itemLabel = it => currentLang === 'pt' ? it.nome : (it.nome_en || it.nome);
+const itemLabel = it => _L(it.nome, it.nome_en || it.nome, it.nome_es || it.nome_en || it.nome);
 const addonPairs = it => (it.complementos || []).map((pt, i) => ({
     pt,
     en: it.complementos_en?.[i] || pt,
+    es: it.complementos_es?.[i],
     translations: it.complementos_traducoes?.[i]?.traducoes
 }));
 
@@ -219,12 +222,18 @@ function addonEntry(pair, prefix) {
     const texts = pair.translations;
     return {
         namePt: pair.pt, localizedNamePt: texts?.['pt-BR']?.nome, nameEn: texts?.en?.nome || pair.en,
-        nameEs: texts?.es?.nome,
+        nameEs: texts?.es?.nome || pair.es,
         desc: texts?.['pt-BR']?.descricao,
         descEn: texts?.en?.descricao,
         descEs: texts?.es?.descricao,
         rel: prefix + fmt(pair.pt) + '.png'
     };
+}
+
+function addonDetailsFor(addon, character) {
+    if (!addon || addon.descEs || !character) return addon;
+    const pair = addonPairs(getKillerPower(character) || {}).find(a => norm(a.pt) === norm(addon.namePt));
+    return pair ? { ...addon, ...addonEntry(pair, ''), rel: addon.rel } : addon;
 }
 
 // Sobrevivente: item aleatório + 2 addons. Killer: poder do personagem sorteado + 2 addons dele.
@@ -235,7 +244,7 @@ function rollItem(role, character) {
         const tipo = pick(tipos);
         const item = pick(itemsData.surv[tipo]);
         return {
-            namePt: item.nome,
+            namePt: item.nome, nameEs: item.nome_es,
             nameEn: item.nome_en || item.nome,
             rel: 'itens/surv/' + fmt(item.nome) + '.png',
             icon: ITEM_TYPE_ICON[tipo] || 'fa-toolbox',
@@ -246,7 +255,7 @@ function rollItem(role, character) {
     if (!entry || !entry[0]) return null;
     const poder = entry[0];
     return {
-        namePt: poder.nome,
+        namePt: poder.nome, nameEs: poder.nome_es,
         nameEn: poder.nome_en || poder.nome,
         rel: 'itens/kill/poderes/' + fmt(poder.nome) + '.png',
         icon: 'fa-skull',
@@ -706,6 +715,7 @@ function setLanguage(lang) {
     renderSquad(isSquadSpinning);
     renderSquadHistory();
     if (currentRollResult) renderResultDisplay(currentRollResult);
+    updateObsLinks();
     renderThumbLayerList();
     syncThumbControlsToSelected();
     if (typeof window.refreshThumbAssetsLang === 'function') window.refreshThumbAssetsLang();
@@ -764,17 +774,69 @@ const TH_I18N_EN = {
     'Remover camada': 'Remove layer',
     'Digite o texto...': 'Type the text...'
 };
+const TH_I18N_ES = {
+    "Exemplo Estilo Card": "Ejemplo de tarjeta",
+    "Puxar Build Atual": "Usar configuración actual",
+    "Salvar Projeto (.json)": "Guardar proyecto (.json)",
+    "Abrir Projeto": "Abrir proyecto",
+    "BAIXAR PNG": "DESCARGAR PNG",
+    "Clique e arraste qualquer elemento no canvas": "Haz clic y arrastra cualquier elemento del lienzo",
+    "Adicionar à Thumbnail": "Añadir a la miniatura",
+    "+ Texto": "+ Texto",
+    "+ Imagem Própria": "+ Imagen propia",
+    "Arraste imagens aqui ou clique": "Arrastra imágenes aquí o haz clic",
+    "PNG, JPG, WEBP · adiciona direto no canvas": "PNG, JPG, WEBP · se añade directamente al lienzo",
+    "Biblioteca de Assets": "Biblioteca de recursos",
+    "Perks · Personagens · Itens · Addons · Efeitos · Modelos": "Habilidades · Personajes · Objetos · Accesorios · Efectos · Modelos",
+    "Camadas (": "Capas (",
+    "Limpar tudo": "Borrar todo",
+    "Nenhuma camada": "Sin capa",
+    "Tamanho (": "Tamaño (",
+    "Rotação (": "Rotación (",
+    "Espelhar Imagem": "Voltear imagen",
+    "Recorte (Crop)": "Recorte",
+    "Resetar": "Restablecer",
+    "Topo (": "Superior (",
+    "Baixo (": "Inferior (",
+    "Esquerda (": "Izquierda (",
+    "Direita (": "Derecha (",
+    "Camadas do Perk": "Capas de la habilidad",
+    "Fundo roxo": "Fondo morado",
+    "Imagem da frente": "Imagen frontal",
+    "Tamanho da frente (": "Tamaño frontal (",
+    "Opacidade (": "Opacidad (",
+    "Fonte (Google Fonts)": "Fuente (Google Fonts)",
+    "Barlow Condensed (Padrão)": "Barlow Condensed (predeterminada)",
+    "Anton (Impacto / Capa)": "Anton (impacto / portada)",
+    "Bebas Neue (Condensada Alta)": "Bebas Neue (alta y condensada)",
+    "Oswald (Forte / Clean)": "Oswald (fuerte / limpia)",
+    "Montserrat (Moderna / Grossa)": "Montserrat (moderna / gruesa)",
+    "Fonte (": "Fuente (",
+    "Cor": "Color",
+    "Borda do texto": "Contorno del texto",
+    "Com borda": "Con contorno",
+    "Espessura (": "Grosor (",
+    "Cor da borda": "Color del contorno",
+    "Visível": "Visible",
+    "Trocar imagem": "Cambiar imagen",
+    "Desfazer (Ctrl+Z)": "Deshacer (Ctrl+Z)",
+    "Refazer (Ctrl+Y)": "Rehacer (Ctrl+Y)",
+    "Enviar para trás": "Enviar atrás",
+    "Trazer para frente": "Traer al frente",
+    "Remover camada": "Eliminar capa",
+    "Digite o texto...": "Escribe el texto..."
+};
 const TH_LAYER_LABEL_EN = { 'Fundo': 'Background', 'Texto': 'Text', 'Imagem': 'Image' };
 const thLayerLabel = l => {
     const lb = (l && (l.label || l.type)) || '';
-    return currentLang === 'en' && TH_LAYER_LABEL_EN[lb] ? TH_LAYER_LABEL_EN[lb] : lb;
+    return _L(lb, TH_LAYER_LABEL_EN[lb] || lb, ({ Fundo: 'Fondo', Texto: 'Texto', Imagem: 'Imagen' })[lb] || lb);
 };
 const thTextOrig = new WeakMap();
 
 function applyThumbI18n() {
     const root = document.getElementById('tabThumb');
     if (!root) return;
-    const en = currentLang === 'en';
+    const translate = pt => _L(pt, TH_I18N_EN[pt], TH_I18N_ES[pt]);
 
     // textos
     const tw = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
@@ -788,7 +850,7 @@ function applyThumbI18n() {
             thTextOrig.set(n, orig);
         }
         const k = orig.trim();
-        const val = en ? TH_I18N_EN[k] : k;
+        const val = translate(k);
         const lead = orig.match(/^\s*/)[0], trail = orig.match(/\s*$/)[0];
         n.nodeValue = lead + val + trail;
     }
@@ -804,7 +866,7 @@ function applyThumbI18n() {
                 el.dataset[store] = v;
             }
             const pt = el.dataset[store];
-            el.setAttribute(attr, en ? TH_I18N_EN[pt] : pt);
+            el.setAttribute(attr, translate(pt));
         });
     });
 }
@@ -821,6 +883,19 @@ function updateLanguageUI() {
         const active = currentLang === lang;
         button.className = 'px-2.5 py-1 rounded font-bold ' + (active ? 'bg-dbd-red text-white' : 'text-neutral-400 hover:text-white');
         button.setAttribute('aria-pressed', String(active));
+    }
+    const placeholders = {
+        inputSearch: ['Buscar...', 'Search...', 'Buscar...'],
+        pgSearch: ['Buscar perk...', 'Search perks...', 'Buscar habilidad...'],
+        featuredSearch: ['Nome, perk, fonte...', 'Name, perk, source...', 'Nombre, habilidad, fuente...'],
+        bldPerk0: ['Digite para buscar...', 'Type to search...', 'Escribe para buscar...'],
+        bldPerk1: ['Digite para buscar...', 'Type to search...', 'Escribe para buscar...'],
+        bldPerk2: ['Digite para buscar...', 'Type to search...', 'Escribe para buscar...'],
+        bldPerk3: ['Digite para buscar...', 'Type to search...', 'Escribe para buscar...']
+    };
+    for (const [id, labels] of Object.entries(placeholders)) {
+        const field = $(id);
+        if (field) field.placeholder = _L(...labels);
     }
     applyThumbI18n();
 }
@@ -877,7 +952,7 @@ function renderPerkGallery() {
     $('pgCount').textContent = list.length;
 
     if (!list.length) {
-        grid.innerHTML = `<div class="bd-hint">${currentLang === 'pt' ? 'Nenhum perk encontrado.' : 'No perks found.'}</div>`;
+        grid.innerHTML = `<div class="bd-hint">${_L('Nenhum perk encontrado.', 'No perks found.', "No se encontraron habilidades.")}</div>`;
         return;
     }
     grid.innerHTML = list.map(p => `
@@ -937,14 +1012,14 @@ function resetResultDisplay() {
         diamond.removeAttribute('data-perk');
     });
 
-    $('displayItemName').innerText = currentLang === 'pt' ? 'Nenhum' : 'None';
+    $('displayItemName').innerText = _L('Nenhum', 'None', "Ninguno");
     setImg($('displayItemImg'), [], 'fa-toolbox', 'text-3xl');
 
     [1, 2].forEach(n => {
-        $(`displayAddonName${n}`).innerText = `Add-on ${n}`;
+        $(`displayAddonName${n}`).innerText = `${_L('Complemento', 'Add-on', 'Accesorio')} ${n}`;
         $(`displayAddon${n}`).addonDetails = null;
         $(`displayAddon${n}`).tabIndex = -1;
-        $(`displayAddon${n}`).title = `Add-on ${n}`;
+        $(`displayAddon${n}`).title = `${_L('Complemento', 'Add-on', 'Accesorio')} ${n}`;
         setImg($(`displayAddonImg${n}`), [], 'fa-puzzle-piece', 'text-lg');
     });
 }
@@ -1010,7 +1085,7 @@ function getPoolEntries() {
     const general = new Set(getGeneralPerks().map(p => p.id));
     const list = getActiveCharacters().map(c => ({ char: c, perks: perks.filter(p => p.ownerId === c.id && !general.has(p.id)) }));
     const gen = getGeneralPerks();
-    if (gen.length) list.push({ char: { id: 'geral', namePt: 'Perks Gerais', nameEn: 'General Perks', icon: 'fa-globe', general: true }, perks: gen });
+    if (gen.length) list.push({ char: { id: 'geral', namePt: 'Perks Gerais', nameEn: 'General Perks', nameEs: 'Habilidades generales', icon: 'fa-globe', general: true }, perks: gen });
     return list;
 }
 
@@ -1024,7 +1099,7 @@ function renderPool() {
     document.getElementById('charCountTag').innerText = `${activeCharCount} / ${chars.length}`;
     const activePerkCount = perksAll.filter(p => !excludedPerks.has(p.id)).length;
     const pct = perksAll.length ? Math.round(activePerkCount / perksAll.length * 100) : 0;
-    document.getElementById('txtPoolStatus').innerText = currentLang === 'pt' ? `${pct}% dos Perks Ativos (${activePerkCount})` : `${pct}% of Perks Active (${activePerkCount})`;
+    document.getElementById('txtPoolStatus').innerText = _L(`${pct}% dos Perks Ativos (${activePerkCount})`, `${pct}% of Perks Active (${activePerkCount})`, `${pct} % de habilidades activas (${activePerkCount})`);
 
     getPoolEntries().forEach(({ char, perks: charPerks }) => {
         const isCharExcluded = char.general ? charPerks.every(p => excludedPerks.has(p.id)) : excludedCharacters.has(char.id);
@@ -1240,7 +1315,7 @@ function spinRoulette() {
     const pool = availablePerks.filter(p => !keptIds.has(p.id));
     if (pool.length < rollIdx.length + fillIdx.length) {
         showToast(activeTags.size
-            ? (currentLang === 'pt' ? 'Poucos perks com essas tags. Remova alguma tag ou ative mais perks no acervo.' : 'Not enough perks with these tags. Remove a tag or enable more perks in the pool.')
+            ? (_L('Poucos perks com essas tags. Remova alguma tag ou ative mais perks no acervo.', 'Not enough perks with these tags. Remove a tag or enable more perks in the pool.', "Hay pocas habilidades con esas etiquetas. Quita alguna etiqueta o activa más habilidades."))
             : "Selecione mais perks ativos no acervo!", "error");
         return;
     }
@@ -1339,7 +1414,7 @@ function spinRoulette() {
 }
 
 function renderResultDisplay(result, isSpinningAnim = false, parts = { char: true, perks: true, items: true }) {
-    const charName = currentLang === 'pt' ? result.character.namePt : result.character.nameEn;
+    const charName = nm(result.character);
     document.getElementById('displayCharName').innerText = charName;
     document.getElementById('displayCharRole').innerText = result.role.toUpperCase();
 
@@ -1396,20 +1471,18 @@ function renderResultDisplay(result, isSpinningAnim = false, parts = { char: tru
     document.getElementById('displayItemIcon').classList.toggle('hidden', itemCands.length > 0);
 
     [1, 2].forEach(n => {
-        const storedAddon = (item.addons || [])[n - 1];
-        const pair = storedAddon && result.character && addonPairs(getKillerPower(result.character) || {}).find(a => norm(a.pt) === norm(storedAddon.namePt));
-        const addon = pair ? { ...storedAddon, ...addonEntry(pair, ''), rel: storedAddon.rel } : storedAddon;
+        const addon = addonDetailsFor((item.addons || [])[n - 1], result.character);
         const box = document.getElementById(`displayAddon${n}`);
         const img = document.getElementById(`displayAddonImg${n}`);
         const nameEl = document.getElementById(`displayAddonName${n}`);
-        if (nameEl) nameEl.innerText = addon ? (nm(addon)) : `Add-on ${n}`;
+        if (nameEl) nameEl.innerText = addon ? (nm(addon)) : `${_L('Complemento', 'Add-on', 'Accesorio')} ${n}`;
         box.addonDetails = addon;
         box.tabIndex = addon && descriptionFor(addon) ? 0 : -1;
         if (addon) {
             box.title = descriptionFor(addon) ? '' : nm(addon);
             setImg(img, entryImgs(addon), 'fa-puzzle-piece', 'text-xl text-neutral-400');
         } else {
-            box.title = `Add-on ${n}`;
+            box.title = `${_L('Complemento', 'Add-on', 'Accesorio')} ${n}`;
             setImg(img, [], 'fa-puzzle-piece', 'text-xl text-neutral-400');
         }
     });
@@ -1444,7 +1517,7 @@ function renderSavedBuilds() {
     }
 
     savedBuilds.forEach(build => {
-        const charName = currentLang === 'pt' ? build.character.namePt : build.character.nameEn;
+        const charName = nm(build.character);
         const buildItem = build.item || EMPTY_ITEM;
         const itemName = nm(buildItem);
 
@@ -1712,7 +1785,7 @@ function makeItemObj(role, character, itemName, addonNames) {
         if (!hit) return { ...EMPTY_ITEM };
         const { tipo, found } = hit;
         return {
-            namePt: found.nome,
+            namePt: found.nome, nameEs: found.nome_es,
             nameEn: found.nome_en || found.nome,
             rel: 'itens/surv/' + fmt(found.nome) + '.png',
             icon: ITEM_TYPE_ICON[tipo] || 'fa-toolbox',
@@ -1722,7 +1795,7 @@ function makeItemObj(role, character, itemName, addonNames) {
     const poder = getKillerPower(character);
     if (!poder) return { ...EMPTY_ITEM };
     return {
-        namePt: poder.nome,
+        namePt: poder.nome, nameEs: poder.nome_es,
         nameEn: poder.nome_en || poder.nome,
         rel: 'itens/kill/poderes/' + fmt(poder.nome) + '.png',
         icon: 'fa-skull',
@@ -1775,7 +1848,7 @@ function populateBuilder() {
     const prevAddons = [$('bldAddon1').value, $('bldAddon2').value];
 
     // personagens
-    $('bldChar').innerHTML = `<option value="">${currentLang === 'pt' ? '— Selecione o personagem —' : '— Select character —'}</option>` +
+    $('bldChar').innerHTML = `<option value="">${_L('— Selecione o personagem —', '— Select character —', "— Selecciona un personaje —")}</option>` +
         charsByRole(builderRole).map(c => `<option value="${esc(c.id)}">${esc(nm(c))}</option>`).join('');
     if (prevChar && charsByRole(builderRole).some(c => c.id === prevChar)) $('bldChar').value = prevChar;
 
@@ -1784,9 +1857,9 @@ function populateBuilder() {
     prevPerks.forEach((p, i) => { if (p) $('bldPerk' + i).value = nm(p); });
 
     // itens (somente survivor)
-const noneLbl = currentLang === 'pt' ? '— Nenhum —' : '— None —';
+const noneLbl = _L('— Nenhum —', '— None —', "— Ninguno —");
     $('bldItem').innerHTML = `<option value="">${noneLbl}</option>` + Object.keys(itemsData.surv).map(tipo => {
-        const grp = currentLang === 'pt' ? tipo : (ITEM_TYPE_EN[tipo] || tipo);
+        const grp = _L(tipo, ITEM_TYPE_EN[tipo] || tipo, ITEM_TYPE_ES[tipo] || tipo);
         return `<optgroup label="${esc(grp)}">${itemsData.surv[tipo].map(it =>
             `<option value="${esc(it.nome)}">${esc(itemLabel(it))}</option>`
         ).join('')}</optgroup>`;
@@ -1812,7 +1885,7 @@ function currentAddonChoices() {
 
 function refreshAddonOptions(keep) {
     const { power, list } = currentAddonChoices();
-    const noneLbl = currentLang === 'pt' ? '— Nenhum —' : '— None —';
+    const noneLbl = _L('— Nenhum —', '— None —', "— Ninguno —");
     const keepVals = keep || [$('bldAddon1').value, $('bldAddon2').value];
     [1, 2].forEach(n => {
         const sel = $('bldAddon' + n);
@@ -1824,7 +1897,7 @@ function refreshAddonOptions(keep) {
         sel.disabled = list.length === 0;
     });
     if (builderRole === 'killer') {
-        $('bldPowerName').textContent = power ? itemLabel(power) : (currentLang === 'pt' ? 'Selecione um personagem' : 'Select a character');
+        $('bldPowerName').textContent = power ? itemLabel(power) : (_L('Selecione um personagem', 'Select a character', "Selecciona un personaje"));
     }
 }
 
@@ -1877,7 +1950,7 @@ function renderBuilderPreview() {
             <span>${esc(label)}</span>
         </div>`;
     const hasItem = item.namePt !== 'Nenhum';
-    const itemHtml = slot(hasItem ? item : null, hasItem ? (item.icon || 'fa-toolbox') : 'fa-toolbox', hasItem ? nm(item) : (currentLang === 'pt' ? 'Nenhum' : 'None'))
+    const itemHtml = slot(hasItem ? item : null, hasItem ? (item.icon || 'fa-toolbox') : 'fa-toolbox', hasItem ? nm(item) : (_L('Nenhum', 'None', "Ninguno")))
         + [0, 1].map(n => {
             const a = (item.addons || [])[n];
             return slot(a || null, 'fa-puzzle-piece', a ? nm(a) : 'Add-on ' + (n + 1));
@@ -1889,10 +1962,10 @@ function renderBuilderPreview() {
 // Valida e monta a build a partir do formulário
 function buildFromBuilder() {
     const s = readBuilder();
-    if (!s.character) { showToast(currentLang === 'pt' ? 'Selecione um personagem!' : 'Select a character!', 'error'); return null; }
-    if (s.perks.some(p => !p)) { showToast(currentLang === 'pt' ? 'Escolha 4 perks válidos da lista!' : 'Pick 4 valid perks from the list!', 'error'); return null; }
-    if (new Set(s.perks.map(p => p.id)).size < 4) { showToast(currentLang === 'pt' ? 'Há perks repetidos!' : 'Duplicate perks!', 'error'); return null; }
-    if (s.addons[0] && s.addons[0] === s.addons[1]) { showToast(currentLang === 'pt' ? 'Os add-ons não podem ser iguais!' : 'Add-ons must be different!', 'error'); return null; }
+    if (!s.character) { showToast(_L('Selecione um personagem!', 'Select a character!', "¡Selecciona un personaje!"), 'error'); return null; }
+    if (s.perks.some(p => !p)) { showToast(_L('Escolha 4 perks válidos da lista!', 'Pick 4 valid perks from the list!', "¡Elige cuatro habilidades válidas!"), 'error'); return null; }
+    if (new Set(s.perks.map(p => p.id)).size < 4) { showToast(_L('Há perks repetidos!', 'Duplicate perks!', "¡Hay habilidades repetidas!"), 'error'); return null; }
+    if (s.addons[0] && s.addons[0] === s.addons[1]) { showToast(_L('Os add-ons não podem ser iguais!', 'Add-ons must be different!', "¡Los accesorios deben ser distintos!"), 'error'); return null; }
     return {
         role: s.role,
         character: s.character,
@@ -1909,7 +1982,7 @@ function builderSave() {
     savedBuilds.unshift({ id: Date.now(), ...(name ? { name } : {}), ...b });
     persistSavedBuilds();
     renderSavedBuilds();
-    showToast(currentLang === 'pt' ? 'Build salva com sucesso!' : 'Build saved!', 'success');
+    showToast(_L('Build salva com sucesso!', 'Build saved!', "¡Configuración guardada!"), 'success');
 }
 
 function builderShow() {
@@ -1960,7 +2033,7 @@ function renderFeatured() {
     // chips de tipo
     const types = featuredTypes();
     const count = t => featuredBuilds.filter(b => (b.type || '').trim() === t).length;
-    const allLbl = currentLang === 'pt' ? 'Todos' : 'All';
+    const allLbl = _L('Todos', 'All', "Todos");
     chips.innerHTML = `<button type="button" class="bd-chip ${featuredFilter.type === '' ? 'active' : ''}" data-type="">${allLbl}<small>${featuredBuilds.length}</small></button>` +
         types.map(t => `<button type="button" class="bd-chip ${featuredFilter.type === t ? 'active' : ''}" data-type="${esc(t)}">${esc(t)}<small>${count(t)}</small></button>`).join('');
 
@@ -1978,8 +2051,8 @@ function renderFeatured() {
 
     if (!list.length) {
         wrap.innerHTML = `<div class="bd-empty">${featuredBuilds.length
-            ? (currentLang === 'pt' ? 'Nenhuma build encontrada com esses filtros.' : 'No builds match these filters.')
-            : (currentLang === 'pt' ? 'Ainda não há builds em destaque.' : 'No featured builds yet.')}</div>`;
+            ? (_L('Nenhuma build encontrada com esses filtros.', 'No builds match these filters.', "Ninguna configuración coincide con los filtros."))
+            : (_L('Ainda não há builds em destaque.', 'No featured builds yet.', "Aún no hay configuraciones destacadas."))}</div>`;
         return;
     }
 
@@ -1991,7 +2064,7 @@ function renderFeatured() {
                 <div class="perk-diamond-inner">${imgTag(entryImgs(p), 'w-full h-full object-contain', p.icon || 'fa-shield-halved', 'text-purple-200 text-xs')}</div>
             </div>`).join('');
         const perkNames = r.perks.map(p => `<li data-perk="${esc(p.id)}">${esc(nm(p))}</li>`).join('');
-        const srcLabel = currentLang === 'pt' ? 'Fonte' : 'Source';
+        const srcLabel = _L('Fonte', 'Source', "Fuente");
         const safeUrl = /^https?:\/\//i.test(b.url || '') ? b.url : '';
         const srcHtml = b.source
             ? `<div class="bd-card-src">${srcLabel}: ${safeUrl ? `<a href="${esc(safeUrl)}" target="_blank" rel="noopener noreferrer">${esc(b.source)}</a>` : esc(b.source)}</div>`
@@ -2020,8 +2093,8 @@ function renderFeatured() {
             <div class="bd-perks">${perkIcons}</div>
             <ul class="bd-perk-names">${perkNames}</ul>
             <div class="bd-actions" style="margin-top:auto">
-                <button type="button" class="bd-btn bd-btn-sm bd-btn-primary" data-act="view" data-idx="${idx}"><i class="fa-solid fa-eye"></i> ${currentLang === 'pt' ? 'Ver na roleta' : 'View'}</button>
-                <button type="button" class="bd-btn bd-btn-sm" data-act="save" data-idx="${idx}"><i class="fa-solid fa-floppy-disk"></i> ${currentLang === 'pt' ? 'Salvar' : 'Save'}</button>
+                <button type="button" class="bd-btn bd-btn-sm bd-btn-primary" data-act="view" data-idx="${idx}"><i class="fa-solid fa-eye"></i> ${_L('Ver na roleta', 'View', "Ver")}</button>
+                <button type="button" class="bd-btn bd-btn-sm" data-act="save" data-idx="${idx}"><i class="fa-solid fa-floppy-disk"></i> ${_L('Salvar', 'Save', "Guardar")}</button>
                 <button type="button" class="bd-btn bd-btn-sm" data-act="link" data-idx="${idx}"><i class="fa-solid fa-link"></i> Link</button>
             </div>
         </div>`;
@@ -2050,7 +2123,7 @@ function bindFeaturedEvents() {
             savedBuilds.unshift({ id: Date.now(), name: b.name, ...r });
             persistSavedBuilds();
             renderSavedBuilds();
-            showToast(currentLang === 'pt' ? 'Build salva na sua coleção!' : 'Build saved to your collection!', 'success');
+            showToast(_L('Build salva na sua coleção!', 'Build saved to your collection!', "¡Configuración guardada en tu colección!"), 'success');
         } else if (btn.dataset.act === 'link') {
             if (typeof window.copyBuildLink === 'function') window.copyBuildLink(r);
         }
@@ -2086,11 +2159,11 @@ function addFeaturedDraft() {
     const source = $('fSource').value.trim();
     const url = $('fUrl').value.trim();
     if (!name || !type) {
-        showToast(currentLang === 'pt' ? 'Informe o nome e o tipo da build!' : 'Enter the build name and type!', 'error');
+        showToast(_L('Informe o nome e o tipo da build!', 'Enter the build name and type!', "¡Indica el nombre y el tipo de configuración!"), 'error');
         return;
     }
     if (url && !/^https?:\/\//i.test(url)) {
-        showToast(currentLang === 'pt' ? 'O link precisa começar com http:// ou https://' : 'The link must start with http:// or https://', 'error');
+        showToast(_L('O link precisa começar com http:// ou https://', 'The link must start with http:// or https://', "El enlace debe empezar por http:// o https://"), 'error');
         return;
     }
 
@@ -2112,7 +2185,7 @@ function addFeaturedDraft() {
     persistDrafts();
     renderFeaturedDrafts();
     $('fName').value = '';
-    showToast(currentLang === 'pt' ? 'Build adicionada ao rascunho!' : 'Build added to draft!', 'success');
+    showToast(_L('Build adicionada ao rascunho!', 'Build added to draft!', "¡Configuración añadida al borrador!"), 'success');
 }
 
 function renderFeaturedDrafts() {
@@ -2120,7 +2193,7 @@ function renderFeaturedDrafts() {
     if (!list) return;
     refreshTypeList();
     if (!featuredDrafts.length) {
-        list.innerHTML = `<div class="bd-hint">${currentLang === 'pt' ? 'Rascunho vazio.' : 'Draft is empty.'}</div>`;
+        list.innerHTML = `<div class="bd-hint">${_L('Rascunho vazio.', 'Draft is empty.', "El borrador está vacío.")}</div>`;
         return;
     }
     list.innerHTML = featuredDrafts.map(d => `
@@ -2140,7 +2213,7 @@ function mergedFeaturedJSON() {
 
 function downloadFeaturedJSON() {
     if (!featuredDrafts.length && !$('fIncludeServer').checked) {
-        showToast(currentLang === 'pt' ? 'Nada para exportar!' : 'Nothing to export!', 'error');
+        showToast(_L('Nada para exportar!', 'Nothing to export!', "¡No hay nada que exportar!"), 'error');
         return;
     }
     const blob = new Blob([mergedFeaturedJSON()], { type: 'application/json' });
@@ -2152,7 +2225,7 @@ function downloadFeaturedJSON() {
     a.click();
     a.remove();
     setTimeout(() => URL.revokeObjectURL(url), 1000);
-    showToast(currentLang === 'pt' ? 'builds-destaque.json gerado! Suba na pasta json/' : 'builds-destaque.json generated! Upload it to json/', 'success');
+    showToast(_L('builds-destaque.json gerado! Suba na pasta json/', 'builds-destaque.json generated! Upload it to json/', "¡Archivo builds-destaque.json generado! Súbelo a json/"), 'success');
 }
 
 async function copyFeaturedJSON() {
@@ -2167,12 +2240,12 @@ async function copyFeaturedJSON() {
         document.execCommand('copy');
         t.remove();
     }
-    showToast(currentLang === 'pt' ? 'JSON copiado!' : 'JSON copied!', 'success');
+    showToast(_L('JSON copiado!', 'JSON copied!', "¡JSON copiado!"), 'success');
 }
 
 function clearFeaturedDrafts() {
     if (!featuredDrafts.length) return;
-    if (!confirm(currentLang === 'pt' ? 'Apagar todo o rascunho?' : 'Delete the whole draft?')) return;
+    if (!confirm(_L('Apagar todo o rascunho?', 'Delete the whole draft?', "¿Borrar todo el borrador?"))) return;
     featuredDrafts = [];
     persistDrafts();
     renderFeaturedDrafts();
@@ -2189,7 +2262,7 @@ function resetLocks() {
 
 function toggleLock(kind, idx) {
     if (!currentRollResult || currentRollResult.role !== currentRole) {
-        showToast(currentLang === 'pt' ? 'Gire a roleta antes de travar!' : 'Spin the roulette before locking!', 'error');
+        showToast(_L('Gire a roleta antes de travar!', 'Spin the roulette before locking!', "¡Gira la ruleta antes de bloquear!"), 'error');
         return;
     }
     if (kind === 'char') locks.char = !locks.char;
@@ -2205,7 +2278,7 @@ function setLockBtn(id, on) {
     b.setAttribute('aria-pressed', on ? 'true' : 'false');
     const ic = b.querySelector('i');
     if (ic) ic.className = 'fa-solid ' + (on ? 'fa-lock' : 'fa-lock-open');
-    const t = on ? (currentLang === 'pt' ? 'Destravar' : 'Unlock') : (currentLang === 'pt' ? 'Travar' : 'Lock');
+    const t = on ? (_L('Destravar', 'Unlock', "Desbloquear")) : (_L('Travar', 'Lock', "Bloquear"));
     b.title = t;
     b.setAttribute('aria-label', t);
 }
@@ -2286,9 +2359,9 @@ function renderHistory() {
 
     // Rótulos que dependem do idioma
     const search = $('histSearch');
-    if (search) search.placeholder = pt ? 'Buscar no histórico (personagem, perk, item)...' : 'Search history (character, perk, item)...';
+    if (search) search.placeholder = _L('Buscar no histórico (personagem, perk, item)...', 'Search history (character, perk, item)...', "Buscar en el historial (personaje, habilidad, objeto)...");
     const favLbl = $('histFavLabel');
-    if (favLbl) favLbl.textContent = pt ? 'Favoritos' : 'Favorites';
+    if (favLbl) favLbl.textContent = _L('Favoritos', 'Favorites', "Favoritos");
     const favBtn = $('histFavToggle');
     if (favBtn) {
         favBtn.setAttribute('aria-pressed', histFavOnly ? 'true' : 'false');
@@ -2296,20 +2369,20 @@ function renderHistory() {
         if (ic) ic.className = (histFavOnly ? 'fa-solid' : 'fa-regular') + ' fa-star';
     }
     const clearBtn = document.querySelector('[onclick="clearHistory()"]');
-    if (clearBtn) clearBtn.title = pt ? 'Limpa o histórico (favoritos são mantidos)' : 'Clears history (favorites are kept)';
+    if (clearBtn) clearBtn.title = _L('Limpa o histórico (favoritos são mantidos)', 'Clears history (favorites are kept)', "Borra el historial y conserva los favoritos");
 
     const total = rollHistory.length;
     const list = rollHistory.filter(h => (!histFavOnly || h.fav) && historyMatches(h, histFilterText));
     $('historyCount').textContent = list.length === total ? total : `${list.length}/${total}`;
 
     if (!total) {
-        box.innerHTML = `<div class="bd-hint">${pt ? 'Nenhum sorteio ainda. Gire a roleta!' : 'No rolls yet. Spin the roulette!'}</div>`;
+        box.innerHTML = `<div class="bd-hint">${_L('Nenhum sorteio ainda. Gire a roleta!', 'No rolls yet. Spin the roulette!', "No hay sorteos. ¡Gira la ruleta!")}</div>`;
         return;
     }
     if (!list.length) {
         const msg = histFavOnly && !histFilterText
-            ? (pt ? 'Nenhum favorito ainda. Toque na estrela de um sorteio para fixá-lo aqui.' : 'No favorites yet. Tap the star on a roll to pin it here.')
-            : (pt ? 'Nenhum sorteio encontrado com esse filtro.' : 'No rolls match this filter.');
+            ? (_L('Nenhum favorito ainda. Toque na estrela de um sorteio para fixá-lo aqui.', 'No favorites yet. Tap the star on a roll to pin it here.', "Aún no hay favoritos. Pulsa la estrella de un sorteo para guardarlo aquí."))
+            : (_L('Nenhum sorteio encontrado com esse filtro.', 'No rolls match this filter.', "Ningún sorteo coincide con este filtro."));
         box.innerHTML = `<div class="bd-hint">${msg}</div>`;
         return;
     }
@@ -2321,10 +2394,10 @@ function renderHistory() {
                 <div class="perk-diamond-inner">${imgTag(entryImgs(p), 'w-full h-full object-contain', p.icon || 'fa-shield-halved', 'text-purple-200 text-xs')}</div>
             </div>`).join('');
         const it = h.item || EMPTY_ITEM;
-        const favLabel = h.fav ? (pt ? 'Remover dos favoritos' : 'Remove from favorites') : (pt ? 'Favoritar' : 'Favorite');
+        const favLabel = h.fav ? (_L('Remover dos favoritos', 'Remove from favorites', "Quitar de favoritos")) : (_L('Favoritar', 'Favorite', "Marcar como favorito"));
         return `
         <div class="bd-hist-row">
-            <button type="button" class="bd-hist" data-hist-id="${h.id}" title="${pt ? 'Voltar para esta build' : 'Restore this build'}">
+            <button type="button" class="bd-hist" data-hist-id="${h.id}" title="${_L('Voltar para esta build', 'Restore this build', "Restaurar esta configuración")}">
                 <span class="bd-badge ${h.role === 'survivor' ? 'surv' : 'kill'}">${h.role === 'survivor' ? 'SURV' : 'KILL'}</span>
                 <div class="char-card w-11 shrink-0${ptbCls(h.character)} flex items-center justify-center text-dbd-cyan text-lg">
                     ${imgTag(entryImgs(h.character), 'w-full h-full object-contain', h.character.icon || 'fa-user', 'text-lg')}
@@ -2345,7 +2418,7 @@ function renderHistory() {
     const remaining = list.length - shown.length;
     if (remaining > 0) {
         html += `<button type="button" class="bd-btn bd-btn-sm bd-hist-more" data-hist-more="1">
-            <i class="fa-solid fa-chevron-down"></i> ${pt ? 'Ver mais' : 'Show more'} (${remaining})
+            <i class="fa-solid fa-chevron-down"></i> ${_L('Ver mais', 'Show more', "Mostrar más")} (${remaining})
         </button>`;
     }
     box.innerHTML = html;
@@ -2371,8 +2444,8 @@ function toggleHistoryFav(id) {
     persistHistory();
     renderHistory();
     showToast(h.fav
-        ? (currentLang === 'pt' ? 'Sorteio favoritado!' : 'Roll favorited!')
-        : (currentLang === 'pt' ? 'Removido dos favoritos.' : 'Removed from favorites.'), 'info');
+        ? (_L('Sorteio favoritado!', 'Roll favorited!', "¡Sorteo añadido a favoritos!"))
+        : (_L('Removido dos favoritos.', 'Removed from favorites.', "Se quitó de favoritos.")), 'info');
 }
 
 // Acha no histórico o sorteio que está na tela (mesmo personagem e mesmos perks)
@@ -2386,7 +2459,7 @@ function findHistoryEntryFor(res) {
 // Atalho F: favorita o sorteio atual (adiciona ao histórico se ainda não estiver lá)
 function favoriteCurrentRoll() {
     if (!currentRollResult || currentRollResult.role !== currentRole) {
-        showToast(currentLang === 'pt' ? 'Gire a roleta antes de favoritar!' : 'Spin the roulette before favoriting!', 'error');
+        showToast(_L('Gire a roleta antes de favoritar!', 'Spin the roulette before favoriting!', "¡Gira la ruleta antes de añadir a favoritos!"), 'error');
         return;
     }
     let h = findHistoryEntryFor(currentRollResult);
@@ -2395,7 +2468,7 @@ function favoriteCurrentRoll() {
         h.fav = true;
         persistHistory();
         renderHistory();
-        showToast(currentLang === 'pt' ? 'Sorteio favoritado!' : 'Roll favorited!', 'success');
+        showToast(_L('Sorteio favoritado!', 'Roll favorited!', "¡Sorteo añadido a favoritos!"), 'success');
         return;
     }
     toggleHistoryFav(h.id);
@@ -2421,8 +2494,8 @@ function clearHistory() {
     histVisible = HISTORY_PAGE;
     renderHistory();
     showToast(keep.length
-        ? (currentLang === 'pt' ? `Histórico limpo! ${keep.length} favorito(s) mantido(s).` : `History cleared! ${keep.length} favorite(s) kept.`)
-        : (currentLang === 'pt' ? 'Histórico limpo!' : 'History cleared!'), 'info');
+        ? (_L(`Histórico limpo! ${keep.length} favorito(s) mantido(s).`, `History cleared! ${keep.length} favorite(s) kept.`, `¡Historial borrado! Se conservaron ${keep.length} favoritos.`))
+        : (_L('Histórico limpo!', 'History cleared!', "¡Historial borrado!")), 'info');
 }
 
 
@@ -2435,9 +2508,9 @@ function savePoolFilters() {
             chars: [...excludedCharacters],
             perks: [...excludedPerks]
         }));
-        showToast(currentLang === 'pt' ? 'Acervo salvo neste navegador!' : 'Pool saved in this browser!', 'success');
+        showToast(_L('Acervo salvo neste navegador!', 'Pool saved in this browser!', "¡Selección guardada en este navegador!"), 'success');
     } catch (e) {
-        showToast(currentLang === 'pt' ? 'Não foi possível salvar o acervo.' : 'Could not save the pool.', 'error');
+        showToast(_L('Não foi possível salvar o acervo.', 'Could not save the pool.', "No se pudo guardar la selección."), 'error');
     }
 }
 
@@ -2457,7 +2530,7 @@ function clearPoolFilters() {
     excludedPerks.clear();
     $('inputSearch').value = '';
     renderPool();
-    showToast(currentLang === 'pt' ? 'Acervo salvo apagado e tudo reativado!' : 'Saved pool deleted, everything re-enabled!', 'info');
+    showToast(_L('Acervo salvo apagado e tudo reativado!', 'Saved pool deleted, everything re-enabled!', "¡Selección eliminada y contenido reactivado!"), 'info');
 }
 
 
@@ -2602,7 +2675,7 @@ async function renderBuildCanvas(b) {
     g.textAlign = 'left';
     g.font = font(700, 16);
     g.fillStyle = '#a3a3a3';
-    g.fillText(currentLang === 'pt' ? 'VANTAGENS' : 'PERKS', x0, 128);
+    g.fillText(_L('VANTAGENS', 'PERKS', "HABILIDADES"), x0, 128);
 
     b.perks.forEach((p, i) => {
         const x = x0 + i * (S + gap), y = 145;
@@ -2630,7 +2703,7 @@ async function renderBuildCanvas(b) {
     g.textAlign = 'left';
     g.font = font(700, 16);
     g.fillStyle = '#a3a3a3';
-    g.fillText(currentLang === 'pt' ? 'ITEM / PODER' : 'ITEM / POWER', x0, 440);
+    g.fillText(_L('ITEM / PODER', 'ITEM / POWER', "OBJETO / PODER"), x0, 440);
 
     const box = (x, y, s, img) => {
         roundRectPath(g, x, y, s, s, 14);
@@ -2646,7 +2719,7 @@ async function renderBuildCanvas(b) {
     g.textAlign = 'left';
     g.fillStyle = '#ffffff';
     g.font = font(800, 24);
-    wrapText(g, hasItem ? nm(item) : (currentLang === 'pt' ? 'Nenhum' : 'None'), 210, 3)
+    wrapText(g, hasItem ? nm(item) : (_L('Nenhum', 'None', "Ninguno")), 210, 3)
         .forEach((ln, i) => g.fillText(ln, x0 + 128, 495 + i * 28));
 
     addons.forEach((a, i) => {
@@ -2669,10 +2742,10 @@ async function renderBuildCanvas(b) {
 
 async function shareBuildImage() {
     if (!currentRollResult) {
-        showToast(currentLang === 'pt' ? 'Gire a roleta antes de gerar a imagem!' : 'Spin the roulette first!', 'error');
+        showToast(_L('Gire a roleta antes de gerar a imagem!', 'Spin the roulette first!', "¡Gira la ruleta primero!"), 'error');
         return;
     }
-    showToast(currentLang === 'pt' ? 'Gerando imagem...' : 'Generating image...', 'info');
+    showToast(_L('Gerando imagem...', 'Generating image...', "Generando imagen..."), 'info');
     try {
         const canvas = await renderBuildCanvas(currentRollResult);
         const blob = await new Promise((res, rej) => canvas.toBlob(b => b ? res(b) : rej(new Error('blob')), 'image/png'));
@@ -2685,7 +2758,7 @@ async function shareBuildImage() {
         $('imageModal').classList.remove('hidden');
     } catch (e) {
         console.error(e);
-        showToast(currentLang === 'pt' ? 'Não foi possível gerar a imagem (abra o site por http://).' : 'Could not generate the image.', 'error');
+        showToast(_L('Não foi possível gerar a imagem (abra o site por http://).', 'Could not generate the image.', "No se pudo generar la imagen."), 'error');
     }
 }
 
@@ -2707,9 +2780,9 @@ async function copyBuildImage() {
     if (!lastImage.blob) return;
     try {
         await navigator.clipboard.write([new ClipboardItem({ 'image/png': lastImage.blob })]);
-        showToast(currentLang === 'pt' ? 'Imagem copiada!' : 'Image copied!', 'success');
+        showToast(_L('Imagem copiada!', 'Image copied!', "¡Imagen copiada!"), 'success');
     } catch (e) {
-        showToast(currentLang === 'pt' ? 'Seu navegador não permite copiar imagem. Use "Baixar PNG".' : 'Copy not supported. Use "Download PNG".', 'error');
+        showToast(_L('Seu navegador não permite copiar imagem. Use "Baixar PNG".', 'Copy not supported. Use "Download PNG".', "La función de copiar no está disponible. Usa «Descargar PNG»."), 'error');
     }
 }
 
@@ -2726,6 +2799,7 @@ async function nativeShareBuildImage() {
    ========================================================================== */
 function obsUrl(role) {
     const q = new URLSearchParams();
+    q.set('lang', currentLang);
     q.set('role', role);
     if (!$('obsSpin').checked) q.set('spin', '0');
     if (!$('obsNames').checked) q.set('names', '0');
@@ -2758,7 +2832,7 @@ async function copyObsLink(which) {
         document.execCommand('copy');
         t.remove();
     }
-    showToast(currentLang === 'pt' ? 'Link do overlay copiado!' : 'Overlay link copied!', 'success');
+    showToast(_L('Link do overlay copiado!', 'Overlay link copied!', "¡Enlace del overlay copiado!"), 'success');
 }
 
 
@@ -2811,13 +2885,13 @@ async function copyObsLink(which) {
         const pt = currentLang === 'pt';
         const desc = descriptionFor(p);
         if (addon && !desc) return hide();
-        const owner = addon ? '' : p.ownerId === 'geral' ? (pt ? 'Geral' : 'General') : (currentLang === 'pt' ? (p.charName || '') : (p.charNameEn || p.charName || ''));
+        const owner = addon ? '' : p.ownerId === 'geral' ? (_L('Geral', 'General', "General")) : _L(p.charName, p.charNameEn, p.charNameEs) || '';
         tip.innerHTML = `
             <div class="perk-tip-head">
                 <div class="perk-tip-name">${esc(nm(p))}</div>
-                <div class="perk-tip-sub"><span>${esc(owner)}</span><span>${addon ? 'Add-on' : p.ptb ? 'PTB' : currentLang === 'es' ? 'Muy rara' : pt ? 'Muito raro' : 'Very rare'}</span></div>
+                <div class="perk-tip-sub"><span>${esc(owner)}</span><span>${addon ? _L('Complemento', 'Add-on', 'Accesorio') : p.ptb ? 'PTB' : currentLang === 'es' ? 'Muy rara' : _L('Muito raro', 'Very rare', "Muy rara")}</span></div>
             </div>
-            <div class="perk-tip-body">${desc ? descToHtml(desc) : `<p>${currentLang === 'es' ? 'Sin descripción.' : pt ? 'Sem descrição.' : 'No description.'}</p>`}</div>`;
+            <div class="perk-tip-body">${desc ? descToHtml(desc) : `<p>${currentLang === 'es' ? 'Sin descripción.' : _L('Sem descrição.', 'No description.', "Sin descripción.")}</p>`}</div>`;
         tip.classList.add('show');
         cur = el;
     }
@@ -3007,8 +3081,8 @@ function renderTagChips() {
     const st = $('tagStatus');
     if (st) {
         st.textContent = activeTags.size
-            ? (currentTab === 'perks' ? (pt ? `${n} perks no filtro` : `${n} perks match`)
-                                      : (pt ? `${n} perks elegíveis` : `${n} eligible perks`))
+            ? (currentTab === 'perks' ? (_L(`${n} perks no filtro`, `${n} perks match`, `${n} habilidades coinciden`))
+                                      : (_L(`${n} perks elegíveis`, `${n} eligible perks`, `${n} habilidades disponibles`)))
             : '';
         st.style.color = (activeTags.size && currentTab !== 'perks' && n < 4) ? '#ef4444' : '';
     }
@@ -3020,7 +3094,7 @@ function renderTagChips() {
         badge.style.display = activeTags.size ? '' : 'none';
     }
     const handle = $('tagHandle');
-    if (handle) handle.title = pt ? 'Filtrar por tags' : 'Filter by tags';
+    if (handle) handle.title = _L('Filtrar por tags', 'Filter by tags', "Filtrar por etiquetas");
 }
 
 function saveTags() {
@@ -3207,9 +3281,7 @@ function updateSquadSaveCount() {
     if (!box || !lbl) return;
     const checks = Array.from(box.querySelectorAll('input[type="checkbox"][data-squad-idx]'));
     const checked = checks.filter(c => c.checked).length;
-    lbl.textContent = currentLang === 'pt'
-        ? `${checked} de ${checks.length} selecionadas`
-        : `${checked} of ${checks.length} selected`;
+    lbl.textContent = _L(`${checked} de ${checks.length} selecionadas`, `${checked} of ${checks.length} selected`, `${checked} de ${checks.length} seleccionadas`);
 }
 
 function toggleAllSquadSaveChecks(state) {
@@ -3229,7 +3301,7 @@ function closeSaveSquadModal() {
 function saveCurrentSquad() {
     if (!Array.isArray(currentSquadResult) || currentSquadResult.length !== 4) {
         showToast(
-            currentLang === 'pt' ? 'Sorteie o Squad primeiro antes de salvar!' : 'Roll the Squad first before saving!',
+            _L('Sorteie o Squad primeiro antes de salvar!', 'Roll the Squad first before saving!', "¡Sortea el escuadrón antes de guardar!"),
             'error'
         );
         return;
@@ -3245,7 +3317,7 @@ function saveCurrentSquad() {
     listBox.innerHTML = currentSquadResult.map((m, idx) => {
         const charName = esc(nm(m.character));
         const item = m.item || EMPTY_ITEM;
-        const itemName = esc(item.namePt !== 'Nenhum' ? nm(item) : (currentLang === 'pt' ? 'Nenhum' : 'None'));
+        const itemName = esc(item.namePt !== 'Nenhum' ? nm(item) : (_L('Nenhum', 'None', "Ninguno")));
         const perksMini = (m.perks || []).map(p => `
             <div class="perk-diamond perk-diamond-xs" data-perk="${esc(p.id)}">
                 <div class="perk-diamond-inner">
@@ -3258,7 +3330,7 @@ function saveCurrentSquad() {
             <label class="flex flex-col gap-2.5 p-3 rounded-lg bg-neutral-950 border border-neutral-800 hover:border-dbd-cyan cursor-pointer transition">
                 <div class="flex items-center justify-between gap-2">
                     <span class="text-[11px] font-black uppercase tracking-wider text-dbd-cyan">
-                        ${currentLang === 'pt' ? `Jogador ${m.player || idx + 1}` : `Player ${m.player || idx + 1}`}
+                        ${_L(`Jogador ${m.player || idx + 1}`, `Player ${m.player || idx + 1}`, `Jugador ${m.player || idx + 1}`)}
                     </span>
                     <input type="checkbox" data-squad-idx="${idx}" checked onchange="updateSquadSaveCount()" class="w-4 h-4 accent-dbd-red cursor-pointer">
                 </div>
@@ -3297,7 +3369,7 @@ function confirmSaveSelectedSquadBuilds() {
 
     if (!selectedIndices.length) {
         showToast(
-            currentLang === 'pt' ? 'Selecione ao menos 1 build do Squad para salvar!' : 'Select at least 1 Squad build to save!',
+            _L('Selecione ao menos 1 build do Squad para salvar!', 'Select at least 1 Squad build to save!', "¡Selecciona al menos una configuración del escuadrón!"),
             'error'
         );
         return;
@@ -3309,7 +3381,7 @@ function confirmSaveSelectedSquadBuilds() {
 
     selectedIndices.forEach((idx, order) => {
         const m = currentSquadResult[idx];
-        const playerLabel = currentLang === 'pt' ? `Jogador ${m.player || idx + 1}` : `Player ${m.player || idx + 1}`;
+        const playerLabel = _L(`Jogador ${m.player || idx + 1}`, `Player ${m.player || idx + 1}`, `Jugador ${m.player || idx + 1}`);
         const buildName = prefix ? `${prefix} · ${playerLabel}` : playerLabel;
 
         savedBuilds.unshift({
@@ -3328,9 +3400,7 @@ function confirmSaveSelectedSquadBuilds() {
     closeSaveSquadModal();
 
     showToast(
-        currentLang === 'pt'
-            ? `${selectedIndices.length} build(s) do Squad salva(s)!`
-            : `${selectedIndices.length} Squad build(s) saved!`,
+        _L(`${selectedIndices.length} build(s) do Squad salva(s)!`, `${selectedIndices.length} Squad build(s) saved!`, `¡Se guardaron ${selectedIndices.length} configuraciones del escuadrón!`),
         'success'
     );
 }
@@ -3432,7 +3502,7 @@ function generateSquadOnce(chars, perks, uniqueAcrossSquad, prevSquad = null) {
 
 function toggleSquadLock(playerIdx, kind, perkIdx = 0) {
     if (!currentSquadResult.length || !currentSquadResult[playerIdx]) {
-        showToast(currentLang === 'pt' ? 'Sorteie o Squad antes de travar!' : 'Roll the Squad before locking!', 'error');
+        showToast(_L('Sorteie o Squad antes de travar!', 'Roll the Squad before locking!', "¡Sortea el escuadrón antes de bloquear!"), 'error');
         return;
     }
     if (kind === 'char') squadLocks[playerIdx].char = !squadLocks[playerIdx].char;
@@ -3477,7 +3547,7 @@ function renderSquad(spinning = false) {
                     <button type="button" onclick="toggleSquadLock(${sIdx}, 'perk', ${pIdx})"
                         class="bd-lock ${pLocked ? 'locked' : ''}"
                         aria-pressed="${pLocked ? 'true' : 'false'}"
-                        title="${pLocked ? (currentLang === 'pt' ? 'Destravar' : 'Unlock') : (currentLang === 'pt' ? 'Travar' : 'Lock')}">
+                        title="${pLocked ? (_L('Destravar', 'Unlock', "Desbloquear")) : (_L('Travar', 'Lock', "Bloquear"))}">
                         <i class="fa-solid ${pLocked ? 'fa-lock' : 'fa-lock-open'}"></i>
                     </button>
                 </div>`;
@@ -3485,7 +3555,7 @@ function renderSquad(spinning = false) {
 
         const item = member && member.item ? member.item : EMPTY_ITEM;
         const hasItem = !!member && item.namePt !== 'Nenhum';
-        const itemName = member ? esc(hasItem ? nm(item) : (currentLang === 'pt' ? 'Nenhum' : 'None')) : (currentLang === 'pt' ? 'Nenhum' : 'None');
+        const itemName = member ? esc(hasItem ? nm(item) : (_L('Nenhum', 'None', "Ninguno"))) : (_L('Nenhum', 'None', "Ninguno"));
         const addons = member && Array.isArray(item.addons) ? item.addons.slice(0, 2) : [];
 
         const addonsHtml = [0, 1].map(aIdx => {
@@ -3505,7 +3575,7 @@ function renderSquad(spinning = false) {
         return `
         <article class="sq-panel">
             <div class="sq-panel-head">
-                <span class="sq-char-sub">${currentLang === 'pt' ? `JOGADOR ${sIdx + 1}` : `PLAYER ${sIdx + 1}`}</span>
+                <span class="sq-char-sub">${_L(`JOGADOR ${sIdx + 1}`, `PLAYER ${sIdx + 1}`, `JUGADOR ${sIdx + 1}`)}</span>
                 <span class="bd-badge surv">SURVIVOR</span>
             </div>
 
@@ -3520,7 +3590,7 @@ function renderSquad(spinning = false) {
                         <button type="button" onclick="toggleSquadLock(${sIdx}, 'char')"
                             class="bd-lock ${lk.char ? 'locked' : ''}"
                             aria-pressed="${lk.char ? 'true' : 'false'}"
-                            title="${lk.char ? (currentLang === 'pt' ? 'Destravar' : 'Unlock') : (currentLang === 'pt' ? 'Travar' : 'Lock')}">
+                            title="${lk.char ? (_L('Destravar', 'Unlock', "Desbloquear")) : (_L('Travar', 'Lock', "Bloquear"))}">
                             <i class="fa-solid ${lk.char ? 'fa-lock' : 'fa-lock-open'}"></i>
                         </button>
                     </div>
@@ -3541,12 +3611,12 @@ function renderSquad(spinning = false) {
                                     : '<i class="fa-solid fa-toolbox text-lg text-neutral-500"></i>'}
                             </div>
                             <div>
-                                <div class="dbd-section-label">${currentLang === 'pt' ? 'ITEM / PODER' : 'ITEM / POWER'}</div>
+                                <div class="dbd-section-label">${_L('ITEM / PODER', 'ITEM / POWER', "OBJETO / PODER")}</div>
                                 <div class="text-xs font-bold text-white mt-0.5">${itemName}</div>
                                 <button type="button" onclick="toggleSquadLock(${sIdx}, 'item')"
                                     class="bd-lock ${lk.item ? 'locked' : ''}"
                                     aria-pressed="${lk.item ? 'true' : 'false'}"
-                                    title="${lk.item ? (currentLang === 'pt' ? 'Destravar' : 'Unlock') : (currentLang === 'pt' ? 'Travar' : 'Lock')}">
+                                    title="${lk.item ? (_L('Destravar', 'Unlock', "Desbloquear")) : (_L('Travar', 'Lock', "Bloquear"))}">
                                     <i class="fa-solid ${lk.item ? 'fa-lock' : 'fa-lock-open'}"></i>
                                 </button>
                             </div>
@@ -3589,7 +3659,7 @@ function renderSquadHistory() {
     if (countEl) countEl.textContent = squadHistory.length;
 
     if (!squadHistory.length) {
-        box.innerHTML = `<div class="bd-hint">${currentLang === 'pt' ? 'Nenhum sorteio de Squad ainda. Clique em SORTEAR SQUAD!' : 'No squad rolls yet. Click ROLL SQUAD!'}</div>`;
+        box.innerHTML = `<div class="bd-hint">${_L('Nenhum sorteio de Squad ainda. Clique em SORTEAR SQUAD!', 'No squad rolls yet. Click ROLL SQUAD!', "Aún no hay sorteos del escuadrón. ¡Pulsa SORTEAR ESCUADRÓN!")}</div>`;
         return;
     }
 
@@ -3602,11 +3672,11 @@ function renderSquadHistory() {
             </div>`).join('');
 
         return `
-        <button type="button" class="bd-hist" data-squad-hist="${i}" title="${currentLang === 'pt' ? 'Restaurar este Squad' : 'Restore this Squad'}">
+        <button type="button" class="bd-hist" data-squad-hist="${i}" title="${_L('Restaurar este Squad', 'Restore this Squad', "Restaurar este escuadrón")}">
             <span class="bd-badge surv">SQUAD</span>
             <div class="bd-hist-info">
                 <div class="bd-hist-name">${namesSummary}</div>
-                <div class="bd-hist-sub">${currentLang === 'pt' ? '4 Survivors' : '4 Survivors'}</div>
+                <div class="bd-hist-sub">${_L('4 Survivors', '4 Survivors', "4 supervivientes")}</div>
             </div>
             <div class="bd-hist-perks">${perksHtml}</div>
             <span class="bd-hist-time">${esc(h.time || '')}</span>
@@ -3618,7 +3688,7 @@ function clearSquadHistory() {
     squadHistory = [];
     try { localStorage.removeItem(SQUAD_HIST_KEY); } catch (e) {}
     renderSquadHistory();
-    showToast(currentLang === 'pt' ? 'Histórico do Squad limpo!' : 'Squad history cleared!', 'info');
+    showToast(_L('Histórico do Squad limpo!', 'Squad history cleared!', "¡Historial del escuadrón borrado!"), 'info');
 }
 
 function spinSquadRoulette() {
@@ -3628,15 +3698,13 @@ function spinSquadRoulette() {
     const uniqueAcrossSquad = $('chkSquadUniquePerks') ? $('chkSquadUniquePerks').checked : true;
 
     if (!chars.length) {
-        showToast(currentLang === 'pt' ? 'Nenhum Survivor ativo no acervo!' : 'No active Survivors in pool!', 'error');
+        showToast(_L('Nenhum Survivor ativo no acervo!', 'No active Survivors in pool!', "¡No hay supervivientes activos!"), 'error');
         return;
     }
 
     if (perks.length < 4 || (uniqueAcrossSquad && perks.length < 16)) {
         showToast(
-            currentLang === 'pt'
-                ? 'Poucos perks ativos para montar o Squad sem repetição. Ative mais perks ou desmarque a opção.'
-                : 'Not enough active perks to roll a non-repeating squad. Enable more perks or uncheck the option.',
+            _L('Poucos perks ativos para montar o Squad sem repetição. Ative mais perks ou desmarque a opção.', 'Not enough active perks to roll a non-repeating squad. Enable more perks or uncheck the option.', "No hay suficientes habilidades activas para evitar repeticiones. Activa más habilidades o desmarca la opción."),
             'error'
         );
         return;
@@ -3672,7 +3740,7 @@ function spinSquadRoulette() {
             }
             addSquadToHistory(currentSquadResult);
             playSquadBeep(880);
-            showToast(currentLang === 'pt' ? 'Squad sorteado!' : 'Squad rolled!', 'success');
+            showToast(_L('Squad sorteado!', 'Squad rolled!', "¡Escuadrón sorteado!"), 'success');
         }
     }
 
@@ -3772,7 +3840,7 @@ async function renderSquadCanvas(squad) {
         g.textAlign = 'left';
         g.font = font(700, 12);
         g.fillStyle = '#6ba3be';
-        g.fillText((currentLang === 'pt' ? `JOGADOR ${d.m.player}` : `PLAYER ${d.m.player}`), x + 18, y + 25);
+        g.fillText((_L(`JOGADOR ${d.m.player}`, `PLAYER ${d.m.player}`, `JUGADOR ${d.m.player}`)), x + 18, y + 25);
 
         // Retrato
         const charX = x + 18, charY = y + 36, charW = 78, charH = 112;
@@ -3787,8 +3855,8 @@ async function renderSquadCanvas(squad) {
 
         g.fillStyle = '#8e95a5';
         g.font = font(600, 12);
-        const itemLabel = d.hasItem ? nm(d.item) : (currentLang === 'pt' ? 'Nenhum' : 'None');
-        g.fillText((currentLang === 'pt' ? 'Item: ' : 'Item: ') + itemLabel, infoX, y + 78, cardW - 128);
+        const itemLabel = d.hasItem ? nm(d.item) : (_L('Nenhum', 'None', "Ninguno"));
+        g.fillText((_L('Item: ', 'Item: ', "Objeto: ")) + itemLabel, infoX, y + 78, cardW - 128);
 
         // Caixa do Item + 2 Add-ons ao lado
         drawBox(infoX, y + 88, 52, d.itemImg, 6);
@@ -3834,10 +3902,10 @@ async function renderSquadCanvas(squad) {
 
 async function shareSquadImage() {
     if (!currentSquadResult.length) {
-        showToast(currentLang === 'pt' ? 'Sorteie o Squad antes de gerar a imagem!' : 'Roll the Squad first!', 'error');
+        showToast(_L('Sorteie o Squad antes de gerar a imagem!', 'Roll the Squad first!', "¡Sortea el escuadrón primero!"), 'error');
         return;
     }
-    showToast(currentLang === 'pt' ? 'Gerando imagem do Squad...' : 'Generating Squad image...', 'info');
+    showToast(_L('Gerando imagem do Squad...', 'Generating Squad image...', "Generando imagen del escuadrón..."), 'info');
     try {
         const canvas = await renderSquadCanvas(currentSquadResult);
         const blob = await new Promise((res, rej) => canvas.toBlob(b => b ? res(b) : rej(new Error('blob')), 'image/png'));
@@ -3850,7 +3918,7 @@ async function shareSquadImage() {
         $('imageModal').classList.remove('hidden');
     } catch (e) {
         console.error(e);
-        showToast(currentLang === 'pt' ? 'Não foi possível gerar a imagem.' : 'Could not generate the image.', 'error');
+        showToast(_L('Não foi possível gerar a imagem.', 'Could not generate the image.', "No se pudo generar la imagen."), 'error');
     }
 }
 
@@ -3916,7 +3984,7 @@ function buildDailyLoadout(role, dateKey) {
                 const pairs = addonPairs(chosen);
                 const chosenAddons = seededShuffle(pairs, rng).slice(0, 2).map(a => addonEntry(a, 'itens/surv/complementos/'));
                 item = {
-                    namePt: chosen.nome,
+                    namePt: chosen.nome, nameEs: chosen.nome_es,
                     nameEn: chosen.nome_en || chosen.nome,
                     rel: 'itens/surv/' + fmt(chosen.nome) + '.png',
                     icon: ITEM_TYPE_ICON[tipo] || 'fa-toolbox',
@@ -3930,7 +3998,7 @@ function buildDailyLoadout(role, dateKey) {
             const pairs = addonPairs(poder);
             const chosenAddons = seededShuffle(pairs, rng).slice(0, 2).map(a => addonEntry(a, 'itens/kill/' + fmt(character.namePt) + '/'));
             item = {
-                namePt: poder.nome,
+                namePt: poder.nome, nameEs: poder.nome_es,
                 nameEn: poder.nome_en || poder.nome,
                 rel: 'itens/kill/poderes/' + fmt(poder.nome) + '.png',
                 icon: 'fa-skull',
@@ -4025,13 +4093,13 @@ function renderDailyTab() {
                                     : '<i class="fa-solid fa-toolbox text-xs text-neutral-500"></i>'}
                             </div>
                             <div class="min-w-0">
-                                <div class="text-xs font-bold text-white truncate">${esc(hasItem ? nm(item) : (currentLang === 'pt' ? 'Nenhum' : 'None'))}</div>
+                                <div class="text-xs font-bold text-white truncate">${esc(hasItem ? nm(item) : (_L('Nenhum', 'None', "Ninguno")))}</div>
                                 ${addonsText ? `<div class="text-[11px] text-neutral-400 truncate">${esc(addonsText)}</div>` : ''}
                             </div>
                         </div>
                     </div>
                     <button type="button" onclick="applyDailyBuildToRoulette('${b.role}')" class="bd-btn bd-btn-sm">
-                        <i class="fa-solid fa-eye"></i> ${currentLang === 'pt' ? 'Ver' : 'View'}
+                        <i class="fa-solid fa-eye"></i> ${_L('Ver', 'View', "Ver")}
                     </button>
                 </div>
                 <div class="dl-perks">
@@ -4181,12 +4249,12 @@ function applyPresetLikeRef() {
     syncThumbControlsToSelected();
     renderThumbCanvas();
     pushThumbHistory();
-    showToast(currentLang === 'pt' ? 'Exemplo aplicado no Thumbmaker!' : 'Preset applied to Thumbmaker!', 'success');
+    showToast(_L('Exemplo aplicado no Thumbmaker!', 'Preset applied to Thumbmaker!', "¡Ejemplo aplicado al editor de miniaturas!"), 'success');
 }
 
 function loadCurrentBuildIntoThumb() {
     if (!currentRollResult) {
-        showToast(currentLang === 'pt' ? 'Gire a roleta primeiro ou use Exemplo Estilo Card!' : 'Spin the roulette first!', 'error');
+        showToast(_L('Gire a roleta primeiro ou use Exemplo Estilo Card!', 'Spin the roulette first!', "¡Gira la ruleta primero!"), 'error');
         return;
     }
     applyPresetLikeRef();
@@ -4250,7 +4318,7 @@ function syncThumbControlsToSelected() {
     const nameEl = $('thSelectedName');
 
     if (!l) {
-        if (nameEl) nameEl.textContent = currentLang === 'pt' ? 'Nenhuma camada' : 'No layer';
+        if (nameEl) nameEl.textContent = _L('Nenhuma camada', 'No layer', "Sin capa");
         return;
     }
 
@@ -4413,7 +4481,7 @@ function addThumbCustomImageLayer(e) {
         };
         thumbState.items.push(newImg);
         selectThumbLayer(newImg.id);
-        showToast(currentLang === 'pt' ? 'Imagem adicionada!' : 'Image added!', 'success');
+        showToast(_L('Imagem adicionada!', 'Image added!', "¡Imagen añadida!"), 'success');
     };
     reader.readAsDataURL(file);
     e.target.value = '';
@@ -4516,7 +4584,7 @@ function handleThumbCustomImage(e) {
         l.visible = true;
         thumbImgCache.delete(reader.result);
         renderThumbCanvas();
-        showToast(currentLang === 'pt' ? 'Imagem atualizada!' : 'Image updated!', 'success');
+        showToast(_L('Imagem atualizada!', 'Image updated!', "¡Imagen actualizada!"), 'success');
     };
     reader.readAsDataURL(file);
     e.target.value = '';
@@ -4533,7 +4601,7 @@ function saveThumbProjectFile() {
     a.click();
     a.remove();
     setTimeout(() => URL.revokeObjectURL(url), 1000);
-    showToast(currentLang === 'pt' ? 'Projeto salvo (.json)!' : 'Project saved (.json)!', 'success');
+    showToast(_L('Projeto salvo (.json)!', 'Project saved (.json)!', "¡Proyecto guardado (.json)!"), 'success');
 }
 
 function openThumbProjectFile(e) {
@@ -4550,9 +4618,9 @@ function openThumbProjectFile(e) {
             renderThumbLayerList();
             syncThumbControlsToSelected();
             renderThumbCanvas();
-            showToast(currentLang === 'pt' ? 'Projeto carregado!' : 'Project loaded!', 'success');
+            showToast(_L('Projeto carregado!', 'Project loaded!', "¡Proyecto abierto!"), 'success');
         } catch (err) {
-            showToast(currentLang === 'pt' ? 'Arquivo de projeto inválido.' : 'Invalid project file.', 'error');
+            showToast(_L('Arquivo de projeto inválido.', 'Invalid project file.', "Archivo de proyecto no válido."), 'error');
         }
     };
     reader.readAsText(file);
@@ -4776,7 +4844,7 @@ function exportThumbPng() {
         a.remove();
         selectedThumbId = prevSelected;
         renderThumbCanvas();
-        showToast(currentLang === 'pt' ? 'Thumbnail PNG baixada!' : 'PNG thumbnail downloaded!', 'success');
+        showToast(_L('Thumbnail PNG baixada!', 'PNG thumbnail downloaded!', "¡Miniatura PNG descargada!"), 'success');
     });
 }
 
@@ -4953,13 +5021,13 @@ function populateThumbSelectors() {
 
     const prevChar = charSel.value;
     charSel.innerHTML =
-        `<option value="">${currentLang === 'pt' ? '— Escolher personagem —' : '— Choose character —'}</option>` +
+        `<option value="">${_L('— Escolher personagem —', '— Choose character —', "— Elige un personaje —")}</option>` +
         allChars.map(c => `<option value="${esc(c.id)}">[${c._roleLabel}] ${esc(nm(c))}</option>`).join('');
     if (prevChar) charSel.value = prevChar;
 
     const prevPerk = perkSel.value;
     perkSel.innerHTML =
-        `<option value="">${currentLang === 'pt' ? '— Escolher perk —' : '— Choose perk —'}</option>` +
+        `<option value="">${_L('— Escolher perk —', '— Choose perk —', "— Elige una habilidad —")}</option>` +
         allPerks.map(p => `<option value="${esc(p.id)}">[${p._roleLabel}] ${esc(nm(p))}</option>`).join('');
     if (prevPerk) perkSel.value = prevPerk;
 }
@@ -5030,7 +5098,7 @@ function addThumbImageFile(file, normPos = null) {
         thumbImgCache.delete(reader.result);
         selectThumbLayer(newImg.id);
         showToast(
-            currentLang === 'pt' ? `"${file.name}" adicionada ao canvas!` : `"${file.name}" added to canvas!`,
+            _L(`"${file.name}" adicionada ao canvas!`, `"${file.name}" added to canvas!`, `«${file.name}» se añadió al lienzo.`),
             'success'
         );
     };
@@ -5152,7 +5220,7 @@ else document.addEventListener('DOMContentLoaded', initTagDrawer);
    REROLAR SÓ UM ELEMENTO (personagem, perk, item/poder ou add-on)
    Respeita travas, filtros do acervo, tags e evita perk repetido na build.
    ========================================================================== */
-const _L = (pt, en) => (currentLang === 'pt' ? pt : en);
+function _L(pt, en, es = en) { return currentLang === 'pt' ? pt : currentLang === 'es' ? es : en; }
 const REROLL_STEPS = 9;
 
 // Pequena animação: vários valores aleatórios e o resultado final.
@@ -5177,17 +5245,17 @@ function animateReroll(candidate, onStep, onDone, beep, isAlive) {
 function itemRerollFactory(role, character, item, kind, n) {
     if (kind === 'item') {
         if (role === 'killer' && !getKillerPower(character)) {
-            return { error: _L('Esse killer não tem poder cadastrado.', 'This killer has no power registered.') };
+            return { error: _L('Esse killer não tem poder cadastrado.', 'This killer has no power registered.', "Este asesino no tiene poder registrado.") };
         }
         return { make: () => rollItem(role, character) || item || { ...EMPTY_ITEM } };
     }
     const src = role === 'survivor'
         ? ((findSurvItem(item && item.namePt) || {}).found)
         : getKillerPower(character);
-    if (!src) return { error: _L('Esse item não tem add-ons para rerrolar.', 'This item has no add-ons to reroll.') };
+    if (!src) return { error: _L('Esse item não tem add-ons para rerrolar.', 'This item has no add-ons to reroll.', "Este objeto no tiene accesorios que volver a sortear.") };
     const names = [0, 1].map(i => (item.addons && item.addons[i]) ? item.addons[i].namePt : null);
     const pool = addonPairs(src).filter(a => a.pt !== names[0] && a.pt !== names[1]);
-    if (!pool.length) return { error: _L('Não há outro add-on disponível.', 'No other add-on available.') };
+    if (!pool.length) return { error: _L('Não há outro add-on disponível.', 'No other add-on available.', "No hay otro accesorio disponible.") };
     return {
         make: () => {
             const nn = names.slice();
@@ -5201,7 +5269,7 @@ function rerollOne(kind, idx) {
     if (isSpinning) return;
     const cur = currentRollResult;
     if (!cur || cur.role !== currentRole) {
-        showToast(_L('Gire a roleta antes de rerrolar!', 'Spin the roulette before rerolling!'), 'error');
+        showToast(_L('Gire a roleta antes de rerrolar!', 'Spin the roulette before rerolling!', "¡Gira la ruleta antes de volver a sortear!"), 'error');
         return;
     }
     const role = cur.role;
@@ -5209,7 +5277,7 @@ function rerollOne(kind, idx) {
         || (kind === 'perk' && locks.perks[idx])
         || ((kind === 'item' || kind === 'addon') && locks.item);
     if (locked) {
-        showToast(_L('Esse slot está travado. Destrave para rerrolar.', 'This slot is locked. Unlock it to reroll.'), 'error');
+        showToast(_L('Esse slot está travado. Destrave para rerrolar.', 'This slot is locked. Unlock it to reroll.', "Esta casilla está bloqueada. Desbloquéala para volver a sortear."), 'error');
         return;
     }
 
@@ -5223,7 +5291,7 @@ function rerollOne(kind, idx) {
     if (kind === 'char') {
         const pool = chars.filter(c => !cur.character || c.id !== cur.character.id);
         if (!pool.length) {
-            showToast(_L('Não há outro personagem ativo no acervo.', 'No other active character in the pool.'), 'error');
+            showToast(_L('Não há outro personagem ativo no acervo.', 'No other active character in the pool.', "No hay otro personaje activo."), 'error');
             return;
         }
         parts.char = true;
@@ -5242,8 +5310,8 @@ function rerollOne(kind, idx) {
         const pool = perks.filter(p => !others.has(p.id) && p.id !== mine);
         if (!pool.length) {
             showToast(activeTags.size
-                ? _L('Poucos perks com essas tags. Remova alguma tag ou ative mais perks no acervo.', 'Not enough perks with these tags. Remove a tag or enable more perks in the pool.')
-                : _L('Não há outro perk ativo no acervo.', 'No other active perk in the pool.'), 'error');
+                ? _L('Poucos perks com essas tags. Remova alguma tag ou ative mais perks no acervo.', 'Not enough perks with these tags. Remove a tag or enable more perks in the pool.', "Hay pocas habilidades con esas etiquetas. Quita alguna etiqueta o activa más habilidades.")
+                : _L('Não há outro perk ativo no acervo.', 'No other active perk in the pool.', "No hay otra habilidad activa."), 'error');
             return;
         }
         parts.perks[idx] = true;
@@ -5273,7 +5341,7 @@ function rerollOne(kind, idx) {
             addToHistory(currentRollResult);
             announceBuild(currentRollResult);
             playBeepSound(880);
-            showToast(_L('Rerrolado!', 'Rerolled!'), 'success');
+            showToast(_L('Rerrolado!', 'Rerolled!', "¡Nuevo sorteo listo!"), 'success');
         },
         playBeepSound,
         () => currentRole === role
@@ -5286,19 +5354,19 @@ function updateRerollUI() {
         const b = $(id);
         if (!b) return;
         b.disabled = !!disabled;
-        const t = disabled ? _L('Destrave para rerrolar', 'Unlock to reroll') : label;
+        const t = disabled ? _L('Destrave para rerrolar', 'Unlock to reroll', "Desbloquea para volver a sortear") : label;
         b.title = t;
         b.setAttribute('aria-label', t);
     };
     const killer = currentRole === 'killer';
     set('rerollChar', locks.char, killer
-        ? _L('Rerrolar só o personagem (o poder muda junto)', 'Reroll only the character (the power changes too)')
-        : _L('Rerrolar só o personagem', 'Reroll only the character'));
-    [0, 1, 2, 3].forEach(i => set('rerollPerk' + i, locks.perks[i], _L('Rerrolar só este perk', 'Reroll only this perk')));
+        ? _L('Rerrolar só o personagem (o poder muda junto)', 'Reroll only the character (the power changes too)', "Volver a sortear solo el personaje (también cambia el poder)")
+        : _L('Rerrolar só o personagem', 'Reroll only the character', "Volver a sortear solo el personaje"));
+    [0, 1, 2, 3].forEach(i => set('rerollPerk' + i, locks.perks[i], _L('Rerrolar só este perk', 'Reroll only this perk', "Volver a sortear solo esta habilidad")));
     set('rerollItem', locks.item, killer
-        ? _L('Rerrolar os add-ons do poder', 'Reroll the power add-ons')
-        : _L('Rerrolar só o item (e add-ons)', 'Reroll only the item (and add-ons)'));
-    [1, 2].forEach(n => set('rerollAddon' + n, locks.item, _L('Rerrolar só este add-on', 'Reroll only this add-on')));
+        ? _L('Rerrolar os add-ons do poder', 'Reroll the power add-ons', "Volver a sortear los accesorios del poder")
+        : _L('Rerrolar só o item (e add-ons)', 'Reroll only the item (and add-ons)', "Volver a sortear solo el objeto y sus accesorios"));
+    [1, 2].forEach(n => set('rerollAddon' + n, locks.item, _L('Rerrolar só este add-on', 'Reroll only this add-on', "Volver a sortear solo este accesorio")));
 }
 
 
@@ -5384,27 +5452,27 @@ function shortcutsHelpHtml() {
     return `
     <div class="bd-keys-card" tabindex="-1">
         <div class="bd-keys-head">
-            <h2 id="bdKeysTitle">${_L('Atalhos de teclado', 'Keyboard shortcuts')}</h2>
-            <button type="button" class="bd-btn bd-btn-sm" data-keys-close onclick="toggleShortcutsHelp(false)" aria-label="${_L('Fechar', 'Close')}"><i class="fa-solid fa-xmark"></i></button>
+            <h2 id="bdKeysTitle">${_L('Atalhos de teclado', 'Keyboard shortcuts', "Atajos de teclado")}</h2>
+            <button type="button" class="bd-btn bd-btn-sm" data-keys-close onclick="toggleShortcutsHelp(false)" aria-label="${_L('Fechar', 'Close', "Cerrar")}"><i class="fa-solid fa-xmark"></i></button>
         </div>
-        <div class="bd-keys-group">${_L('Roleta e Roleta de Classes', 'Roulette and Class Roulette')}</div>
-        ${row(kb(_L('Espaço', 'Space')) + ' ' + kb('R'), _L('Girar a roleta', 'Spin the roulette'))}
-        ${row(kb('1') + '–' + kb('4'), _L('Travar / destravar o perk', 'Lock / unlock the perk'))}
-        ${row(kb('C'), _L('Travar o personagem', 'Lock the character'))}
-        ${row(kb('I'), _L('Travar o item (Survivor)', 'Lock the item (Survivor)'))}
-        ${row(kb('Shift') + '+' + kb('1') + '–' + kb('4'), _L('Rerrolar só aquele perk', 'Reroll only that perk'))}
-        ${row(kb('Shift') + '+' + kb('C'), _L('Rerrolar só o personagem', 'Reroll only the character'))}
-        ${row(kb('Shift') + '+' + kb('I'), _L('Rerrolar item / add-ons', 'Reroll item / add-ons'))}
-        ${row(kb('S'), _L('Salvar build', 'Save build'))}
-        ${row(kb('F'), _L('Favoritar o sorteio atual (só na Roleta)', 'Favorite the current roll (Roulette only)'))}
-        ${row(kb('Q'), _L('Alternar Survivor / Killer', 'Switch Survivor / Killer'))}
+        <div class="bd-keys-group">${_L('Roleta e Roleta de Classes', 'Roulette and Class Roulette', "Ruleta y ruleta de clases")}</div>
+        ${row(kb(_L('Espaço', 'Space', "Espacio")) + ' ' + kb('R'), _L('Girar a roleta', 'Spin the roulette', "Girar la ruleta"))}
+        ${row(kb('1') + '–' + kb('4'), _L('Travar / destravar o perk', 'Lock / unlock the perk', "Bloquear o desbloquear la habilidad"))}
+        ${row(kb('C'), _L('Travar o personagem', 'Lock the character', "Bloquear el personaje"))}
+        ${row(kb('I'), _L('Travar o item (Survivor)', 'Lock the item (Survivor)', "Bloquear el objeto (superviviente)"))}
+        ${row(kb('Shift') + '+' + kb('1') + '–' + kb('4'), _L('Rerrolar só aquele perk', 'Reroll only that perk', "Volver a sortear solo esa habilidad"))}
+        ${row(kb('Shift') + '+' + kb('C'), _L('Rerrolar só o personagem', 'Reroll only the character', "Volver a sortear solo el personaje"))}
+        ${row(kb('Shift') + '+' + kb('I'), _L('Rerrolar item / add-ons', 'Reroll item / add-ons', "Volver a sortear objeto y accesorios"))}
+        ${row(kb('S'), _L('Salvar build', 'Save build', "Guardar configuración"))}
+        ${row(kb('F'), _L('Favoritar o sorteio atual (só na Roleta)', 'Favorite the current roll (Roulette only)', "Añadir el sorteo a favoritos (solo ruleta)"))}
+        ${row(kb('Q'), _L('Alternar Survivor / Killer', 'Switch Survivor / Killer', "Cambiar entre superviviente y asesino"))}
         <div class="bd-keys-group">Squad</div>
-        ${row(kb(_L('Espaço', 'Space')) + ' ' + kb('R'), _L('Sortear o squad', 'Roll the squad'))}
-        ${row(kb('S'), _L('Salvar squad', 'Save squad'))}
-        <div class="bd-keys-group">${_L('Geral', 'General')}</div>
-        ${row(kb('?') + ' ' + kb('H'), _L('Abrir / fechar esta ajuda', 'Open / close this help'))}
-        ${row(kb('Esc'), _L('Fechar', 'Close'))}
-        <p class="bd-hint" style="margin-top:.9rem">${_L('Os atalhos não funcionam enquanto você digita em um campo de texto.', 'Shortcuts are off while you type in a text field.')}</p>
+        ${row(kb(_L('Espaço', 'Space', "Espacio")) + ' ' + kb('R'), _L('Sortear o squad', 'Roll the squad', "Sortear el escuadrón"))}
+        ${row(kb('S'), _L('Salvar squad', 'Save squad', "Guardar escuadrón"))}
+        <div class="bd-keys-group">${_L('Geral', 'General', "General")}</div>
+        ${row(kb('?') + ' ' + kb('H'), _L('Abrir / fechar esta ajuda', 'Open / close this help', "Abrir o cerrar esta ayuda"))}
+        ${row(kb('Esc'), _L('Fechar', 'Close', "Cerrar"))}
+        <p class="bd-hint" style="margin-top:.9rem">${_L('Os atalhos não funcionam enquanto você digita em um campo de texto.', 'Shortcuts are off while you type in a text field.', "Los atajos se desactivan al escribir en un campo.")}</p>
     </div>`;
 }
 
@@ -5496,7 +5564,7 @@ function announceBuild(res) {
     setTimeout(() => {
         el.textContent = _L(
             `Loadout: ${nm(res.character)}. Perks: ${perks}. Item: ${nm(it)}.`,
-            `Loadout: ${nm(res.character)}. Perks: ${perks}. Item: ${nm(it)}.`);
+            `Loadout: ${nm(res.character)}. Perks: ${perks}. Item: ${nm(it)}.`, `Configuración: ${nm(res.character)}. Habilidades: ${perks}. Objeto: ${nm(it)}.`);
     }, 50);
 }
 
@@ -5520,17 +5588,17 @@ function syncTabA11y() {
 function applyA11yLabels() {
     const set = (id, attr, val) => { const el = $(id); if (el) el.setAttribute(attr, val); };
     const skip = $('skipLink');
-    if (skip) skip.textContent = _L('Pular para o conteúdo', 'Skip to content');
-    set('mainNav', 'aria-label', _L('Seções do app', 'App sections'));
-    set('langPtBtn', 'aria-label', _L('Português', 'Portuguese'));
+    if (skip) skip.textContent = _L('Pular para o conteúdo', 'Skip to content', "Saltar al contenido");
+    set('mainNav', 'aria-label', _L('Seções do app', 'App sections', "Secciones de la aplicación"));
+    set('langPtBtn', 'aria-label', _L('Português', 'Portuguese', "Portugués"));
     set('langEnBtn', 'aria-label', 'English');
     set('langPtBtn', 'aria-pressed', currentLang === 'pt' ? 'true' : 'false');
     set('langEnBtn', 'aria-pressed', currentLang === 'en' ? 'true' : 'false');
-    set('btnShortcuts', 'title', _L('Atalhos de teclado (?)', 'Keyboard shortcuts (?)'));
-    set('btnShortcuts', 'aria-label', _L('Atalhos de teclado', 'Keyboard shortcuts'));
-    set('btnSpin', 'title', _L('Atalho: Espaço ou R', 'Shortcut: Space or R'));
+    set('btnShortcuts', 'title', _L('Atalhos de teclado (?)', 'Keyboard shortcuts (?)', "Atajos de teclado (?)"));
+    set('btnShortcuts', 'aria-label', _L('Atalhos de teclado', 'Keyboard shortcuts', "Atajos de teclado"));
+    set('btnSpin', 'title', _L('Atalho: Espaço ou R', 'Shortcut: Space or R', "Atajo: Espacio o R"));
     const th = document.querySelector('[onclick="toggleTheme()"]');
-    if (th) th.setAttribute('aria-label', _L('Alternar tema claro/escuro', 'Toggle light/dark theme'));
+    if (th) th.setAttribute('aria-label', _L('Alternar tema claro/escuro', 'Toggle light/dark theme', "Cambiar entre tema claro y oscuro"));
 }
 
 // Ícones decorativos escondidos do leitor, imagens com alt vazio e botões só-ícone com nome
@@ -5735,21 +5803,15 @@ function initA11y() {
     function cfText() {
         const pt = (typeof currentLang === 'undefined' ? 'pt' : currentLang) === 'pt';
         return {
-            handle: pt ? 'Gostou? Pague um cafezinho' : 'Enjoyed it? Buy me a coffee',
-            modalTitle: pt
-                ? 'Quer pagar um cafezinho para o Astofer?'
-                : 'Want to buy Astofer a coffee?',
-            modalSub: pt
-                ? 'O projeto te ajudou em algo? Leia o Qrcode abaixo e deixe uma doação.'
-                : 'Did this project help you? Scan the QR code below and leave a donation.',
-            urlLabel: pt ? 'Link do widget LivePix' : 'LivePix widget link',
+            handle: _L('Gostou? Pague um cafezinho', 'Enjoyed it? Buy me a coffee', "¿Te gustó? Invítame a un café"),
+            modalTitle: _L('Quer pagar um cafezinho para o Astofer?', 'Want to buy Astofer a coffee?', "¿Quieres invitar a Astofer a un café?"),
+            modalSub: _L('O projeto te ajudou em algo? Leia o Qrcode abaixo e deixe uma doação.', 'Did this project help you? Scan the QR code below and leave a donation.', "Si el proyecto te ayudó, escanea el código QR para hacer una donación."),
+            urlLabel: _L('Link do widget LivePix', 'LivePix widget link', "Enlace del widget de LivePix"),
             urlPlaceholder: 'https://...',
-            openBtn: pt ? 'Abrir' : 'Open',
-            emptyWidget: pt
-                ? 'QR Code não encontrado.'
-                : 'QR Code not found.',
-            closeBtn: pt ? 'Fechar' : 'Close',
-            rights: pt ? 'todos os direitos reservados' : 'all rights reserved'
+            openBtn: _L('Abrir', 'Open', "Abrir"),
+            emptyWidget: _L('QR Code não encontrado.', 'QR Code not found.', "No se encontró el código QR."),
+            closeBtn: _L('Fechar', 'Close', "Cerrar"),
+            rights: _L('todos os direitos reservados', 'all rights reserved', "todos los derechos reservados")
         };
     }
 

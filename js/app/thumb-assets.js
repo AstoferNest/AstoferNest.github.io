@@ -73,7 +73,7 @@
         const custom = (customEntries || []).filter(e => e.category === 'perk' && (e.role === 'killer') === (role === 'killer'));
         return [...(base || []), ...custom].map(p => ({
             kind: 'perk', key: 'perk:' + p.id, name: nm(p), alt: p.namePt === p.nameEn ? '' : (currentLang === 'pt' ? p.nameEn : p.namePt),
-            group: p.charName && p.charName.toLowerCase() !== GENERAL_NAME ? (currentLang === 'pt' ? p.charName : (p.charNameEn || p.charName)) : (currentLang === 'pt' ? 'Perks gerais' : 'General perks'),
+            group: p.charName && p.charName.toLowerCase() !== GENERAL_NAME ? _L(p.charName, p.charNameEn || p.charName, p.charNameEs || p.charName) : (_L('Perks gerais', 'General perks', "Habilidades generales")),
             cands: entryImgs(p), fa: p.icon || 'fa-shield', framed: true, ptb: !!p.ptb
         }));
     }
@@ -89,7 +89,7 @@
         }));
     }
 
-    const survTypeLabel = tipo => currentLang === 'pt' ? tipo : (ITEM_TYPE_EN[tipo] || tipo);
+    const survTypeLabel = tipo => _L(tipo, ITEM_TYPE_EN[tipo] || tipo, ITEM_TYPE_ES[tipo] || tipo);
 
     function getSurvItems() {
         const out = [];
@@ -132,7 +132,7 @@
                     if (seen.has(rel)) return;
                     seen.add(rel);
                     out.push({
-                        kind: 'addon', key: 'sa:' + rel, name: currentLang === 'pt' ? a.pt : a.en, alt: '',
+                        kind: 'addon', key: 'sa:' + rel, name: nm(addonEntry(a, '')), alt: '',
                         group: itemLabel(it), cands: imgPaths(rel), fa: 'fa-puzzle-piece'
                     });
                 });
@@ -151,7 +151,7 @@
                     if (seen.has(rel)) return;
                     seen.add(rel);
                     out.push({
-                        kind: 'addon', key: 'ka:' + rel, name: currentLang === 'pt' ? a.pt : a.en, alt: '',
+                        kind: 'addon', key: 'ka:' + rel, name: nm(addonEntry(a, '')), alt: '',
                         group: killerName, cands: imgPaths(rel), fa: 'fa-puzzle-piece'
                     });
                 });
