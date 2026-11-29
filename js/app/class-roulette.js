@@ -86,11 +86,11 @@
 
     // ---------- Pools ----------
     function pools(role) {
-        const all = perksByRole(role).filter(p => !excludedPerks.has(p.id) && (includePtb() || !isPtb(p)));
-        return SLOTS[role].map(s => all.filter(p => classOf(p, role) === s.k));
+        const all = RouletteRules.eligible(perksByRole(role), excludedPerks, includePtb(), isPtb);
+        return RouletteRules.classPools(all, SLOTS[role].map(slot => slot.k), perk => classOf(perk, role));
     }
     function chars(role) {
-        return charsByRole(role).filter(c => !excludedCharacters.has(c.id) && (includePtb() || !isPtb(c)));
+        return RouletteRules.eligible(charsByRole(role), excludedCharacters, includePtb(), isPtb);
     }
 
     // ---------- Textos ----------
@@ -607,7 +607,7 @@
             beep(300 + (22 - steps) * 15);
 
             const character = rollChar ? pick(cl) : fixedChar;
-            const perks = slots.map((s, i) => rollSlots[i] ? pick(pl[i]) : prev.perks[i]);
+            const perks = RouletteRules.drawClassPerks(pl, rollSlots, prev?.perks);
             const item = keepItem || rollItem(role, character) || EMPTY_ITEM;
 
             crResult = { role, character, perks, item, classes: slots.map(s => s.k), date: new Date().toLocaleDateString() };

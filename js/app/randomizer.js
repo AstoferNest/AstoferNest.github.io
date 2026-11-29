@@ -112,8 +112,7 @@ const perkSlug = s => s.toString().toLowerCase().normalize('NFD').replace(/ /g, 
 const charPhotoSlug = s => s.toLowerCase().replace(/\s+/g, '-');
 const cleanChar = c => c.replace(/Perk ensinável de /gi, '').trim();
 const cleanCharEn = c => (c || '').replace(/Teachable perk (of|from) /gi, '').trim();
-const pick = arr => arr[Math.floor(Math.random() * arr.length)];
-const shuffle = arr => [...arr].sort(() => 0.5 - Math.random());
+const { pick, shuffle } = RouletteRules;
 
 // helpers novos
 const $ = id => document.getElementById(id);
@@ -239,28 +238,20 @@ function addonDetailsFor(addon, character) {
 
 // Sobrevivente: item aleatório + 2 addons. Killer: poder do personagem sorteado + 2 addons dele.
 function rollItem(role, character) {
-    if (role === 'survivor') {
-        const tipos = Object.keys(itemsData.surv);
-        if (!tipos.length) return null;
-        const tipo = pick(tipos);
-        const item = pick(itemsData.surv[tipo]);
-        return {
-            namePt: item.nome, nameEs: item.nome_es,
-            nameEn: item.nome_en || item.nome,
-            rel: 'itens/surv/' + fmt(item.nome) + '.png',
-            icon: ITEM_TYPE_ICON[tipo] || 'fa-toolbox',
-            addons: shuffle(addonPairs(item)).slice(0, 2).map(a => addonEntry(a, 'itens/surv/complementos/'))
-        };
-    }
-    const entry = itemsData.kill[character.namePt.toLowerCase().trim()];
-    if (!entry || !entry[0]) return null;
-    const poder = entry[0];
+    const key = character?.namePt.toLowerCase().trim();
+    const draw = RouletteRules.drawItem(role, key, itemsData.surv, itemsData.kill);
+    if (!draw) return null;
+    const { item, type, addonIndices } = draw;
+    const survivor = role === 'survivor';
+    const pairs = addonPairs(item);
+    const prefix = survivor ? 'itens/surv/complementos/' : 'itens/kill/' + fmt(character.namePt) + '/';
     return {
-        namePt: poder.nome, nameEs: poder.nome_es,
-        nameEn: poder.nome_en || poder.nome,
-        rel: 'itens/kill/poderes/' + fmt(poder.nome) + '.png',
-        icon: 'fa-skull',
-        addons: shuffle(addonPairs(poder)).slice(0, 2).map(a => addonEntry(a, 'itens/kill/' + fmt(character.namePt) + '/'))
+        namePt: item.nome,
+        nameEn: item.nome_en || item.nome,
+        nameEs: item.nome_es,
+        rel: (survivor ? 'itens/surv/' : 'itens/kill/poderes/') + fmt(item.nome) + '.png',
+        icon: survivor ? ITEM_TYPE_ICON[type] || 'fa-toolbox' : 'fa-skull',
+        addons: addonIndices.map(i => addonEntry(pairs[i], prefix))
     };
 }
 
@@ -1349,9 +1340,9 @@ function spinRoulette() {
     const prev = (currentRollResult && currentRollResult.role === currentRole) ? currentRollResult : null;
     if (!prev) resetLocks();
 
-     const availableChars = getActiveCharacters().filter(c => !excludedCharacters.has(c.id) && (includePtb() || !isPtb(c)));
+     const availableChars = RouletteRules.eligible(getActiveCharacters(), excludedCharacters, includePtb(), isPtb);
     // Roleta temática: só entram perks que tenham as tags marcadas
-     const availablePerks = getActivePerks().filter(p => !excludedPerks.has(p.id) && matchesTags(p) && (includePtb() || !isPtb(p)));
+     const availablePerks = RouletteRules.eligible(getActivePerks(), excludedPerks, includePtb(), isPtb, matchesTags);
 
     const rollChar = chkChar && !locks.char;
     const rollSlots = [0, 1, 2, 3].map(i => chkPerks && !locks.perks[i]);
@@ -1376,20 +1367,14 @@ function spinRoulette() {
     }
 
     // Perks: slots fixos mantêm o anterior; slots sem anterior são preenchidos uma vez só
-    const fixedPerks = [0, 1, 2, 3].map(i => (!rollSlots[i] && prev && prev.perks[i]) ? prev.perks[i] : null);
-    const rollIdx = [0, 1, 2, 3].filter(i => rollSlots[i]);
-    const fillIdx = [0, 1, 2, 3].filter(i => !rollSlots[i] && !fixedPerks[i]);
-    const keptIds = new Set(fixedPerks.filter(Boolean).map(p => p.id));
-    const pool = availablePerks.filter(p => !keptIds.has(p.id));
-    if (pool.length < rollIdx.length + fillIdx.length) {
+    const perkPlan = RouletteRules.planPerks(availablePerks, prev?.perks, rollSlots);
+    if (!perkPlan) {
         showToast(activeTags.size
             ? (_L('Poucos perks com essas tags. Remova alguma tag ou ative mais perks no acervo.', 'Not enough perks with these tags. Remove a tag or enable more perks in the pool.', "Hay pocas habilidades con esas etiquetas. Quita alguna etiqueta o activa más habilidades."))
             : "Selecione mais perks ativos no acervo!", "error");
         return;
     }
-    const fillPicks = shuffle(pool).slice(0, fillIdx.length);
-    fillIdx.forEach((slot, k) => { fixedPerks[slot] = fillPicks[k]; });
-    const rollPool = pool.filter(p => !fillPicks.includes(p));
+    const { fixed: fixedPerks, rollingSlots: rollIdx, rollPool, final: finalPerks } = perkPlan;
 
     const keepItem = !rollItemFlag && prev ? prev.item : null;
     const parts = { char: rollChar, perks: rollSlots, items: rollItemFlag };
@@ -1402,9 +1387,6 @@ function spinRoulette() {
     let steps = 22;
     let speed = 50;
     const cycleOrder = shuffle(rollPool);
-    const finalPicks = shuffle(rollPool).slice(0, rollIdx.length);
-    const finalPerks = [0, 1, 2, 3].map(i => rollSlots[i] ? finalPicks[rollIdx.indexOf(i)] : fixedPerks[i]);
-
     function step() {
         const isLastThree = steps <= 3;
         const turn = 22 - steps;
@@ -3493,99 +3475,15 @@ function confirmSaveSelectedSquadBuilds() {
     );
 }
 
-function rollSurvivorItemForSquad(character) {
-    const prevRole = currentRole;
-    currentRole = 'survivor';
-    const rolled = rollItem('survivor', character);
-    currentRole = prevRole;
-    return rolled || { ...EMPTY_ITEM };
-}
-
 function getSquadPools() {
-    const chars = [
-        ...initialData.survivors,
-        ...customEntries.filter(e => e.category === 'character' && e.role === 'survivor')
-    ].filter(c => !excludedCharacters.has(c.id) && (includePtb() || !isPtb(c)));
-
-    const perks = [
-        ...initialData.survivorPerks,
-        ...customEntries.filter(e => e.category === 'perk' && e.role === 'survivor')
-    ].filter(p => !excludedPerks.has(p.id) && matchesTags(p) && (includePtb() || !isPtb(p)));
-
+    const chars = RouletteRules.eligible(getActiveCharacters('survivor'), excludedCharacters, includePtb(), isPtb);
+    const perks = RouletteRules.eligible(getActivePerks('survivor'), excludedPerks, includePtb(), isPtb, matchesTags);
     return { chars, perks };
 }
 
 function generateSquadOnce(chars, perks, uniqueAcrossSquad, prevSquad = null) {
-    const usedCharIds = new Set();
-    const usedPerkIds = new Set();
-
-    // Primeiro preserva tudo que estiver travado com cadeado
-    if (prevSquad && prevSquad.length === 4) {
-        for (let s = 0; s < 4; s++) {
-            const lk = squadLocks[s];
-            const prevM = prevSquad[s];
-            if (!prevM) continue;
-            if (lk.char && prevM.character) usedCharIds.add(prevM.character.id);
-            if (uniqueAcrossSquad && prevM.perks) {
-                prevM.perks.forEach((p, pIdx) => {
-                    if (lk.perks[pIdx] && p) usedPerkIds.add(p.id);
-                });
-            }
-        }
-    }
-
-    const squad = [];
-
-    for (let slot = 0; slot < 4; slot++) {
-        const lk = squadLocks[slot];
-        const prevM = (prevSquad && prevSquad[slot]) ? prevSquad[slot] : null;
-
-        let character;
-        if (lk.char && prevM && prevM.character) {
-            character = prevM.character;
-        } else {
-            let charPool = chars.filter(c => !usedCharIds.has(c.id));
-            if (!charPool.length) charPool = [...chars];
-            character = pick(charPool);
-            if (chars.length >= 4) usedCharIds.add(character.id);
-        }
-
-        const fixedPerks = [0, 1, 2, 3].map(pIdx =>
-            (lk.perks[pIdx] && prevM && prevM.perks && prevM.perks[pIdx]) ? prevM.perks[pIdx] : null
-        );
-        const rollCount = fixedPerks.filter(x => !x).length;
-
-        let perkPool = uniqueAcrossSquad
-            ? perks.filter(p => !usedPerkIds.has(p.id))
-            : [...perks];
-        const keptIds = new Set(fixedPerks.filter(Boolean).map(p => p.id));
-        perkPool = perkPool.filter(p => !keptIds.has(p.id));
-
-        if (perkPool.length < rollCount) {
-            perkPool = [...perks].filter(p => !keptIds.has(p.id));
-        }
-
-        const rolledSlice = shuffle(perkPool).slice(0, rollCount);
-        let rPtr = 0;
-        const pickedPerks = fixedPerks.map(fp => fp || rolledSlice[rPtr++]);
-
-        if (uniqueAcrossSquad) {
-            pickedPerks.forEach(p => { if (p) usedPerkIds.add(p.id); });
-        }
-
-        const item = (lk.item && prevM && prevM.item)
-            ? prevM.item
-            : rollSurvivorItemForSquad(character);
-
-        squad.push({
-            player: slot + 1,
-            character,
-            perks: pickedPerks,
-            item
-        });
-    }
-
-    return squad;
+    return RouletteRules.drawSquad(chars, perks, squadLocks, prevSquad, uniqueAcrossSquad,
+        character => rollItem('survivor', character) || { ...EMPTY_ITEM });
 }
 
 function toggleSquadLock(playerIdx, kind, perkIdx = 0) {
@@ -5370,8 +5268,8 @@ function rerollOne(kind, idx) {
     }
 
     // Mesmos filtros do spinRoulette: acervo, tags e conteúdo Ptb
-    const chars = getActiveCharacters().filter(c => !excludedCharacters.has(c.id) && (includePtb() || !isPtb(c)));
-    const perks = getActivePerks().filter(p => !excludedPerks.has(p.id) && matchesTags(p) && (includePtb() || !isPtb(p)));
+    const chars = RouletteRules.eligible(getActiveCharacters(), excludedCharacters, includePtb(), isPtb);
+    const perks = RouletteRules.eligible(getActivePerks(), excludedPerks, includePtb(), isPtb, matchesTags);
 
     const parts = { char: false, perks: [false, false, false, false], items: false };
     let candidate;
