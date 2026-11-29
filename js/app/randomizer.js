@@ -1,4 +1,6 @@
-let currentLang = localStorage.getItem('dbd_lang') || 'pt';
+const languageCodes = { pt: 'pt-BR', en: 'en', es: 'es' };
+let currentLang = localStorage.getItem('dbd_lang');
+if (!Object.hasOwn(languageCodes, currentLang)) currentLang = 'pt';
 let currentTheme = localStorage.getItem('dbd_theme') || 'dark';
 let currentRole = 'survivor'; // 'survivor' or 'killer'
 let currentViewMode = 'icon'; // 'icon' or 'list'
@@ -116,7 +118,8 @@ const shuffle = arr => [...arr].sort(() => 0.5 - Math.random());
 const $ = id => document.getElementById(id);
 const esc = s => (s == null ? '' : String(s)).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const norm = s => (s || '').toString().toLowerCase().normalize('NFD').replace(/\p{Diacritic}/gu, '').trim();
-const nm = o => (currentLang === 'pt' ? o.namePt : o.nameEn);
+const nm = o => currentLang === 'pt' ? (o.localizedNamePt || o.namePt) : (currentLang === 'es' ? o.nameEs : o.nameEn) || o.nameEn || o.namePt;
+const descriptionFor = o => currentLang === 'pt' ? o.desc : (currentLang === 'es' ? o.descEs : o.descEn) || o.descEn || o.desc;
 const slugId = s => norm(s).replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '') || 'build';
 
 // rel = caminho relativo a css/img/ ; devolve [local, remoto]
@@ -160,6 +163,8 @@ function buildPerks(perks, role) {
             charNameEn: cleanCharEn(p.character_en) || c,
             desc: p.descricao || '',
             descEn: p.descricao_en || '',
+            nameEs: p.perk_name_es,
+            descEs: p.descricao_es,
             ptb: p.ptb === true,     
             classe: p.classe_rpg || '',
             tags: Array.isArray(p.tags) ? p.tags : null,   // opcional: sobrescreve a detecção automática de tags
@@ -206,8 +211,21 @@ const ITEM_TYPE_EN = {
 const itemLabel = it => currentLang === 'pt' ? it.nome : (it.nome_en || it.nome);
 const addonPairs = it => (it.complementos || []).map((pt, i) => ({
     pt,
-    en: (it.complementos_en && it.complementos_en[i]) || pt
+    en: it.complementos_en?.[i] || pt,
+    translations: it.complementos_traducoes?.[i]?.traducoes
 }));
+
+function addonEntry(pair, prefix) {
+    const texts = pair.translations;
+    return {
+        namePt: pair.pt, localizedNamePt: texts?.['pt-BR']?.nome, nameEn: texts?.en?.nome || pair.en,
+        nameEs: texts?.es?.nome,
+        desc: texts?.['pt-BR']?.descricao,
+        descEn: texts?.en?.descricao,
+        descEs: texts?.es?.descricao,
+        rel: prefix + fmt(pair.pt) + '.png'
+    };
+}
 
 // Sobrevivente: item aleatório + 2 addons. Killer: poder do personagem sorteado + 2 addons dele.
 function rollItem(role, character) {
@@ -221,11 +239,7 @@ function rollItem(role, character) {
             nameEn: item.nome_en || item.nome,
             rel: 'itens/surv/' + fmt(item.nome) + '.png',
             icon: ITEM_TYPE_ICON[tipo] || 'fa-toolbox',
-            addons: shuffle(addonPairs(item)).slice(0, 2).map(a => ({
-                namePt: a.pt,
-                nameEn: a.en,
-                rel: 'itens/surv/complementos/' + fmt(a.pt) + '.png'
-            }))
+            addons: shuffle(addonPairs(item)).slice(0, 2).map(a => addonEntry(a, 'itens/surv/complementos/'))
         };
     }
     const entry = itemsData.kill[character.namePt.toLowerCase().trim()];
@@ -236,11 +250,7 @@ function rollItem(role, character) {
         nameEn: poder.nome_en || poder.nome,
         rel: 'itens/kill/poderes/' + fmt(poder.nome) + '.png',
         icon: 'fa-skull',
-        addons: shuffle(addonPairs(poder)).slice(0, 2).map(a => ({
-            namePt: a.pt,
-            nameEn: a.en,
-            rel: 'itens/kill/' + fmt(character.namePt) + '/' + fmt(a.pt) + '.png'
-        }))
+        addons: shuffle(addonPairs(poder)).slice(0, 2).map(a => addonEntry(a, 'itens/kill/' + fmt(character.namePt) + '/'))
     };
 }
 
@@ -495,12 +505,121 @@ const i18n = {
         dailyChallengesTitle: "Today's 5 Challenges",
         dailyPoolBadge: "100 challenges · 5 per day",    
         navThumb: "Thumbmaker",
+    },
+    es: {
+        subtitle: "Generador de configuraciones de Dead by Daylight para streamers",
+        navRandomizer: "Ruleta",
+        navFeatured: "Configuraciones destacadas",
+        navBuilder: "Crear configuración",
+        navPool: "Contenido",
+        navPerks: "Todas las habilidades",
+        pgTitle: "Todas las habilidades",
+        pgSub: "Explora las habilidades del juego por rol.",
+        navSaved: "Configuraciones guardadas",
+        navAdmin: "Registro y administración",
+        lblConfigTitle: "Ajustes de la ruleta",
+        btnResetFilters: "Restablecer filtros",
+        lblRole: "Rol",
+        lblIncludeOptions: "Elementos de la ruleta",
+        optCharacter: "Sortear personaje",
+        optPerks: "Sortear habilidades (4)",
+        optItems: "Objeto / Poder y accesorios",
+        lblSoundEffect: "Sonido de la ruleta",
+        lblSpinBtn: "GIRAR LA RULETA",
+        lblResultHeader: "Resultado del sorteo",
+        btnSaveBuild: "Guardar configuración",
+        btnExportBuild: "Exportar configuración",
+        lblPerksHeader: "Habilidades equipadas",
+        lblItemTitle: "Objeto / Poder",
+        txtTip: "En la pestaña Contenido puedes desactivar personajes o habilidades.",
+        lblPoolTitle: "Contenido y filtros",
+        lblPoolSub: "Haz clic en retratos o habilidades para activarlos o desactivarlos. Los elementos grises con ✕ quedan fuera del sorteo.",
+        txtModeIcon: "Iconos / Retratos",
+        txtModeList: "Lista simplificada",
+        btnSelectAll: "Seleccionar todo",
+        btnDeselectAll: "Deseleccionar todo",
+        lblPoolCharacters: "Personajes activos",
+        txtSavedBuildsTitle: "Configuraciones guardadas",
+        txtSavedBuildsSub: "Tus configuraciones favoritas guardadas en este navegador.",
+        btnExportJson: "Exportar JSON",
+        btnImportJson: "Importar configuración",
+        txtAdminTitle: "Registro y gestión del repositorio",
+        txtAdminSub: "Registra habilidades y objetos y descarga la base JSON para GitHub.",
+        btnExportDatabase: "Descargar JSON del repositorio",
+        txtAdminFormTitle: "Registrar elemento",
+        btnAddSubmit: "Registrar",
+        txtCustomEntriesTitle: "Elementos registrados en este navegador",
+        lblImportTitle: "Importar configuración compartida",
+        lblImportDesc: "Pega el JSON de la configuración exportada.",
+        fTitle: "Configuraciones destacadas",
+        fSub: "Filtra las configuraciones recomendadas, míralas en la ruleta o guárdalas.",
+        fLblType: "Tipo de configuración",
+        fLblRole: "Rol",
+        fLblSearch: "Buscar",
+        bldTitle: "Crear configuración manual",
+        bldSub: "Elige personaje, cuatro habilidades y un objeto o poder. Después guarda la configuración.",
+        bldLblChar: "Personaje",
+        bldLblItem: "Objeto",
+        bldLblPower: "Poder del personaje",
+        bldLblAddon1: "Accesorio 1",
+        bldLblAddon2: "Accesorio 2",
+        bldLblName: "Nombre de la configuración (opcional)",
+        bldBtnSave: "Guardar configuración",
+        bldBtnShow: "Ver en la ruleta",
+        bldBtnClear: "Limpiar",
+        bldPreviewTitle: "Vista previa",
+        lblCurator: "Modo de edición de configuraciones destacadas",
+        lblCuratorHint: "Crea la configuración, añade sus datos al borrador y descarga el JSON para subirlo a la carpeta json/ de tu servidor.",
+        fLblName: "Nombre de la configuración",
+        fLblTypeInput: "Tipo",
+        fLblSource: "Fuente",
+        fLblUrl: "Enlace de la fuente (opcional)",
+        fBtnAdd: "Añadir al borrador",
+        fLblIncludeServer: "Incluir configuraciones ya publicadas",
+        fBtnDownload: "Descargar builds-destaque.json",
+        fBtnCopy: "Copiar JSON",
+        fBtnClearDrafts: "Limpiar borrador",
+        btnShareImage: "Imagen",
+        histTitle: "Historial de sorteos",
+        histClear: "Limpiar historial",
+        btnSavePool: "Guardar selección",
+        btnClearPool: "Borrar selección guardada",
+        obsTitle: "Overlay de OBS",
+        obsHint: "Añade cada enlace como fuente de navegador en OBS. Al cargar la página se sortea otra configuración. Haz clic o pulsa R para volver a sortear.",
+        obsLblSurv: "Enlace de superviviente",
+        obsLblKill: "Enlace de asesino",
+        obsOptSpin: "Animación de la ruleta",
+        obsOptNames: "Mostrar nombres",
+        obsLblScale: "Tamaño",
+        obsLblLayout: "Diseño",
+        obsLblAuto: "Sorteo automático cada (s, 0 = desactivado)",
+        imgTitle: "Imagen de la configuración",
+        imgBtnDownload: "Descargar PNG",
+        imgBtnCopy: "Copiar imagen",
+        tagTitle: "Filtrar por etiquetas",
+        tagClear: "Limpiar etiquetas",
+        tagModeAny: "Cualquier etiqueta",
+        tagModeAll: "Todas las etiquetas",
+        optPtb: "Incluir PTB",
+        navSquad: "Modo escuadrón",
+        squadTitle: "Modo escuadrón",
+        squadSub: "Sortea cuatro supervivientes con personaje, habilidades y objeto. Puedes evitar repetir habilidades entre jugadores.",
+        lblSquadUniquePerks: "Evitar habilidades duplicadas entre jugadores",
+        lblSpinSquad: "SORTEAR ESCUADRÓN",
+        lblSaveSquad: "Guardar escuadrón",
+        lblShareSquadImage: "Imagen",
+        navDaily: "Desafíos diarios",
+        btnDailySurvToRoulette: "Ver superviviente en la ruleta",
+        btnDailyKillToRoulette: "Ver asesino en la ruleta",
+        dailyChallengesTitle: "Los 5 desafíos de hoy",
+        dailyPoolBadge: "100 desafíos · 5 al día",
+        navThumb: "Editor de miniaturas",
     }
 };
 
 document.addEventListener('DOMContentLoaded', async () => {
     applyTheme();
-    document.documentElement.lang = currentLang === 'pt' ? 'pt-BR' : 'en';
+    document.documentElement.lang = languageCodes[currentLang];
     updateLanguageUI();
     applyA11yLabels();
     initA11y();
@@ -568,9 +687,10 @@ function showToast(message, type = 'info') {
 }
 
 function setLanguage(lang) {
+    if (!Object.hasOwn(languageCodes, lang)) return;
     currentLang = lang;
     localStorage.setItem('dbd_lang', lang);
-    document.documentElement.lang = lang === 'pt' ? 'pt-BR' : 'en';
+    document.documentElement.lang = languageCodes[lang];
     updateLanguageUI();
     applyA11yLabels();
     updateRerollUI();
@@ -696,12 +816,11 @@ function updateLanguageUI() {
         if (el) el.innerText = t[key];
     }
 
-    if (currentLang === 'pt') {
-        document.getElementById('langPtBtn').className = "px-2.5 py-1 rounded bg-dbd-red text-white font-bold";
-        document.getElementById('langEnBtn').className = "px-2.5 py-1 rounded text-neutral-400 hover:text-white font-bold";
-    } else {
-        document.getElementById('langEnBtn').className = "px-2.5 py-1 rounded bg-dbd-red text-white font-bold";
-        document.getElementById('langPtBtn').className = "px-2.5 py-1 rounded text-neutral-400 hover:text-white font-bold";
+    for (const lang of ['pt', 'en', 'es']) {
+        const button = document.getElementById('lang' + lang[0].toUpperCase() + lang[1] + 'Btn');
+        const active = currentLang === lang;
+        button.className = 'px-2.5 py-1 rounded font-bold ' + (active ? 'bg-dbd-red text-white' : 'text-neutral-400 hover:text-white');
+        button.setAttribute('aria-pressed', String(active));
     }
     applyThumbI18n();
 }
@@ -752,7 +871,7 @@ function renderPerkGallery() {
     const q = norm(perkGalleryText);
     const roleList = perkGalleryRole === 'survivor' ? survAll : killAll;
     const list = roleList
-        .filter(p => !q || norm(p.namePt).includes(q) || norm(p.nameEn).includes(q))
+        .filter(p => !q || norm(p.namePt).includes(q) || norm(p.nameEn).includes(q) || norm(p.nameEs || '').includes(q))
         .filter(matchesTags);
     renderTagChips();   // atualiza contagens do menu lateral para o lado da galeria
     $('pgCount').textContent = list.length;
@@ -823,6 +942,8 @@ function resetResultDisplay() {
 
     [1, 2].forEach(n => {
         $(`displayAddonName${n}`).innerText = `Add-on ${n}`;
+        $(`displayAddon${n}`).addonDetails = null;
+        $(`displayAddon${n}`).tabIndex = -1;
         $(`displayAddon${n}`).title = `Add-on ${n}`;
         setImg($(`displayAddonImg${n}`), [], 'fa-puzzle-piece', 'text-lg');
     });
@@ -907,16 +1028,16 @@ function renderPool() {
 
     getPoolEntries().forEach(({ char, perks: charPerks }) => {
         const isCharExcluded = char.general ? charPerks.every(p => excludedPerks.has(p.id)) : excludedCharacters.has(char.id);
-        const charName = currentLang === 'pt' ? char.namePt : char.nameEn;
+        const charName = nm(char);
         const toggleCall = char.general ? 'toggleGeneral()' : `toggleCharacterExclusion('${char.id}')`;
 
         const card = document.createElement('div');
         card.className = `bg-neutral-950 p-4 rounded-xl border border-neutral-800 space-y-3 relative group transition hover:border-neutral-700 flex flex-col ${isCharExcluded ? 'grayed-out' : ''}`;
-        card.dataset.search = (char.namePt + ' ' + char.nameEn + ' ' + charPerks.map(p => p.namePt + ' ' + p.nameEn).join(' ')).toLowerCase().normalize('NFD').replace(/\p{Diacritic}/gu, '');
+        card.dataset.search = (char.namePt + ' ' + char.nameEn + ' ' + charPerks.map(p => [p.namePt, p.nameEn, p.nameEs].filter(Boolean).join(' ')).join(' ')).toLowerCase().normalize('NFD').replace(/\p{Diacritic}/gu, '');
 
         const perksGridHtml = charPerks.map(perk => {
             const isPerkExcluded = excludedPerks.has(perk.id);
-            const perkName = currentLang === 'pt' ? perk.namePt : perk.nameEn;
+            const perkName = nm(perk);
             return `
                 <div onclick="event.stopPropagation(); togglePerkExclusion('${perk.id}')"
                      class="group/perk flex flex-col items-center w-[4.75rem] cursor-pointer" data-perk="${esc(perk.id)}">
@@ -1253,7 +1374,7 @@ function renderResultDisplay(result, isSpinningAnim = false, parts = { char: tru
             return;
         }
 
-        nameEl.innerText = currentLang === 'pt' ? perk.namePt : perk.nameEn;
+        nameEl.innerText = nm(perk);
         const cands = entryImgs(perk);
         setImg(imgEl, cands, perk.icon || 'fa-shield-halved', 'text-4xl text-purple-200');
         iconEl.classList.toggle('hidden', cands.length > 0);
@@ -1269,19 +1390,23 @@ function renderResultDisplay(result, isSpinningAnim = false, parts = { char: tru
 
     const item = result.item || EMPTY_ITEM;
     document.getElementById('displayItemBox').classList.toggle('spinning-reel', isSpinningAnim && parts.items);
-    document.getElementById('displayItemName').innerText = currentLang === 'pt' ? item.namePt : item.nameEn;
+    document.getElementById('displayItemName').innerText = nm(item);
     const itemCands = entryImgs(item);
     setImg(document.getElementById('displayItemImg'), itemCands, item.icon || 'fa-toolbox', 'text-4xl text-dbd-cyan');
     document.getElementById('displayItemIcon').classList.toggle('hidden', itemCands.length > 0);
 
     [1, 2].forEach(n => {
-        const addon = (item.addons || [])[n - 1];
+        const storedAddon = (item.addons || [])[n - 1];
+        const pair = storedAddon && result.character && addonPairs(getKillerPower(result.character) || {}).find(a => norm(a.pt) === norm(storedAddon.namePt));
+        const addon = pair ? { ...storedAddon, ...addonEntry(pair, ''), rel: storedAddon.rel } : storedAddon;
         const box = document.getElementById(`displayAddon${n}`);
         const img = document.getElementById(`displayAddonImg${n}`);
         const nameEl = document.getElementById(`displayAddonName${n}`);
-        if (nameEl) nameEl.innerText = addon ? (currentLang === 'pt' ? addon.namePt : addon.nameEn) : `Add-on ${n}`;
+        if (nameEl) nameEl.innerText = addon ? (nm(addon)) : `Add-on ${n}`;
+        box.addonDetails = addon;
+        box.tabIndex = addon && descriptionFor(addon) ? 0 : -1;
         if (addon) {
-            box.title = currentLang === 'pt' ? addon.namePt : addon.nameEn;
+            box.title = descriptionFor(addon) ? '' : nm(addon);
             setImg(img, entryImgs(addon), 'fa-puzzle-piece', 'text-xl text-neutral-400');
         } else {
             box.title = `Add-on ${n}`;
@@ -1321,7 +1446,7 @@ function renderSavedBuilds() {
     savedBuilds.forEach(build => {
         const charName = currentLang === 'pt' ? build.character.namePt : build.character.nameEn;
         const buildItem = build.item || EMPTY_ITEM;
-        const itemName = currentLang === 'pt' ? buildItem.namePt : buildItem.nameEn;
+        const itemName = nm(buildItem);
 
         const card = document.createElement('div');
         card.className = "bg-neutral-950 p-4 rounded-xl border border-neutral-800 space-y-3 relative group hover:border-dbd-red transition shadow";
@@ -1552,7 +1677,7 @@ const perksByRole = r => [...(r === 'survivor' ? initialData.survivorPerks : ini
 function findByName(list, name) {
     const n = norm(name);
     if (!n) return null;
-    return list.find(x => norm(x.namePt) === n || norm(x.nameEn) === n) || null;
+    return list.find(x => norm(x.namePt) === n || norm(x.nameEn) === n || norm(x.nameEs || '') === n) || null;
 }
 
 function findSurvItem(name) {
@@ -1577,10 +1702,8 @@ function makeItemObj(role, character, itemName, addonNames) {
     const resolveAddons = (it, relPrefix) => {
         const pairs = addonPairs(it);
         return wanted.map(n => {
-            const hit = pairs.find(a => norm(a.pt) === norm(n) || norm(a.en) === norm(n));
-            const pt = hit ? hit.pt : n;
-            const en = hit ? hit.en : n;
-            return { namePt: pt, nameEn: en, rel: relPrefix + fmt(pt) + '.png' };
+            const hit = pairs.find(a => norm(a.pt) === norm(n) || norm(a.en) === norm(n) || norm(a.translations?.es?.nome || '') === norm(n));
+            return addonEntry(hit || { pt: n, en: n }, relPrefix);
         });
     };
 
@@ -1694,7 +1817,7 @@ function refreshAddonOptions(keep) {
     [1, 2].forEach(n => {
         const sel = $('bldAddon' + n);
         sel.innerHTML = `<option value="">${noneLbl}</option>` + list.map(a =>
-            `<option value="${esc(a.pt)}">${esc(currentLang === 'pt' ? a.pt : a.en)}</option>`
+            `<option value="${esc(a.pt)}">${esc(nm(addonEntry(a, '')))}</option>`
         ).join('');
         const match = list.find(a => norm(a.pt) === norm(keepVals[n - 1]));
         sel.value = match ? match.pt : '';
@@ -2651,9 +2774,11 @@ async function copyObsLink(which) {
     const kwRx = new RegExp('(?<![\\p{L}])(' + Object.keys(kwMap).sort((a, b) => b.length - a.length).join('|') + ')(?![\\p{L}])', 'giu');
 
     function descToHtml(text) {
-        const lines = esc(text)
+        const lines = esc(text.replace(/<br\s*\/?>/gi, '\n').replace(/<li\b[^>]*>/gi, '\n- ')
+            .replace(/<\/?(?:ul|ol|li|span|b|strong)\b[^>]*>/gi, ''))
             .replace(/&lt;(\/?)i&gt;/gi, '<$1i>')      // libera só <i> e </i>
-            .replace(/\{[^}]*\}/g, '<b>X</b>')
+            .replace(/\{Keyword\.([^}]+)\}/g, '$1')
+            .replace(/\{[^}]*\}/g, '<b>?</b>')
             .split('\n');
         let html = '', inList = false;
         lines.forEach(raw => {
@@ -2680,17 +2805,19 @@ async function copyObsLink(which) {
     let cur = null;
 
     function show(el) {
-        const p = findPerk(el.dataset.perk);
+        const addon = el.addonDetails;
+        const p = addon || findPerk(el.dataset.perk);
         if (!p) return hide();
         const pt = currentLang === 'pt';
-        const desc = (!pt && p.descEn) ? p.descEn : p.desc;
-        const owner = p.ownerId === 'geral' ? (pt ? 'Geral' : 'General') : (currentLang === 'pt' ? (p.charName || '') : (p.charNameEn || p.charName || ''));
+        const desc = descriptionFor(p);
+        if (addon && !desc) return hide();
+        const owner = addon ? '' : p.ownerId === 'geral' ? (pt ? 'Geral' : 'General') : (currentLang === 'pt' ? (p.charName || '') : (p.charNameEn || p.charName || ''));
         tip.innerHTML = `
             <div class="perk-tip-head">
                 <div class="perk-tip-name">${esc(nm(p))}</div>
-                <div class="perk-tip-sub"><span>${esc(owner)}</span><span>${p.ptb ? 'PTB' : (pt ? 'Muito raro' : 'Very rare')}</span></div>
+                <div class="perk-tip-sub"><span>${esc(owner)}</span><span>${addon ? 'Add-on' : p.ptb ? 'PTB' : currentLang === 'es' ? 'Muy rara' : pt ? 'Muito raro' : 'Very rare'}</span></div>
             </div>
-            <div class="perk-tip-body">${desc ? descToHtml(desc) : `<p>${pt ? 'Sem descrição.' : 'No description.'}</p>`}</div>`;
+            <div class="perk-tip-body">${desc ? descToHtml(desc) : `<p>${currentLang === 'es' ? 'Sin descripción.' : pt ? 'Sem descrição.' : 'No description.'}</p>`}</div>`;
         tip.classList.add('show');
         cur = el;
     }
@@ -2705,7 +2832,7 @@ async function copyObsLink(which) {
     }
 
     document.addEventListener('mouseover', e => {
-        const el = e.target.closest && e.target.closest('[data-perk]');
+        const el = e.target.closest && e.target.closest('[data-perk], [data-addon-tooltip]');
         if (!el) return;
         if (el !== cur) show(el);
         place(e);
@@ -2718,6 +2845,13 @@ async function copyObsLink(which) {
         if (!cur.isConnected) return hide();   // a roleta redesenha os perks enquanto gira
         place(e);
     });
+    document.addEventListener('focusin', e => {
+        if (!e.target.matches('[data-addon-tooltip]')) return;
+        show(e.target);
+        const rect = e.target.getBoundingClientRect();
+        place({ clientX: rect.right, clientY: rect.top });
+    });
+    document.addEventListener('focusout', e => { if (e.target === cur) hide(); });
     document.addEventListener('scroll', hide, true);
 })();
 
@@ -3780,11 +3914,7 @@ function buildDailyLoadout(role, dateKey) {
             if (list.length) {
                 const chosen = list[Math.floor(rng() * list.length)];
                 const pairs = addonPairs(chosen);
-                const chosenAddons = seededShuffle(pairs, rng).slice(0, 2).map(a => ({
-                    namePt: a.pt,
-                    nameEn: a.en,
-                    rel: 'itens/surv/complementos/' + fmt(a.pt) + '.png'
-                }));
+                const chosenAddons = seededShuffle(pairs, rng).slice(0, 2).map(a => addonEntry(a, 'itens/surv/complementos/'));
                 item = {
                     namePt: chosen.nome,
                     nameEn: chosen.nome_en || chosen.nome,
@@ -3798,11 +3928,7 @@ function buildDailyLoadout(role, dateKey) {
         const poder = getKillerPower(character);
         if (poder) {
             const pairs = addonPairs(poder);
-            const chosenAddons = seededShuffle(pairs, rng).slice(0, 2).map(a => ({
-                namePt: a.pt,
-                nameEn: a.en,
-                rel: 'itens/kill/' + fmt(character.namePt) + '/' + fmt(a.pt) + '.png'
-            }));
+            const chosenAddons = seededShuffle(pairs, rng).slice(0, 2).map(a => addonEntry(a, 'itens/kill/' + fmt(character.namePt) + '/'));
             item = {
                 namePt: poder.nome,
                 nameEn: poder.nome_en || poder.nome,
