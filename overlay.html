@@ -226,6 +226,7 @@
     <div id="err"></div>
     <div id="stage"></div>
 
+<script src="js/app/roulette-data.js"></script>
 <script src="js/app/roulette-rules.js"></script>
 <script>
 (function () {
@@ -294,12 +295,12 @@
         data.chars = names.map(n => {
             const row = pk.perks.find(p => cleanChar(p.character) === n);
             const en = row?.character_en?.replace(/^Teachable perk (of|from) /i, '');
-            return { name: label(n, en, row?.character_es), namePt: n, rel: 'personagens/' + charPhotoSlug(n) + '.png' };
+            return { name: label(n, en, row?.character_es), namePt: n, id: row?.character_id, rel: row?.character_imagem || 'personagens/' + charPhotoSlug(n) + '.png' };
         });
         data.perks = pk.perks.map(p => ({
             name: label(p.perk_name, p.perk_name_en, p.perk_name_es),
             classe: p.classe_rpg || '',
-            rel: type + '/iconperks-' + perkSlug(p.perk_name) + '.png'
+            rel: p.imagem || type + '/iconperks-' + perkSlug(p.perk_name) + '.png'
         }));
         data.itemsSurv = is;
         data.itemsKill = {};
@@ -307,21 +308,22 @@
     }
 
     function rollItem(character) {
-        const key = character?.namePt.toLowerCase().trim();
+        const key = RouletteData.killerItemKey(data.itemsKill, character?.id, character?.namePt);
         const draw = RouletteRules.drawItem(ROLE, key, data.itemsSurv, data.itemsKill);
         if (!draw) return null;
         const { item, addonIndices } = draw;
+        const pairs = RouletteData.addonPairs(item);
         const survivor = ROLE === 'survivor';
         const prefix = survivor ? 'itens/surv/complementos/' : 'itens/kill/' + fmt(character.namePt) + '/';
         return {
             name: label(item.nome, item.nome_en, item.nome_es),
-            rel: (survivor ? 'itens/surv/' : 'itens/kill/poderes/') + fmt(item.nome) + '.png',
+            rel: item.imagem || (survivor ? 'itens/surv/' : 'itens/kill/poderes/') + fmt(item.nome) + '.png',
             addons: addonIndices.map(i => {
-                const original = item.complementos[i];
-                const texts = item.complementos_traducoes?.[i]?.traducoes;
+                const pair = pairs[i];
+                const texts = pair.translations;
                 return {
-                    name: label(texts?.['pt-BR']?.nome || original, texts?.en?.nome || item.complementos_en?.[i], texts?.es?.nome || item.complementos_es?.[i]),
-                    rel: prefix + fmt(original) + '.png'
+                    name: label(texts?.['pt-BR']?.nome || pair.pt, texts?.en?.nome || pair.en, pair.es),
+                    rel: pair.rel || prefix + fmt(pair.pt) + '.png'
                 };
             })
         };

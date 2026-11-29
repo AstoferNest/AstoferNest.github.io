@@ -1109,6 +1109,7 @@
     </button>
     
     <!-- LÓGICA DA APLICAÇÃO -->
+    <script src="js/app/roulette-data.js"></script>
     <script src="js/app/roulette-rules.js"></script>
     <script src="js/app/randomizer.js"></script>
     <script src="js/app/class-roulette.js"></script>
@@ -1135,11 +1136,11 @@
             const item = r.item || {};
             const hasItem = item.namePt && item.namePt !== 'Nenhum';
             // Killer: o poder já é definido pelo personagem, então não precisa guardar
-            out += (r.role === 'survivor' && hasItem) ? h4(fmt(item.namePt)) : NONE;
+            out += (r.role === 'survivor' && hasItem) ? h4(item.legacySlug || fmt(item.namePt)) : NONE;
 
             const addons = item.addons || [];
             for (let n = 0; n < 2; n++) {
-                out += addons[n] ? h4(fmt(addons[n].namePt)) : NONE;
+                out += addons[n] ? h4(addons[n].legacySlug || fmt(addons[n].namePt)) : NONE;
             }
             return out; // sempre 33 caracteres
         }
@@ -1165,33 +1166,32 @@
             if (role === 'survivor') {
                 if (part(5) !== NONE) {
                     for (const tipo of Object.keys(itemsData.surv)) {
-                        const found = itemsData.surv[tipo].find(it => h4(fmt(it.nome)) === part(5));
+                        const found = itemsData.surv[tipo].find(it => h4(it.slug_legado || fmt(it.nome)) === part(5));
                         if (found) {
                             const pairs = addonPairs(found);
                             item = {
-                                namePt: found.nome, nameEn: found.nome_en || found.nome,
-                                rel: 'itens/surv/' + fmt(found.nome) + '.png',
+                                id: found.id, legacySlug: found.slug_legado, namePt: found.nome, nameEn: found.nome_en || found.nome, nameEs: found.nome_es,
+                                rel: found.imagem || 'itens/surv/' + fmt(found.nome) + '.png',
                                 icon: (typeof ITEM_TYPE_ICON !== 'undefined' && ITEM_TYPE_ICON[tipo]) || 'fa-toolbox',
-                                addons: addonCodes.map(c => pairs.find(a => h4(fmt(a.pt)) === c))
+                                addons: addonCodes.map(c => pairs.find(a => h4(a.legacySlug || fmt(a.pt)) === c))
                                     .filter(Boolean)
-                                    .map(a => ({ namePt: a.pt, nameEn: a.en, rel: 'itens/surv/complementos/' + fmt(a.pt) + '.png' }))
+                                    .map(a => addonEntry(a, 'itens/surv/complementos/'))
                             };
                             break;
                         }
                     }
                 }
             } else {
-                const entry = itemsData.kill[character.namePt.toLowerCase().trim()];
-                const poder = entry && entry[0];
+                const poder = getKillerPower(character);
                 if (poder) {
                     const pairs = addonPairs(poder);
                     item = {
-                        namePt: poder.nome, nameEn: poder.nome_en || poder.nome,
-                        rel: 'itens/kill/poderes/' + fmt(poder.nome) + '.png',
+                        id: poder.id, legacySlug: poder.slug_legado, namePt: poder.nome, nameEn: poder.nome_en || poder.nome, nameEs: poder.nome_es,
+                        rel: poder.imagem || 'itens/kill/poderes/' + fmt(poder.nome) + '.png',
                         icon: 'fa-skull',
-                        addons: addonCodes.map(c => pairs.find(a => h4(fmt(a.pt)) === c))
+                        addons: addonCodes.map(c => pairs.find(a => h4(a.legacySlug || fmt(a.pt)) === c))
                             .filter(Boolean)
-                            .map(a => ({ namePt: a.pt, nameEn: a.en, rel: 'itens/kill/' + fmt(character.namePt) + '/' + fmt(a.pt) + '.png' }))
+                            .map(a => addonEntry(a, 'itens/kill/' + fmt(character.namePt) + '/'))
                     };
                 }
             }
