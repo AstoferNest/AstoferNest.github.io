@@ -91,6 +91,7 @@
                 <div class="flex items-center bg-neutral-950 rounded border border-neutral-800 p-0.5 text-[11px] font-bold">
                     <button id="langPtBtn" onclick="setLanguage('pt')" class="px-2 py-1 rounded bg-dbd-red text-white" aria-label="Português">PT</button>
                     <button id="langEnBtn" onclick="setLanguage('en')" class="px-2 py-1 rounded text-neutral-400 hover:text-white" aria-label="English">EN</button>
+                    <button id="langEsBtn" onclick="setLanguage('es')" class="px-2 py-1 rounded text-neutral-400 hover:text-white" aria-label="Español">ES</button>
                 </div>
                 <button type="button" id="btnShortcuts" onclick="toggleShortcutsHelp()" class="dbd-action-btn" style="padding:0.42rem 0.6rem" title="Atalhos de teclado (?)" aria-label="Atalhos de teclado" aria-haspopup="dialog">
                     <i class="fa-solid fa-keyboard text-xs"></i>
@@ -278,7 +279,7 @@
 
                             <div class="flex items-start gap-4">
                                 <div class="flex flex-col items-center w-24 text-center gap-1.5">
-                                    <div id="displayAddon1" class="w-16 h-16 rounded-lg bg-neutral-900 border border-neutral-800 flex items-center justify-center text-neutral-400 p-1.5" title="Add-on 1">
+                                    <div id="displayAddon1" data-addon-tooltip class="w-16 h-16 rounded-lg bg-neutral-900 border border-neutral-800 flex items-center justify-center text-neutral-400 p-1.5" title="Add-on 1">
                                         <img id="displayAddonImg1" src="" class="w-full h-full object-contain hidden">
                                         <i class="fa-solid fa-puzzle-piece text-lg"></i>
                                     </div>
@@ -286,7 +287,7 @@
                                     <button type="button" id="rerollAddon1" class="bd-reroll bd-reroll-sm" onclick="rerollOne('addon',1)" title="Rerrolar só este add-on" aria-label="Rerrolar só este add-on"><i class="fa-solid fa-dice"></i></button>
                                 </div>
                                 <div class="flex flex-col items-center w-24 text-center gap-1.5">
-                                    <div id="displayAddon2" class="w-16 h-16 rounded-lg bg-neutral-900 border border-neutral-800 flex items-center justify-center text-neutral-400 p-1.5" title="Add-on 2">
+                                    <div id="displayAddon2" data-addon-tooltip class="w-16 h-16 rounded-lg bg-neutral-900 border border-neutral-800 flex items-center justify-center text-neutral-400 p-1.5" title="Add-on 2">
                                         <img id="displayAddonImg2" src="" class="w-full h-full object-contain hidden">
                                         <i class="fa-solid fa-puzzle-piece text-lg"></i>
                                     </div>
