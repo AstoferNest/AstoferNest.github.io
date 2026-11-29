@@ -2410,8 +2410,8 @@ html:not(.dark) ::placeholder {
 
 /* Keep equipment still between draw frames. */
 .is-item-drawing { box-shadow: inset 0 0 0 1px #8b647f; }
-[data-item-tooltip][tabindex="0"] { cursor: help; }
-[data-item-tooltip]:focus-visible { outline: 2px solid #c084fc; outline-offset: 3px; }
+[data-item-tooltip][tabindex="0"], [data-addon-tooltip][tabindex="0"] { cursor: help; }
+[data-item-tooltip]:focus-visible, [data-addon-tooltip]:focus-visible { outline: 2px solid #c084fc; outline-offset: 3px; }
 .perk-tip.is-item-tip.show {
   pointer-events: auto;
   max-height: min(70dvh, 540px);
