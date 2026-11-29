@@ -4916,3 +4916,9 @@ html:not(.dark) .bd-badge.kill { color: var(--accent-crimson); }
 }
 
 .addon-gallery-portrait-image.is-item { height: 74%; object-fit: contain; object-position: center; padding: 8px; }
+
+
+[data-gear-drawing] :is(#displayItemName, #displayAddonName1, #displayAddonName2, #crItemName, #crAddonName1, #crAddonName2, .sq-item-name, .sq-mini-name) {
+  visibility: hidden;
+}
+[data-gear-drawing] :is([data-addon-tooltip], [data-item-tooltip]) { pointer-events: none; }
