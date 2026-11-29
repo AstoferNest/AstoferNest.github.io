@@ -167,6 +167,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     function show(el) {
         clearTimeout(dismissTimer);
+        if (el.closest('[data-gear-drawing]')) return hide();
         const addon = el.addonDetails;
         const item = el.itemDetails;
         const equipment = addon || item;

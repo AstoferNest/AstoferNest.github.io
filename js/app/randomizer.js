@@ -260,6 +260,52 @@ function setImg(imgEl, cands, fa, faCls) {
     if (icon) icon.classList.add('hidden');
     imgEl.src = cands[0];
 }
+// Keep the displayed icon until its replacement is decoded.
+const gearImageCache = new Map();
+const gearImageRequests = new WeakMap();
+
+function setGearImage(img, entry, fallback, size, drawing) {
+    const sources = entry ? entryImgs(entry) : [];
+    const key = sources.join('|');
+    const prior = gearImageRequests.get(img);
+    if (prior?.key === key && prior.drawing === drawing) return;
+    const request = { key, drawing };
+    gearImageRequests.set(img, request);
+    if (!key) {
+        if (!drawing) setImg(img, [], fallback, size);
+        return;
+    }
+    if (img.dataset.srcs === key && img.complete && img.naturalWidth) return;
+    if (!gearImageCache.has(key)) {
+        const decode = async () => {
+            for (const url of sources) {
+                const probe = new Image();
+                probe.src = url;
+                try {
+                    await probe.decode();
+                    return url;
+                } catch { /* try the next image URL */ }
+            }
+            gearImageCache.delete(key);
+            return null;
+        };
+        if (gearImageCache.size >= 180) gearImageCache.delete(gearImageCache.keys().next().value);
+        gearImageCache.set(key, decode());
+    }
+    gearImageCache.get(key).then(url => {
+        if (gearImageRequests.get(img) !== request || !img.isConnected) return;
+        if (url) setImg(img, [url, ...sources.filter(src => src !== url)], fallback, size);
+        else if (!drawing) setImg(img, [], fallback, size);
+    });
+}
+
+function renderGearImages(itemBox, item, itemImg, addonImgs, drawing) {
+    itemBox.classList.toggle('is-item-drawing', drawing);
+    itemBox.closest('.dbd-items-zone, .sq-gear-zone')?.toggleAttribute('data-gear-drawing', drawing);
+    setGearImage(itemImg, item, item?.icon || 'fa-toolbox', 'text-4xl text-dbd-cyan', drawing);
+    addonImgs.forEach((img, i) => setGearImage(img, item?.addons?.[i], 'fa-puzzle-piece', 'text-xl text-neutral-400', drawing));
+}
+
 document.addEventListener('error', e => {
     const el = e.target;
     if (!(el instanceof HTMLImageElement) || !el.dataset.srcs) return;
@@ -441,7 +487,7 @@ function resetResultDisplay() {
         diamond.removeAttribute('data-perk');
     });
 
-    $('displayItemBox').classList.remove('is-item-drawing');
+    renderGearImages($('displayItemBox'), null, $('displayItemImg'), [$('displayAddonImg1'), $('displayAddonImg2')], false);
     bindItemDetails($('displayItemBox'), null);
     $('displayItemName').innerText = _L('Nenhum', 'None', "Ninguno");
     setImg($('displayItemImg'), [], 'fa-toolbox', 'text-3xl');
@@ -727,28 +773,23 @@ function renderResultDisplay(result, isSpinningAnim = false, parts = { char: tru
     });
 
     const itemBox = $('displayItemBox');
-    itemBox.classList.toggle('is-item-drawing', Boolean(isSpinningAnim && parts.items));
-    if (isSpinningAnim) return;
     const item = result.item || EMPTY_ITEM;
+    if (!isSpinningAnim || parts.items) {
+        renderGearImages(itemBox, item, $('displayItemImg'), [$('displayAddonImg1'), $('displayAddonImg2')], Boolean(isSpinningAnim));
+    }
+    if (isSpinningAnim) return;
     bindItemDetails(itemBox, item, result.role, result.character);
     document.getElementById('displayItemName').innerText = nm(item);
-    const itemCands = entryImgs(item);
-    setImg(document.getElementById('displayItemImg'), itemCands, item.icon || 'fa-toolbox', 'text-4xl text-dbd-cyan');
-    document.getElementById('displayItemIcon').classList.toggle('hidden', itemCands.length > 0);
-
     [1, 2].forEach(n => {
         const addon = addonDetailsFor((item.addons || [])[n - 1], result.character, item, result.role);
         const box = document.getElementById(`displayAddon${n}`);
-        const img = document.getElementById(`displayAddonImg${n}`);
         const nameEl = document.getElementById(`displayAddonName${n}`);
         if (nameEl) nameEl.innerText = addon ? (nm(addon)) : `${_L('Complemento', 'Add-on', 'Accesorio')} ${n}`;
         bindAddonDetails(box, addon);
         if (addon) {
             box.title = descriptionFor(addon) ? '' : nm(addon);
-            setImg(img, entryImgs(addon), 'fa-puzzle-piece', 'text-xl text-neutral-400');
         } else {
             box.title = `${_L('Complemento', 'Add-on', 'Accesorio')} ${n}`;
-            setImg(img, [], 'fa-puzzle-piece', 'text-xl text-neutral-400');
         }
     });
 }
@@ -1266,7 +1307,7 @@ function rerollOne(kind, idx) {
         tmp => renderResultDisplay(tmp, true, { ...parts, finale: false, revealedSlots: new Set() }),
         final => {
             isSpinning = false;
-            if (!final) { $('displayItemBox').classList.remove('is-item-drawing'); return; }
+            if (!final) { resetResultDisplay(); return; }
             currentRollResult = { ...final, date: new Date().toLocaleDateString() };
             renderResultDisplay(currentRollResult, false, {
                 ...parts, finale: false, revealedSlots: new Set(kind === 'perk' ? [idx] : [])

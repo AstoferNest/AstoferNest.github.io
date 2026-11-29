@@ -378,18 +378,18 @@
 
         // item / poder + addons
         const itemBox = $('crItemBox');
-        itemBox.classList.toggle('is-item-drawing', Boolean(spinning && parts?.items));
+        if (!spinning || parts?.items) {
+            renderGearImages(itemBox, res ? item : null, $('crItemImg'), [$('crAddonImg1'), $('crAddonImg2')], Boolean(spinning));
+        }
         if (!spinning) {
             bindItemDetails(itemBox, res ? item : null, res?.role, res?.character);
             $('crItemName').textContent = res ? nm(item) : t('Nenhum', 'None', "Ninguno");
-            setImg($('crItemImg'), res ? entryImgs(item) : [], item.icon || 'fa-toolbox', 'text-4xl text-dbd-cyan');
             [1, 2].forEach(n => {
                 const a = addonDetailsFor((item.addons || [])[n - 1], res?.character, item, res?.role);
                 const box = $('crAddon' + n), nameEl = $('crAddonName' + n);
                 bindAddonDetails(box, a);
                 nameEl.textContent = a ? nm(a) : t('Complemento', 'Add-on', 'Accesorio') + ' ' + n;
                 box.title = a && descriptionFor(a) ? '' : a ? nm(a) : t('Complemento', 'Add-on', 'Accesorio') + ' ' + n;
-                setImg($('crAddonImg' + n), a ? entryImgs(a) : [], 'fa-puzzle-piece', 'text-xl text-neutral-400');
             });
         }
 

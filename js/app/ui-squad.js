@@ -199,6 +199,7 @@ function renderSquad(spinning = false) {
     const hasResult = Array.isArray(currentSquadResult) && currentSquadResult.length === 4;
 
     const addonDetails = [];
+    const oldGear = [...wrap.querySelectorAll('.sq-gear-zone')].map(zone => [...zone.querySelectorAll('[data-item-tooltip], [data-addon-tooltip]')]);
     const cells = [0, 1, 2, 3].map(sIdx => {
         const member = hasResult ? currentSquadResult[sIdx] : null;
         const lk = squadLocks[sIdx] || { char: false, perks: [false, false, false, false], item: false };
@@ -234,8 +235,7 @@ function renderSquad(spinning = false) {
                 </div>`;
         }).join('');
 
-        const revealGear = !spinning || lk.item;
-        const item = revealGear && member?.item ? member.item : EMPTY_ITEM;
+        const item = member?.item || EMPTY_ITEM;
         const hasItem = !!member && item.namePt !== 'Nenhum';
         const itemName = member ? esc(hasItem ? nm(item) : (_L('Nenhum', 'None', "Ninguno"))) : (_L('Nenhum', 'None', "Ninguno"));
         const addons = member && Array.isArray(item.addons) ? item.addons.slice(0, 2) : [];
@@ -247,9 +247,8 @@ function renderSquad(spinning = false) {
             return `
                 <div class="sq-addon-slot" title="${a && descriptionFor(a) ? '' : aName}">
                     <div class="sq-addon-box" data-addon-tooltip>
-                        ${a
-                            ? imgTag(entryImgs(a), 'w-full h-full object-contain', 'fa-puzzle-piece', 'text-xs text-neutral-400')
-                            : '<i class="fa-solid fa-puzzle-piece text-xs text-neutral-500"></i>'}
+                        <img alt="" class="w-full h-full object-contain hidden">
+                        <i class="fa-solid fa-puzzle-piece text-xs text-neutral-500"></i>
                     </div>
                     <span class="sq-mini-name">${aName}</span>
                 </div>`;
@@ -289,13 +288,12 @@ function renderSquad(spinning = false) {
                     <div class="sq-gear-zone ${lk.item ? 'is-locked' : ''}">
                         <div class="sq-item-group">
                             <div data-item-tooltip class="sq-item-box ${spinning && !lk.item ? 'is-item-drawing' : ''}">
-                                ${hasItem
-                                    ? imgTag(entryImgs(item), 'w-full h-full object-contain', item.icon || 'fa-toolbox', 'text-lg text-dbd-cyan')
-                                    : '<i class="fa-solid fa-toolbox text-lg text-neutral-500"></i>'}
+                                <img alt="" class="w-full h-full object-contain hidden">
+                                <i class="fa-solid fa-toolbox text-lg text-neutral-500"></i>
                             </div>
                             <div>
                                 <div class="dbd-section-label">${_L('ITEM / PODER', 'ITEM / POWER', "OBJETO / PODER")}</div>
-                                <div class="text-xs font-bold text-white mt-0.5">${itemName}</div>
+                                <div class="text-xs font-bold text-white mt-0.5 sq-item-name">${itemName}</div>
                                 <button type="button" onclick="toggleSquadLock(${sIdx}, 'item')"
                                     class="bd-lock ${lk.item ? 'locked' : ''}"
                                     aria-pressed="${lk.item ? 'true' : 'false'}"
@@ -315,10 +313,18 @@ function renderSquad(spinning = false) {
     });
 
     wrap.innerHTML = cells.join('');
-    wrap.querySelectorAll('[data-addon-tooltip]').forEach((box, i) => bindAddonDetails(box, addonDetails[i]));
-    wrap.querySelectorAll('[data-item-tooltip]').forEach((box, i) => {
-        const item = (!spinning || squadLocks[i]?.item) ? currentSquadResult[i]?.item : null;
-        bindItemDetails(box, item, 'survivor');
+    wrap.querySelectorAll('.sq-gear-zone').forEach((zone, i) => {
+        const drawing = spinning && !squadLocks[i]?.item;
+        const item = currentSquadResult[i]?.item;
+        const boxes = [...zone.querySelectorAll('[data-item-tooltip], [data-addon-tooltip]')];
+        boxes.forEach((box, j) => {
+            const previous = oldGear[i]?.[j];
+            if (previous) { box.replaceWith(previous); boxes[j] = previous; }
+        });
+        const [itemBox, ...addonBoxes] = boxes;
+        renderGearImages(itemBox, item, itemBox.querySelector('img'), addonBoxes.map(box => box.querySelector('img')), drawing);
+        bindItemDetails(itemBox, drawing ? null : item, 'survivor');
+        addonBoxes.forEach((box, j) => bindAddonDetails(box, drawing ? null : addonDetails[i * 2 + j]));
     });
 }
 
