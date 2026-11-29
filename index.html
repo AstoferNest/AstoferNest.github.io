@@ -55,34 +55,46 @@
             </div>
 
             <!-- Navigation Tabs -->
-            <nav class="dbd-nav" role="tablist" aria-label="Seções do app" id="mainNav">
-                <button onclick="switchTab('main')" id="tabMainBtn" class="dbd-tab is-active">
+            <nav class="dbd-nav" aria-label="Seções do app" id="mainNav">
+                <details class="dbd-nav-group">
+                    <summary class="dbd-nav-trigger is-active"><i class="fa-solid fa-dice" aria-hidden="true"></i><span id="navRolls">Roletas</span><i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary>
+                    <div class="dbd-nav-submenu">
+                        <button onclick="switchTab('main')" id="tabMainBtn" class="dbd-tab is-active">
                     <i class="fa-solid fa-dice"></i> <span id="navRandomizer">Modo Roleta</span>
                 </button>
-                <button type="button" id="tabSquadBtn" onclick="switchTab('squad')" class="dbd-tab">
+                        <button type="button" id="tabSquadBtn" onclick="switchTab('squad')" class="dbd-tab">
                   <i class="fa-solid fa-users"></i> <span id="navSquad">Modo Squad</span>
-                </button> 
-                <button type="button" id="tabDailyBtn" onclick="switchTab('daily')" class="dbd-tab">
-                  <i class="fa-solid fa-calendar-day"></i> <span id="navDaily">Desafios Diários</span>
                 </button>
-                <button onclick="switchTab('featured')" id="tabFeaturedBtn" class="dbd-tab">
-                    <i class="fa-solid fa-star"></i> <span id="navFeatured">Builds Destaque</span>
-                </button>             
-                <button onclick="switchTab('builder')" id="tabBuilderBtn" class="dbd-tab">
-                    <i class="fa-solid fa-hammer"></i> <span id="navBuilder">Criar Build</span>
-                </button>
-                <button onclick="switchTab('pool')" id="tabPoolBtn" class="dbd-tab">
-                    <i class="fa-solid fa-boxes-stacked"></i> <span id="navPool">Seletor de Conteúdo</span>
-                </button>
-                <button onclick="switchTab('perks')" id="tabPerksBtn" class="dbd-tab">
+                    </div>
+                </details>
+                <details class="dbd-nav-group">
+                    <summary class="dbd-nav-trigger"><i class="fa-solid fa-book-open" aria-hidden="true"></i><span id="navViewer">Visualizador</span><i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary>
+                    <div class="dbd-nav-submenu">
+                        <button onclick="switchTab('perks')" id="tabPerksBtn" class="dbd-tab">
                     <i class="fa-solid fa-gem"></i> <span id="navPerks">Todos os Perks</span>
                 </button>
-                <button type="button" onclick="switchTab('addons')" id="tabAddonsBtn" class="dbd-tab">
+                        <button type="button" onclick="switchTab('addons')" id="tabAddonsBtn" class="dbd-tab">
                     <i class="fa-solid fa-puzzle-piece" aria-hidden="true"></i> <span id="navAddons">Add-ons por Killer</span>
                 </button>
-                <button onclick="switchTab('saved')" id="tabSavedBtn" class="dbd-tab">
+                    </div>
+                </details>
+                <details class="dbd-nav-group">
+                    <summary class="dbd-nav-trigger"><i class="fa-solid fa-layer-group" aria-hidden="true"></i><span id="navBuilds">Builds</span><i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary>
+                    <div class="dbd-nav-submenu">
+                        <button onclick="switchTab('featured')" id="tabFeaturedBtn" class="dbd-tab">
+                    <i class="fa-solid fa-star"></i> <span id="navFeatured">Builds Destaque</span>
+                </button>
+                        <button onclick="switchTab('builder')" id="tabBuilderBtn" class="dbd-tab">
+                    <i class="fa-solid fa-hammer"></i> <span id="navBuilder">Criar Build</span>
+                </button>
+                        <button onclick="switchTab('saved')" id="tabSavedBtn" class="dbd-tab">
                     <i class="fa-solid fa-bookmark"></i> <span id="navSaved">Builds Salvas</span>
                     <span id="savedCountBadge" class="dbd-tab-badge">0</span>
+                </button>
+                    </div>
+                </details>
+                <button type="button" id="tabDailyBtn" onclick="switchTab('daily')" class="dbd-tab">
+                  <i class="fa-solid fa-calendar-day"></i> <span id="navDaily">Desafios Diários</span>
                 </button>
                 <button type="button" id="tabThumbBtn" onclick="switchTab('thumb')" class="dbd-tab">
                   <i class="fa-solid fa-wand-magic-sparkles"></i> <span id="navThumb">Thumbmaker</span>
@@ -149,6 +161,9 @@
 
                 <!-- Ações -->
                 <div class="flex items-center gap-3 ml-auto">
+                    <button type="button" id="openPoolBtn" onclick="openPool()" class="dbd-action-btn" aria-haspopup="dialog">
+                        <i class="fa-solid fa-filter" aria-hidden="true"></i> <span id="navPool">Acervo</span>
+                    </button>
                     <button onclick="resetFilters()" class="dbd-action-btn" title="Resetar filtros">
                         <i class="fa-solid fa-rotate-left"></i> <span id="btnResetFilters">Resetar</span>
                     </button>
@@ -304,7 +319,7 @@
                 </div>
 
                 <div class="dbd-stage-foot">
-                    <span id="txtTip">Acesse a aba 'Acervo de Conteúdo' para desativar itens específicos.</span>
+                    <span id="txtTip">Abra o Acervo para desativar personagens ou perks.</span>
                     <span id="txtPoolStatus" class="text-dbd-cyan font-bold">100% dos Perks Ativos</span>
                 </div>
 
@@ -861,68 +876,36 @@
             </div>
         </div>
 
-        <!-- ======================================================== -->
-        <!-- TAB 2: CHARACTER & PERK POOL MANAGER (ICON / LIST VIEW)  -->
-        <!-- ======================================================== -->
-        <div id="tabPool" class="hidden space-y-6">
-
-            <div class="bg-dbd-card p-6 rounded-xl border border-neutral-800 space-y-6 shadow-2xl">
-
-                <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-neutral-800 pb-4">
-                    <div>
-                        <h2 class="text-lg font-black text-white uppercase tracking-wider flex items-center gap-2">
-                            <i class="fa-solid fa-boxes-stacked text-dbd-red"></i> <span id="lblPoolTitle">Acervo de Conteúdo & Filtros</span>
-                        </h2>
-                        <p class="text-xs text-dbd-muted" id="lblPoolSub">Clique nos retratos ou vantagens para ativar/desativar (itens cinzas com '✕' não entrarão no sorteio).</p>
-                    </div>
-
-                    <div class="flex flex-wrap items-center gap-3">
-                        <!-- View Mode Selector -->
-                        <div class="flex bg-neutral-900 p-1 rounded-lg border border-neutral-800">
-                            <button id="viewIconBtn" onclick="setViewMode('icon')" class="px-3 py-1 rounded text-xs font-bold bg-dbd-panel text-white flex items-center gap-1.5 shadow">
-                                <i class="fa-solid fa-image"></i> <span id="txtModeIcon">Ícones / Retratos</span>
-                            </button>
-                            <button id="viewListBtn" onclick="setViewMode('list')" class="px-3 py-1 rounded text-xs font-bold text-dbd-muted hover:text-white flex items-center gap-1.5">
-                                <i class="fa-solid fa-list-ul"></i> <span id="txtModeList">Lista Simplificada</span>
-                            </button>
-                        </div>
-
-                        <!-- Search Filter -->
-                        <div class="relative">
-                            <input type="text" id="inputSearch" onkeyup="filterPoolBySearch()" placeholder="Buscar..." class="bg-neutral-900 border border-neutral-700 rounded-lg px-3 py-1 text-xs text-white focus:outline-none focus:border-dbd-red w-44 pl-8">
-                            <i class="fa-solid fa-magnifying-glass text-neutral-500 text-xs absolute left-2.5 top-2"></i>
-                        </div>
-
-                        <button onclick="toggleAllPool(true)" class="px-3 py-1 bg-neutral-800 hover:bg-neutral-700 text-xs font-bold rounded text-green-400 border border-neutral-700">
-                            <i class="fa-solid fa-check"></i> <span id="btnSelectAll">Todos</span>
-                        </button>
-                        <button onclick="toggleAllPool(false)" class="px-3 py-1 bg-neutral-800 hover:bg-neutral-700 text-xs font-bold rounded text-red-400 border border-neutral-700">
-                            <i class="fa-solid fa-xmark"></i> <span id="btnDeselectAll">Nenhum</span>
-                        </button>
-                        <button onclick="savePoolFilters()" class="px-3 py-1 bg-neutral-800 hover:bg-neutral-700 text-xs font-bold rounded text-cyan-300 border border-neutral-700" title="Guarda esta seleção neste navegador">
-                            <i class="fa-solid fa-floppy-disk"></i> <span id="btnSavePool">Salvar acervo</span>
-                        </button>
-                        <button onclick="clearPoolFilters()" class="px-3 py-1 bg-neutral-800 hover:bg-neutral-700 text-xs font-bold rounded text-yellow-400 border border-neutral-700" title="Apaga o acervo salvo e reativa tudo">
-                            <i class="fa-solid fa-eraser"></i> <span id="btnClearPool">Limpar salvo</span>
-                        </button>
-                    </div>
-                </div>
-
-                <!-- CHARACTERS SELECTION POOL CONTAINER -->
+        <dialog id="poolDialog" class="pool-dialog" aria-labelledby="lblPoolTitle">
+            <div class="pool-dialog-head">
                 <div>
-                    <h3 class="text-xs font-bold text-dbd-muted uppercase tracking-wider mb-3 flex items-center justify-between">
-                        <span id="lblPoolCharacters">Personagens Ativos</span>
-                        <span id="charCountTag" class="text-dbd-cyan font-mono">0 / 0</span>
-                    </h3>
-
-                    <div id="characterPoolContainer" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 max-h-[75vh] overflow-y-auto p-1">
-                        <!-- Dynamic Character Cards populated via JS -->
-                    </div>
+                    <h2 id="lblPoolTitle">Acervo do sorteio</h2>
+                    <p id="poolRoleLabel"></p>
                 </div>
-
+                <button type="button" class="dbd-action-btn" onclick="this.closest('dialog').close()" id="poolCloseBtn" autofocus>
+                    <i class="fa-solid fa-xmark" aria-hidden="true"></i> <span id="poolCloseLabel">Fechar</span>
+                </button>
             </div>
-
-        </div>
+            <div class="pool-dialog-tools">
+                <div class="pool-tabs" role="tablist" aria-labelledby="lblPoolTitle">
+                    <button type="button" id="poolCharactersTab" role="tab" aria-controls="poolPanel" aria-selected="true" onclick="setPoolSection('characters')"><span id="poolCharactersLabel">Personagens</span></button>
+                    <button type="button" id="poolPerksTab" role="tab" aria-controls="poolPanel" aria-selected="false" tabindex="-1" onclick="setPoolSection('perks')"><span id="poolPerksLabel">Perks</span></button>
+                </div>
+                <input id="inputSearch" type="search" class="bd-field" autocomplete="off" placeholder="Buscar..." oninput="renderPool()">
+                <span id="charCountTag" class="pool-count" role="status"></span>
+                <p id="poolHint" class="pool-hint"></p>
+            </div>
+            <div id="poolPanel" role="tabpanel" aria-labelledby="poolCharactersTab">
+                <div id="characterPoolContainer" class="pool-grid"></div>
+            </div>
+            <div class="pool-dialog-footer">
+                <button type="button" onclick="toggleAllPool(true)" class="bd-btn"><span id="btnSelectAll">Ativar todos</span></button>
+                <button type="button" onclick="toggleAllPool(false)" class="bd-btn"><span id="btnDeselectAll">Desativar todos</span></button>
+                <button type="button" onclick="savePoolFilters()" class="bd-btn"><i class="fa-solid fa-floppy-disk" aria-hidden="true"></i> <span id="btnSavePool">Salvar acervo</span></button>
+                <button type="button" onclick="clearPoolFilters()" class="bd-btn"><span id="btnClearPool">Limpar seleção salva</span></button>
+                <span id="poolFeedback" role="status"></span>
+            </div>
+        </dialog>
 
         <!-- ======================================================== -->
         <!-- TAB: GALERIA DE PERKS (só os perks, em duas abas)        -->
