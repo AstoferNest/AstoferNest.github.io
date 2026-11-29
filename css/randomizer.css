@@ -4914,3 +4914,5 @@ html:not(.dark) .bd-badge.kill { color: var(--accent-crimson); }
   .ta-title { display: none; }
   .ta-grid { grid-template-columns: repeat(auto-fill, minmax(86px, 1fr)); }
 }
+
+.addon-gallery-portrait-image.is-item { height: 74%; object-fit: contain; object-position: center; padding: 8px; }
