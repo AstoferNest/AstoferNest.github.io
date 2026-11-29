@@ -508,7 +508,8 @@
             }
           }
         }
-      ]
+      ],
+      "nome_es": "Motosierra de Bubba"
     }
   ],
   "A Artista": [
@@ -1020,7 +1021,8 @@
             }
           }
         }
-      ]
+      ],
+      "nome_es": "Aves del tormento"
     }
   ],
   "Os Gêmeos": [
@@ -1532,7 +1534,8 @@
             }
           }
         }
-      ]
+      ],
+      "nome_es": "Vínculo de sangre"
     }
   ],
   "O Caçador": [
@@ -2044,7 +2047,8 @@
             }
           }
         }
-      ]
+      ],
+      "nome_es": "Trampa para osos"
     }
   ],
   "A Negociante de Crânios": [
@@ -2556,7 +2560,8 @@
             }
           }
         }
-      ]
+      ],
+      "nome_es": "Ojos en el cielo"
     }
   ],
   "O Cara Legal": [
@@ -3068,7 +3073,8 @@
             }
           }
         }
-      ]
+      ],
+      "nome_es": "¡Se acabó el juego!"
     }
   ],
   "O Vilão": [
@@ -3580,7 +3586,8 @@
             }
           }
         }
-      ]
+      ],
+      "nome_es": "Adhesión virulenta"
     }
   ],
   "A Singularidade": [
@@ -4092,7 +4099,8 @@
             }
           }
         }
-      ]
+      ],
+      "nome_es": "Instanciación cuántica"
     }
   ],
   "O Caipira": [
@@ -4604,7 +4612,8 @@
             }
           }
         }
-      ]
+      ],
+      "nome_es": "Motosierra"
     }
   ],
   "O Xenomorfo": [
@@ -5116,7 +5125,8 @@
             }
           }
         }
-      ]
+      ],
+      "nome_es": "Persecución oculta"
     }
   ],
   "O Lich": [
@@ -5628,7 +5638,8 @@
             }
           }
         }
-      ]
+      ],
+      "nome_es": "OSCURIDAD VIL"
     }
   ],
   "A Caçadora": [
@@ -6140,7 +6151,8 @@
             }
           }
         }
-      ]
+      ],
+      "nome_es": "Destrales de caza"
     }
   ],
   "O Vulto": [
@@ -6652,7 +6664,8 @@
             }
           }
         }
-      ]
+      ],
+      "nome_es": "Mal interior"
     }
   ],
   "O Espectro": [
@@ -7164,7 +7177,8 @@
             }
           }
         }
-      ]
+      ],
+      "nome_es": "Campana gimiente"
     }
   ],
   "A Enfermeira": [
@@ -7676,7 +7690,8 @@
             }
           }
         }
-      ]
+      ],
+      "nome_es": "Último suspiro de Spencer"
     }
   ],
   "A Onryō": [
@@ -8188,7 +8203,8 @@
             }
           }
         }
-      ]
+      ],
+      "nome_es": "Inundación de terror"
     }
   ],
   "O Mercenário": [
@@ -8700,7 +8716,8 @@
             }
           }
         }
-      ]
+      ],
+      "nome_es": "Aprehensor"
     }
   ],
   "O Palhaço": [
@@ -9212,7 +9229,8 @@
             }
           }
         }
-      ]
+      ],
+      "nome_es": "El último acto"
     }
   ],
   "A Legião": [
@@ -9724,7 +9742,8 @@
             }
           }
         }
-      ]
+      ],
+      "nome_es": "Frenesí salvaje"
     }
   ],
   "O Animatrônico": [
@@ -10236,7 +10255,8 @@
             }
           }
         }
-      ]
+      ],
+      "nome_es": "Fazbear's Fright"
     }
   ],
   "O Trapaça": [
@@ -10748,7 +10768,8 @@
             }
           }
         }
-      ]
+      ],
+      "nome_es": "Furor"
     }
   ],
   "A Praga": [
@@ -11260,7 +11281,8 @@
             }
           }
         }
-      ]
+      ],
+      "nome_es": "Purga vil"
     }
   ],
   "A Draga": [
@@ -11772,7 +11794,8 @@
             }
           }
         }
-      ]
+      ],
+      "nome_es": "Reino de oscuridad"
     }
   ],
   "O Senhor das Trevas": [
@@ -12284,7 +12307,8 @@
             }
           }
         }
-      ]
+      ],
+      "nome_es": "Cambio vampírico"
     }
   ],
   "O Oni": [
@@ -12796,7 +12820,8 @@
             }
           }
         }
-      ]
+      ],
+      "nome_es": "Cólera de Yamaoka"
     }
   ],
   "O Nemesis": [
@@ -13308,7 +13333,8 @@
             }
           }
         }
-      ]
+      ],
+      "nome_es": "VIRUS T"
     }
   ],
   "A Porca": [
@@ -13820,7 +13846,8 @@
             }
           }
         }
-      ]
+      ],
+      "nome_es": "Bautizo de Puzle"
     }
   ],
   "A Bruxa": [
@@ -14332,7 +14359,8 @@
             }
           }
         }
-      ]
+      ],
+      "nome_es": "Catalizador ennegrecido"
     }
   ],
   "O Cenobita": [
@@ -14844,7 +14872,8 @@
             }
           }
         }
-      ]
+      ],
+      "nome_es": "Invocaciones de dolor"
     }
   ],
   "O Cavaleiro": [
@@ -15356,7 +15385,8 @@
             }
           }
         }
-      ]
+      ],
+      "nome_es": "Compañía de Armas"
     }
   ],
   "O Flagelo": [
@@ -15868,7 +15898,8 @@
             }
           }
         }
-      ]
+      ],
+      "nome_es": "Corrupción deteriorada"
     }
   ],
   "O Ghoul": [
@@ -16380,7 +16411,8 @@
             }
           }
         }
-      ]
+      ],
+      "nome_es": "Terror tuerto"
     }
   ],
   "O Espírito": [
@@ -16892,7 +16924,8 @@
             }
           }
         }
-      ]
+      ],
+      "nome_es": "Fantasma de Yamaoka"
     }
   ],
   "A Mestra da Matilha": [
@@ -17404,7 +17437,8 @@
             }
           }
         }
-      ]
+      ],
+      "nome_es": "Bastón letal"
     }
   ],
   "O Pesadelo": [
@@ -17916,7 +17950,8 @@
             }
           }
         }
-      ]
+      ],
+      "nome_es": "Demonio de los sueños"
     }
   ],
   "O Desconhecido": [
@@ -18428,7 +18463,8 @@
             }
           }
         }
-      ]
+      ],
+      "nome_es": "VXD"
     }
   ],
   "O Demogorgon": [
@@ -18940,7 +18976,8 @@
             }
           }
         }
-      ]
+      ],
+      "nome_es": "Desde el abismo"
     }
   ],
   "O Carrasco": [
@@ -19452,7 +19489,8 @@
             }
           }
         }
-      ]
+      ],
+      "nome_es": "Ritos del juicio"
     }
   ],
   "O Médico": [
@@ -19964,7 +20002,8 @@
             }
           }
         }
-      ]
+      ],
+      "nome_es": "Chispa de Carter"
     }
   ],
   "O Ghost Face": [
@@ -20476,7 +20515,8 @@
             }
           }
         }
-      ]
+      ],
+      "nome_es": "Velo de la noche"
     }
   ],
   "A Krasue": [
@@ -20988,7 +21028,8 @@
             }
           }
         }
-      ]
+      ],
+      "nome_es": "Carne incorpórea"
     }
   ],
   "O Número Um": [
@@ -21500,7 +21541,8 @@
             }
           }
         }
-      ]
+      ],
+      "nome_es": "Sujeto de pruebas 001"
     }
   ],
   "O Matador": [
@@ -22012,7 +22054,8 @@
             }
           }
         }
-      ]
+      ],
+      "nome_es": "Mal omnipresente"
     }
   ],
   "O Julgamento": [
@@ -22524,7 +22567,8 @@
             }
           }
         }
-      ]
+      ],
+      "nome_es": "Voluntad de los dioses"
     }
   ],
   "O Terrifier": [
@@ -23036,7 +23080,8 @@
             }
           }
         }
-      ]
+      ],
+      "nome_es": "Bolsa de juguetes"
     }
   ]
 }

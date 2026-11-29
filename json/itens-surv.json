@@ -16,6 +16,14 @@
         "Braided Bauble",
         "Unique Wedding Ring",
         "Blood Amber"
+      ],
+      "nome_es": "Llave rota",
+      "complementos_es": [
+        "Amuleto de amistad",
+        "Silbato estridente",
+        "Aro trenzado",
+        "Anillo de boda único",
+        "Ámbar de Sangre"
       ]
     },
     {
@@ -34,6 +42,14 @@
         "Braided Bauble",
         "Unique Wedding Ring",
         "Blood Amber"
+      ],
+      "nome_es": "Llave deslustrada",
+      "complementos_es": [
+        "Amuleto de amistad",
+        "Silbato estridente",
+        "Aro trenzado",
+        "Anillo de boda único",
+        "Ámbar de Sangre"
       ]
     },
     {
@@ -52,6 +68,14 @@
         "Braided Bauble",
         "Unique Wedding Ring",
         "Blood Amber"
+      ],
+      "nome_es": "Llave esqueleto",
+      "complementos_es": [
+        "Amuleto de amistad",
+        "Silbato estridente",
+        "Aro trenzado",
+        "Anillo de boda único",
+        "Ámbar de Sangre"
       ]
     }
   ],
@@ -89,6 +113,22 @@
         "High-End Sapphire Lens",
         "Odd Bulb",
         "Broken Bulb"
+      ],
+      "nome_es": "Linterna",
+      "complementos_es": [
+        "Pila",
+        "Mango de cuero",
+        "Bombilla de alta potencia",
+        "Lente ancha",
+        "Lente de enfoque",
+        "Pila de gran autonomía",
+        "Filamento de Bajo Amperaje",
+        "Mango de goma",
+        "Lentes TIR",
+        "Halógeno potente",
+        "Pila de larga duración",
+        "Lente de zafiro de calidad superior",
+        "Bombilla rara"
       ]
     },
     {
@@ -124,6 +164,22 @@
         "High-End Sapphire Lens",
         "Odd Bulb",
         "Broken Bulb"
+      ],
+      "nome_es": "Linterna deportiva",
+      "complementos_es": [
+        "Pila",
+        "Mango de cuero",
+        "Bombilla de alta potencia",
+        "Lente ancha",
+        "Lente de enfoque",
+        "Pila de gran autonomía",
+        "Filamento de Bajo Amperaje",
+        "Mango de goma",
+        "Lentes TIR",
+        "Halógeno potente",
+        "Pila de larga duración",
+        "Lente de zafiro de calidad superior",
+        "Bombilla rara"
       ]
     },
     {
@@ -159,6 +215,22 @@
         "High-End Sapphire Lens",
         "Odd Bulb",
         "Broken Bulb"
+      ],
+      "nome_es": "Linterna multiusos",
+      "complementos_es": [
+        "Pila",
+        "Mango de cuero",
+        "Bombilla de alta potencia",
+        "Lente ancha",
+        "Lente de enfoque",
+        "Pila de gran autonomía",
+        "Filamento de Bajo Amperaje",
+        "Mango de goma",
+        "Lentes TIR",
+        "Halógeno potente",
+        "Pila de larga duración",
+        "Lente de zafiro de calidad superior",
+        "Bombilla rara"
       ]
     }
   ],
@@ -179,6 +251,14 @@
         "Battered Tape",
         "Sharpened Flint",
         "Crimson Stamp"
+      ],
+      "nome_es": "Mapa críptico",
+      "complementos_es": [
+        "Tinta radiante",
+        "Brújula retorcida",
+        "Cinta adhesiva destrozada",
+        "Pedernal afilado",
+        "Sello carmesí"
       ]
     },
     {
@@ -197,6 +277,14 @@
         "Battered Tape",
         "Sharpened Flint",
         "Crimson Stamp"
+      ],
+      "nome_es": "Mapa garabateado",
+      "complementos_es": [
+        "Tinta radiante",
+        "Brújula retorcida",
+        "Cinta adhesiva destrozada",
+        "Pedernal afilado",
+        "Sello carmesí"
       ]
     },
     {
@@ -215,6 +303,14 @@
         "Battered Tape",
         "Sharpened Flint",
         "Crimson Stamp"
+      ],
+      "nome_es": "Mapa anotado",
+      "complementos_es": [
+        "Tinta radiante",
+        "Brújula retorcida",
+        "Cinta adhesiva destrozada",
+        "Pedernal afilado",
+        "Sello carmesí"
       ]
     }
   ],
@@ -251,6 +347,22 @@
         "Styptic Agent",
         "Anti-Exhaustion Syringe",
         "Gel Dressings"
+      ],
+      "nome_es": "Botiquín de primeros auxilios de acampada",
+      "complementos_es": [
+        "Vendajes",
+        "Sutura Adhesiva",
+        "Guantes de Goma",
+        "Tijeras Médicas",
+        "Aguja e hilo",
+        "Venda adhesiva",
+        "Esponja",
+        "Rollo de gasa",
+        "Sutura quirúrgica",
+        "Apósito abdominal",
+        "Astringente",
+        "Jeringa antiagotamiento",
+        "Apósitos de hidrogel"
       ]
     },
     {
@@ -285,6 +397,22 @@
         "Styptic Agent",
         "Anti-Exhaustion Syringe",
         "Gel Dressings"
+      ],
+      "nome_es": "Botiquín de primeros auxilios",
+      "complementos_es": [
+        "Vendajes",
+        "Sutura Adhesiva",
+        "Guantes de Goma",
+        "Tijeras Médicas",
+        "Aguja e hilo",
+        "Venda adhesiva",
+        "Esponja",
+        "Rollo de gasa",
+        "Sutura quirúrgica",
+        "Apósito abdominal",
+        "Astringente",
+        "Jeringa antiagotamiento",
+        "Apósitos de hidrogel"
       ]
     },
     {
@@ -319,6 +447,22 @@
         "Styptic Agent",
         "Anti-Exhaustion Syringe",
         "Gel Dressings"
+      ],
+      "nome_es": "Botiquín de emergencia",
+      "complementos_es": [
+        "Vendajes",
+        "Sutura Adhesiva",
+        "Guantes de Goma",
+        "Tijeras Médicas",
+        "Aguja e hilo",
+        "Venda adhesiva",
+        "Esponja",
+        "Rollo de gasa",
+        "Sutura quirúrgica",
+        "Apósito abdominal",
+        "Astringente",
+        "Jeringa antiagotamiento",
+        "Apósitos de hidrogel"
       ]
     },
     {
@@ -353,6 +497,22 @@
         "Styptic Agent",
         "Anti-Exhaustion Syringe",
         "Gel Dressings"
+      ],
+      "nome_es": "Botiquín de guardabosques",
+      "complementos_es": [
+        "Vendajes",
+        "Sutura Adhesiva",
+        "Guantes de Goma",
+        "Tijeras Médicas",
+        "Aguja e hilo",
+        "Venda adhesiva",
+        "Esponja",
+        "Rollo de gasa",
+        "Sutura quirúrgica",
+        "Apósito abdominal",
+        "Astringente",
+        "Jeringa antiagotamiento",
+        "Apósitos de hidrogel"
       ]
     }
   ],
@@ -385,6 +545,20 @@
         "Grip Wrench",
         "Hacksaw",
         "Brand New Part"
+      ],
+      "nome_es": "Herramientas desgastadas",
+      "complementos_es": [
+        "Trapo Limpio",
+        "Instrucciones",
+        "Chatarra",
+        "Alambre para cortar",
+        "Guantes protectores",
+        "Llave articulada",
+        "Alicates",
+        "Carrete de Alambre",
+        "Alicate de Presión",
+        "Serrucho de Metal",
+        "Recambio Nuevo"
       ]
     },
     {
@@ -415,6 +589,20 @@
         "Grip Wrench",
         "Hacksaw",
         "Brand New Part"
+      ],
+      "nome_es": "Caja de herramientas",
+      "complementos_es": [
+        "Trapo Limpio",
+        "Instrucciones",
+        "Chatarra",
+        "Alambre para cortar",
+        "Guantes protectores",
+        "Llave articulada",
+        "Alicates",
+        "Carrete de Alambre",
+        "Alicate de Presión",
+        "Serrucho de Metal",
+        "Recambio Nuevo"
       ]
     },
     {
@@ -445,6 +633,20 @@
         "Grip Wrench",
         "Hacksaw",
         "Brand New Part"
+      ],
+      "nome_es": "Caja de herramientas espaciosa",
+      "complementos_es": [
+        "Trapo Limpio",
+        "Instrucciones",
+        "Chatarra",
+        "Alambre para cortar",
+        "Guantes protectores",
+        "Llave articulada",
+        "Alicates",
+        "Carrete de Alambre",
+        "Alicate de Presión",
+        "Serrucho de Metal",
+        "Recambio Nuevo"
       ]
     },
     {
@@ -475,6 +677,20 @@
         "Grip Wrench",
         "Hacksaw",
         "Brand New Part"
+      ],
+      "nome_es": "Caja de herramientas de mecánica",
+      "complementos_es": [
+        "Trapo Limpio",
+        "Instrucciones",
+        "Chatarra",
+        "Alambre para cortar",
+        "Guantes protectores",
+        "Llave articulada",
+        "Alicates",
+        "Carrete de Alambre",
+        "Alicate de Presión",
+        "Serrucho de Metal",
+        "Recambio Nuevo"
       ]
     },
     {
@@ -505,6 +721,20 @@
         "Grip Wrench",
         "Hacksaw",
         "Brand New Part"
+      ],
+      "nome_es": "Caja de herramientas de ingeniería",
+      "complementos_es": [
+        "Trapo Limpio",
+        "Instrucciones",
+        "Chatarra",
+        "Alambre para cortar",
+        "Guantes protectores",
+        "Llave articulada",
+        "Alicates",
+        "Carrete de Alambre",
+        "Alicate de Presión",
+        "Serrucho de Metal",
+        "Recambio Nuevo"
       ]
     },
     {
@@ -535,6 +765,20 @@
         "Grip Wrench",
         "Hacksaw",
         "Brand New Part"
+      ],
+      "nome_es": "Caja de herramientas de Alex",
+      "complementos_es": [
+        "Trapo Limpio",
+        "Instrucciones",
+        "Chatarra",
+        "Alambre para cortar",
+        "Guantes protectores",
+        "Llave articulada",
+        "Alicates",
+        "Carrete de Alambre",
+        "Alicate de Presión",
+        "Serrucho de Metal",
+        "Recambio Nuevo"
       ]
     }
   ],
@@ -555,6 +799,14 @@
         "Oily Sap",
         "Mushroom Formula",
         "Potent Extract"
+      ],
+      "nome_es": "Frasco de niebla de aprendiz",
+      "complementos_es": [
+        "Piedra volcánica",
+        "Compuesto reactivo",
+        "Savia oleosa",
+        "Fórmula fúngica",
+        "Extracto potente"
       ]
     },
     {
@@ -573,6 +825,14 @@
         "Oily Sap",
         "Mushroom Formula",
         "Potent Extract"
+      ],
+      "nome_es": "Frasco de niebla de artesano",
+      "complementos_es": [
+        "Piedra volcánica",
+        "Compuesto reactivo",
+        "Savia oleosa",
+        "Fórmula fúngica",
+        "Extracto potente"
       ]
     },
     {
@@ -591,6 +851,14 @@
         "Oily Sap",
         "Mushroom Formula",
         "Potent Extract"
+      ],
+      "nome_es": "Frasco de niebla de Vigo",
+      "complementos_es": [
+        "Piedra volcánica",
+        "Compuesto reactivo",
+        "Savia oleosa",
+        "Fórmula fúngica",
+        "Extracto potente"
       ]
     }
   ]
