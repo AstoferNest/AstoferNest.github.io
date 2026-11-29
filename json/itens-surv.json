@@ -93,7 +93,19 @@
             }
           }
         }
-      ]
+      ],
+      "descricoes": {
+        "pt-BR": "O arco e corpo de uma chave, vibrando com poder.<br></br>Consuma uma carga para:<br><li>Revelar as auras de Sobreviventes a até <b>48 m</b> por <b>8 s</b> segurando o Botão de Usar Item.</li><br></br>Começa com <b>6 cargas</b>.<br><br><i>Botão de Usar Item:</i> consome <b>1 carga</b> para revelar as auras de Sobreviventes a até <b>48 m</b> por <b>8 s</b>.",
+        "en": "The bow and shank of a key, vibrating with power.<br></br>Consume a charge to:<br><li>Reveal auras of Survivors within <b>48 meters</b> for <b>8 seconds</b> by holding the Use Item Button.</li><br></br>Begins with <b>6 charges</b>.<br><br><i>Use Item button:</i> consume <b>1 charge</b> to reveal auras of Survivors within <b>48 meters</b> for <b>8 seconds</b>.",
+        "es": "La parte superior de una llave, imbuida de un poder que la hace vibrar.<br></br>Consume una carga para:<br><li>Revelar las auras de los supervivientes en un radio de <b>48 metros</b> durante <b>8 segundos</b> al mantener pulsado el botón Usar objeto.</li><br></br>Comienza con <b>6 cargas</b>.<br><br><i>Botón Usar objeto:</i> consume <b>1 carga</b> para revelar las auras de los supervivientes en un radio de <b>48 metros</b> durante <b>8 segundos</b>."
+      },
+      "descricao_localizacao": {
+        "namespace": "",
+        "chaves": [
+          "7F120EDA45CD2BB4C14CE3817EE0C77F",
+          "4074FD0845E3F2EA530E9FB690B49F38"
+        ]
+      }
     },
     {
       "nome": "Chave Comum",
@@ -188,7 +200,19 @@
             }
           }
         }
-      ]
+      ],
+      "descricoes": {
+        "pt-BR": "Chave comum e torta, que já teve muito poder. <br></br>Consuma uma carga para:<br><li>Revelar as auras de Sobreviventes a até <b>56 m</b> por <b>9 s</b> segurando o Botão de Usar Item.</li><li>Abra baús rapidamente. Baús abertos com esta Chave têm sua aura revelada a até <b>42 m</b>, permitindo que outro Sobrevivente os vasculhe uma vez e contenham itens de qualidade pelo menos Rara.</li><li>Abre a Escotilha.</li><br></br>Começa com <b>5 cargas.</b><br><br><i>Botão de Usar Item:</i> consome <b>1 carga</b> para revelar as auras de Sobreviventes a até <b>56 m</b> por <b>9 s</b>, abre baús rapidamente ou a escotilha.",
+        "en": "A bent and dull Key that once held great power.<br></br>Consume a charge to:<br><li>Reveal auras of Survivors within <b>56 meters</b> for <b>9 seconds</b> by holding the Use Item Button.</li><li>Unlock Chests quickly. Chests unlocked with this Key have a revealed aura within 42 meters, enabling another Survivor to rummage once, and will contain items of at least Rare quality.</li><li>Unlock the Hatch.</li><br></br>Begins with <b>5 charges.</b><br><br><i>Use Item button:</i> consume <b>1 charge</b> to reveal auras of Survivors within <b>56 meters</b> for <b>9 seconds</b>, unlock Chests quickly or unlock Hatch.",
+        "es": "Una llave deslustrada y torcida que tiempo atrás fue muy poderosa.<br></br>Consume una carga para:<br><li>Revelar las auras de los supervivientes en un radio de <b>56 metros</b> durante <b>9 segundos</b> al mantener pulsado el botón Usar objeto.</li><li>Desbloquear cofres rápidamente. Los cofres abiertos con esta llave tienen un aura revelada en un radio de 42 metros, lo que le permite a otro superviviente rebuscar una vez, y contendrá objetos de calidad rara como mínimo.</li><li>Desbloquear la trampilla.</li><br></br>Comienza con <b>5 cargas</b>.<br><br><i>Botón Usar objeto:</i> consume <b>1 carga</b> para revelar las auras de los supervivientes en un radio de <b>56 metros</b> durante <b>9 segundos</b>, desbloquear cofres rápidamente y desbloquear la trampilla."
+      },
+      "descricao_localizacao": {
+        "namespace": "",
+        "chaves": [
+          "29AD9AF64A107E6AE8C8C4B8765BC106",
+          "248C55BB40C3470C2B70058D4E726892"
+        ]
+      }
     },
     {
       "nome": "Chave-Mestra",
@@ -283,7 +307,12 @@
             }
           }
         }
-      ]
+      ],
+      "descricoes": {
+        "pt-BR": "Use a chave para abrir a escotilha fechada e revelar auras. Complementos podem mudar o que ela revela.",
+        "en": "Use the key to open the closed Hatch and reveal auras. Add-ons can change what it reveals.",
+        "es": "Usa la llave para abrir la trampilla cerrada y revelar auras. Los accesorios pueden cambiar lo que revela."
+      }
     }
   ],
   "Lanternas": [
@@ -516,7 +545,12 @@
             }
           }
         }
-      ]
+      ],
+      "descricoes": {
+        "pt-BR": "Aponte a lanterna para o rosto do assassino para cegá-lo.",
+        "en": "Aim the flashlight at the Killer to blind them.",
+        "es": "Apunta la linterna al rostro del asesino para cegarlo."
+      }
     },
     {
       "nome": "Lanterna Esportiva",
@@ -747,7 +781,19 @@
             }
           }
         }
-      ]
+      ],
+      "descricoes": {
+        "pt-BR": "Uma lanterna leve, com um bom cabo. Sua tecnologia eficiente produz uma luz forte e consome menos energia.<br><li><b>8 s de uso</b>.</li><li><b>Diminui</b> em <b>11%</b> o consumo de bateria da Lanterna.</li><li><b>Aumenta</b> em <b>20%</b> a precisão do feixe da Lanterna.</li><br><br><i>Botão de Usar Item:</i> Tenta cegar o Assassino por até <span class=\"Highlight2\">8 s</span>. <b>+20% de precisão, -11% de consumo de pilhas</b>",
+        "en": "A very portable Flashlight with a good grip. Its efficient technology produces a powerful light while consuming less power.<br><li><b>8 Seconds of use</b>.</li><li><b>Decreases</b> Flashlight battery consumption by <b>11%</b>.</li><li><b>Increases</b> the accuracy of the Flashlight beam by <b>20%</b>.</li><br><br><i>Use Item button:</i> Attempt to blind the killer for up to <span class=\"Highlight2\">8s</span>. <b>+20% Accuracy, -11% Battery Consumption</b>",
+        "es": "Una linterna muy manejable y de gran agarre. Su tecnología eficiente produce una luz intensa que consume menos energía.<br><li><b>8 segundos de uso</b>.</li><li><b>Reduce</b> el consumo de energía de la linterna un <b>11 %</b>.</li><li><b>Aumenta</b> la precisión del haz de la linterna un <b>20 %</b>.</li><br><br><i>Usar el botón de objeto:</i> Intenta cegar al asesino durante un máximo de <span class=\"Highlight2\">8 segundos</span>. <b>+20 % de precisión, -11 % de consumo de pila</b>."
+      },
+      "descricao_localizacao": {
+        "namespace": "",
+        "chaves": [
+          "A3EB9DFE402FDF983D90BAA8B7E2CE84",
+          "5D62AD1841E724B257363FBB1C5A215F"
+        ]
+      }
     },
     {
       "nome": "Lanterna Utilitaria",
@@ -978,7 +1024,19 @@
             }
           }
         }
-      ]
+      ],
+      "descricoes": {
+        "pt-BR": "Uma Lanterna robusta e pesada, bem forte.<br><li><b>12 s de uso</b>.</li><li><b>Aumenta</b> em <b>30%</b> o brilho visual do feixe da Lanterna.</li><li><b>Aumenta</b> em <b>15%</b> a duração da Cegueira.</li><li><b>Diminui</b> em <b>20%</b> a precisão do feixe da Lanterna.</li><br><br><i>Botão de Usar Item:</i> Tenta cegar o Assassino por até <span class=\"Highlight2\">12 s</span>. <b>+30% de brilho, +15% de duração, -20% de precisão</b>",
+        "en": "A sturdy but heavy Flashlight that packs a lot of power.<br><li><b>12 Seconds of use</b>.</li><li><b>Increases</b> the brightness of the Flashlight beam by <b>30%</b>.</li><li><b>Increases</b> Blindness duration by <b>15%</b>.</li><li><b>Decreases</b> the accuracy of the Flashlight beam by <b>20%</b>.</li><br><br><i>Use Item button:</i> Attempt to blind the killer for up to <span class=\"Highlight2\">12s</span>. <b>+30% Brightness, +15% Duration, -20% Accuracy</b>",
+        "es": "Una linterna robusta, algo pesada, pero de gran potencia.<br><li><b>12 segundos de uso</b>.</li><li><b>Aumenta</b> el brillo del haz de la linterna un <b>30 %</b>.</li><li><b>Aumenta</b> la duración de Ceguera un <b>15 %</b>.</li><li><b>Reduce</b> la precisión del haz de la linterna un <b>20 %</b>.</li><br><br><i>Usar el botón de objeto:</i> Intenta cegar al asesino durante un máximo de <span class=\"Highlight2\">12 segundos</span>. <b>+30 % de brillo, +15 % de duración, -20 % de precisión</b>"
+      },
+      "descricao_localizacao": {
+        "namespace": "",
+        "chaves": [
+          "0FC05EC5473F968097A803ADF11079AF",
+          "CD52B20246AD5C067B234DABD170F6D2"
+        ]
+      }
     }
   ],
   "Mapas": [
@@ -1075,7 +1133,19 @@
             }
           }
         }
-      ]
+      ],
+      "descricoes": {
+        "pt-BR": "Olhando para ele, as direções não fazem sentido. Mas simplesmente segurá-lo deixa você com uma intuição assombrosa.<br><li>Aperte o Botão de Usar Item para revelar as auras de todas as barricadas e pulos a até <b>24 m</b> por <b>10 s</b>.</li><li>Usar a interação secundária cria um feixe de luz na localização do Sobrevivente. Geradores a até <b>32 m</b> do feixe de luz são revelados com auras vermelhas.</li><li><b>4 cargas</b>.</li><br><br><i>Botão de Usar Item:</i> revela as auras de todas as barricadas e pulos a até <b>24 m</b> por <b>10 s</b>. Use a interação secundária para criar um feixe de luz e revelar Geradores próximos a até <b>32 m</b>.",
+        "en": "Looking at it, the directions make no sense. But merely holding it grants you an uncanny intuition.<br><li>Press the Use Item Button to reveal auras of all pallets and vaults within <b>24 meters</b> for <b>10 seconds</b>.</li><li>Using the secondary interaction creates a beam of light at the Survivor's location. Generators within <b>32 meters</b> of the beam of light have their auras revealed.</li><li>4 charges.</li><br><br><i>Use Item button:</i> Reveal auras of all pallets and vaults within <b>24 meters</b> for <b>10 seconds</b>. Use the secondary interaction to create a beam of light and reveal nearby Generators within <b>32 meters</b>.",
+        "es": "Cuando lo observas, las indicaciones no tienen sentido. Sin embargo, sostenerlo entre tus manos te confiere una extraña intuición.<br><li>Pulsa el botón Usar objeto para revelar las auras de todos los palés y zonas de salto en un radio de <b>24 metros</b> durante <b>10 segundos</b>.</li><li>Usar la interacción secundaria crea un rayo de luz en la ubicación del superviviente. Los generadores en un radio de <b>32 metros</b> del rayo de luz se revelarán con auras rojas.</li><li>4 cargas</li>.<br><br><i>Usar el botón de objeto:</i> Revela las auras de todos los palés y zonas de salto en un radio de <b>24 metros</b> durante <b>10 segundos</b>. Usa la interacción secundaria para crear un rayo de luz y revelar generadores cercanos en un radio de <b>32 metros</b>."
+      },
+      "descricao_localizacao": {
+        "namespace": "",
+        "chaves": [
+          "078D8D9F46C319C3815155866F6909CC",
+          "B1B293024DB2AF90879F7C86A483014E"
+        ]
+      }
     },
     {
       "nome": "Mapa Rabiscado",
@@ -1170,7 +1240,19 @@
             }
           }
         }
-      ]
+      ],
+      "descricoes": {
+        "pt-BR": "Olhando para o pergaminho, um caminho aparece na sua mente. Instantes depois, você se sente perdido novamente.<br><li>Aperte o Botão de Usar Item para revelar as auras de todas as barricadas e pulos a até <b>32 m</b> por <b>12 s</b>.</li><li>Usar a interação secundária cria um feixe de luz na localização do Sobrevivente. Geradores a até <b>32 m</b> do feixe de luz são revelados com auras vermelhas.</li><li> <b>5 cargas</b>.</li><br><br><i>Botão de Usar Item:</i> revela as auras de todas as barricadas e pulos a até <b>32 m</b> por <b>12 s</b>. Use a interação secundária para criar um feixe de luz e revelar Geradores próximos a até <b>32 m</b>.",
+        "en": "Peering at the parchment, a path appears in your mind. Moments later, you feel lost again.<br><li>Press the Use Item Button to reveal auras of all pallets and vaults within <b>32 meters</b> for <b>12 seconds</b>.</li><li>Using the secondary interaction creates a beam of light at the Survivor's location. Generators within <b>32 meters</b> of the beam of light have their auras revealed.</li><li>5 charges.</li><br><br><i>Use Item button:</i> Reveal auras of all pallets and vaults within <b>32 meters</b> for <b>12 seconds</b>. Use the secondary interaction to create a beam of light and reveal nearby Generators within <b>32 meters</b>.",
+        "es": "Observando el pergamino, un camino aparece en tu mente. Momentos después, vuelves a sentir que has perdido el rumbo.<br><li>Pulsa el botón Usar objeto para revelar las auras de todos los palés y zonas de salto en un radio de <b>32 metros</b> durante <b>12 segundos</b>.</li><li>Usar la interacción secundaria crea un rayo de luz en la ubicación del superviviente. Los generadores en un radio de <b>32 metros</b> del rayo de luz se revelarán con auras rojas.</li><li>5 cargas</li>.<br><br><i>Usar el botón de objeto:</i> Revela las auras de todos los palés y zonas de salto en un radio de <b>32 metros</b> durante <b>12 segundos</b>. Usa la interacción secundaria para crear un rayo de luz y revelar generadores cercanos en un radio de <b>32 metros</b>."
+      },
+      "descricao_localizacao": {
+        "namespace": "",
+        "chaves": [
+          "E203FFF34B5709FAED9132B11CB35FC5",
+          "958CCA144785EE3D7D7C7AA7F47D7348"
+        ]
+      }
     },
     {
       "nome": "Mapa Anotado",
@@ -1265,7 +1347,19 @@
             }
           }
         }
-      ]
+      ],
+      "descricoes": {
+        "pt-BR": "O esboço está limpo e detalhado. Um conhecimento estranho flui para dentro de você, seguido por uma incerteza terrível.<br><li>Aperte o Botão de Usar Item para revelar as auras de todas as barricadas e pulos a até <b>40 m</b> por <b>14 s</b>.</li><li>Usar a interação secundária cria um feixe de luz na localização do Sobrevivente. Geradores a até <b>32 m</b> do feixe de luz são revelados com auras vermelhas.</li><li><b>6 cargas</b>.</li><br><br><i>Botão de Usar Item:</i> revela as auras de todas as barricadas e pulos a até <b>40 m</b> por <b>14 s</b>. Use a interação secundária para criar um feixe de luz e revelar Geradores próximos a até <b>32 m</b>.",
+        "en": "The sketch is clear and detailed. Strange knowledge flows into you, followed by dread uncertainty.<br><li>Press the Use Item Button to reveal auras of all pallets and vaults within <b>40 meters</b> for <b>14 seconds</b>.</li><li>Using the secondary interaction creates a beam of light at the Survivor's location. Generators within <b>32 meters</b> of the beam of light have their auras revealed.</li><li>6 charges.</li><br><br><i>Use Item button:</i> Reveal auras of all pallets and vaults within <b>40 meters</b> for <b>14 seconds</b>. Use the secondary interaction to create a beam of light and reveal nearby Generators within <b>32 meters</b>.",
+        "es": "El dibujo es claro y detallado. Un extraño conocimiento fluye en tu interior, seguido de una incertidumbre aterradora.<br><li>Pulsa el botón Usar objeto para revelar las auras de todos los palés y zonas de salto en un radio de <b>40 metros</b> durante <b>14 segundos</b>.</li><li>Usar la interacción secundaria crea un rayo de luz en la ubicación del superviviente. Los generadores en un radio de <b>32 metros</b> del rayo de luz se revelarán con auras rojas.</li><li>6 cargas</li>.<br><br><i>Usar el botón de objeto:</i> Revela las auras de todos los palés y zonas de salto en un radio de <b>40 metros</b> durante <b>14 segundos</b>. Usa la interacción secundaria para crear un rayo de luz y revelar generadores cercanos en un radio de <b>32 metros</b>."
+      },
+      "descricao_localizacao": {
+        "namespace": "",
+        "chaves": [
+          "8D0A018A445145A495C325A69F7063E3",
+          "FA56996043390FB7E5D4B481185279C6"
+        ]
+      }
     }
   ],
   "Kit Médico": [
@@ -1498,7 +1592,19 @@
             }
           }
         }
-      ]
+      ],
+      "descricoes": {
+        "pt-BR": "Um kit médico rudimentar que pode salvar vidas em emergências, mesmo com alguns itens faltando.<br><li><b>24 cargas</b>.</li><li><b>Aumenta</b> em <b>35%</b> a velocidade com que você cura os outros.</li><li>Libera a ação de <b>autocura</b>.</li><li><b>Diminui</b> em <b>33%</b> a velocidade e a eficiência com que você se cura.</li><br><span class=\"ReminderText\">São necessárias <b>16 </b> cargas para realizar uma cura completa.</span><br><br><span class=\"FlavorText\">\"Mal tem material suficiente para um curativo decente.\"</span><br><br><i>Botão de Usar Item:</i> Cura outros Sobreviventes <span class=\"Highlight1\">+35% mais rápido</span> ou a si mesmo em até <span class=\"Highlight2\">24 s</span>.",
+        "en": "A rudimentary aid kit which can save lives in emergencies, even if it's lacking some of its supplies.<br><li><b>24 charges</b>.</li><li><b>Increases</b> the speed that you heal others by <b>35%</b>.</li><li>Unlocks the <b>self-healing</b> action.</li><li><b>Decreases</b> the speed and efficiency when healing yourself by <b>33%</b>.</li><br><span class=\"ReminderText\">A full heal requires <b>16</b> charges.</span><br><br><span class=\"FlavorText\">\"Barely has enough material for a decent patch-up.\"</span><br><br><i>Use Item button:</i> Heal other Survivors <span class=\"Highlight1\">+35% faster</span> or yourself for up to <span class=\"Highlight2\">24s</span>.",
+        "es": "Un rudimentario botiquín de primeros auxilios que puede salvar vidas en caso de emergencia, incluso aunque le falte algún que otro suministro.<br><li><b>24 cargas</b>.</li><li><b>Aumenta</b> la velocidad a la que curas a otros un <b>35 %</b>.</li><li>Permite usar <b>Autocuración</b>.</li><li><b>Reduce</b> la velocidad y eficiencia al curarte un <b>33 %</b>.</li><br><span class=\"ReminderText\">Una curación completa necesita <b>16</b> cargas.</span><br><br><span class=\"FlavorText\">\"Apenas posee material suficiente para una cura decente\".</span><br><br><i>Usar el botón de objeto:</i> Cura a otros supervivientes un <span class=\"Highlight1\">35 % más rápido</span> o a ti durante un máximo de <span class=\"Highlight2\">24 segundos</span>."
+      },
+      "descricao_localizacao": {
+        "namespace": "",
+        "chaves": [
+          "6951DC284BD56F737590D1BA514E0A2B",
+          "6A17EC7B433BE2B65D79B49E5975A54C"
+        ]
+      }
     },
     {
       "nome": "Kit de Primeiros Socorros",
@@ -1729,7 +1835,12 @@
             }
           }
         }
-      ]
+      ],
+      "descricoes": {
+        "pt-BR": "Use o kit médico para curar outro sobrevivente ou para se curar.",
+        "en": "Use the med-kit to heal another Survivor or yourself.",
+        "es": "Usa el botiquín para curar a otro superviviente o para curarte."
+      }
     },
     {
       "nome": "Kit Médico Emergencial",
@@ -1960,7 +2071,19 @@
             }
           }
         }
-      ]
+      ],
+      "descricoes": {
+        "pt-BR": "Um kit médico considerável, bem-organizado e equipado com os melhores suprimentos de emergência.<br><li><b>24 cargas</b>.</li><li><b>Aumenta</b> em <b>45%</b> a velocidade com que você cura os outros.</li><li>Libera a ação de <b>autocura</b>.</li><li><b>Diminui</b> em <b>33%</b> a velocidade e a eficiência com que você se cura.</li><br><span class=\"ReminderText\">São necessárias <b>16 </b> cargas para realizar uma cura completa.</span><br><br><span class=\"FlavorText\">\"Existe cura pra quase tudo... mas não pra isso.\"</span><br><br><i>Botão de Usar Item:</i> Cura outros Sobreviventes <span class=\"Highlight1\">+45% mais rápido</span> ou a si mesmo em até <span class=\"Highlight2\">24 s</span>.",
+        "en": "A sturdy and well organized medical kit equipped with top condition emergency supplies.<br><li><b>24 charges</b>.</li><li><b>Increases</b> the speed that you heal others by <b>45%</b>.</li><li>Unlocks the <b>self-healing</b> action.</li><li><b>Decreases</b> the speed and efficiency when healing yourself by <b>33%</b>.</li><br><span class=\"ReminderText\">A full heal requires <b>16</b> charges.</span><br><br><span class=\"FlavorText\">\"There is a cure for almost everything… but not for this.\"</span><br><br><i>Use Item button:</i>  Heal other Survivors <span class=\"Highlight1\">+45% faster</span> or yourself for up to <span class=\"Highlight2\">24s</span>.",
+        "es": "Un botiquín médico robusto y bien organizado, equipado con suministros de emergencia de primera calidad.<br><li><b>24 cargas</b>.</li><li><b>Aumenta</b> la velocidad a la que curas a otros un <b>45 %</b>.</li><li>Permite usar <b>Autocuración</b>.</li><li><b>Reduce</b> la velocidad y eficiencia al curarte un <b>33 %</b>.</li><br><span class=\"ReminderText\">Una curación completa necesita <b>16</b> cargas.</span><br><br><span class=\"FlavorText\">\"Hay una cura para casi todo..., pero no para esto\".</span><br><br><i>Usar el botón de objeto:</i>  Cura a otros supervivientes un <span class=\"Highlight1\">+45 % más rápido</span> o a ti durante un máximo de <span class=\"Highlight2\">24 segundos</span>."
+      },
+      "descricao_localizacao": {
+        "namespace": "",
+        "chaves": [
+          "76CBE38442556C4843319CBB0D530C61",
+          "0E71297940B6CDC7FA1DEC921AC52750"
+        ]
+      }
     },
     {
       "nome": "Kit Médico de Guarda-Florestal",
@@ -2191,7 +2314,19 @@
             }
           }
         }
-      ]
+      ],
+      "descricoes": {
+        "pt-BR": "Uma caixa de metal grande com suprimentos médicos para resgates de emergência em locais difíceis de alcançar, geralmente isolados.<br><li><b>24 cargas</b>.</li><li><b>Aumenta</b> em <b>50%</b> a velocidade com que você cura os outros.</li><li>Libera a ação de <b>autocura</b>.</li><li><b>Diminui</b> em <b>33%</b> a velocidade e a eficiência com que você se cura.</li><br><span class=\"ReminderText\">São necessárias <b>16</b> cargas para realizar uma cura completa.</span><br><br><span class=\"FlavorText\">\"Uma pequena placa com uma inscrição pode ser encontrada colada ao painel traseiro: VZ.ID-3994723.\"</span><br><br><i>Botão de Usar Item:</i> Cura outros Sobreviventes <span class=\"Highlight1\">+50% mais rápido</span> ou a si mesmo em até <span class=\"Highlight2\">24 s</span>.",
+        "en": "A large metal box containing medical supplies aimed for emergency rescues in hard to reach, often isolated locations.<br><li><b>24 charges</b>.</li><li><b>Increases</b> the speed that you heal others by <b>50%</b>.</li><li>Unlocks the <b>self-healing</b> action.</li><li><b>Decreases</b> the speed and efficiency when healing yourself by <b>33%</b>.</li><br><span class=\"ReminderText\">A full heal requires <b>16</b> charges.</span><br><br><span class=\"FlavorText\">\"A small engraved label can be found glued to the back panel: VK.ID-3994723.\"</span><br><br><i>Use Item button:</i>  Heal other Survivors <span class=\"Highlight1\">+50% faster</span> or yourself for up to <span class=\"Highlight2\">24s</span>.",
+        "es": "Una caja grande de metal que contiene suministros médicos para rescates de emergencia en lugares inaccesibles y muchas veces aislados.<br><li><b>24 cargas</b>.</li><li><b>Aumenta</b> la velocidad a la que curas a otros un <b>50 %</b>.</li><li>Permite usar <b>Autocuración</b>.</li><li><b>Reduce</b> la velocidad y eficiencia al curarte un <b>33 %</b>.</li><br><span class=\"ReminderText\">Una curación completa necesita <b>16</b> cargas.</span><br><br><span class=\"FlavorText\">\"Pegada en la parte posterior se puede ver una etiqueta en la que pone lo siguiente: VZ.ID-3994723\".</span><br><br><i>Usar el botón de objeto:</i>  Cura a otros supervivientes un <span class=\"Highlight1\">+50 % más rápido</span> o a ti durante un máximo de <span class=\"Highlight2\">24 segundos</span>."
+      },
+      "descricao_localizacao": {
+        "namespace": "",
+        "chaves": [
+          "86D918D8446DE6B525A628AACF68C004",
+          "9A7309094182FC21AE02C8AFE322767C"
+        ]
+      }
     }
   ],
   "Caixa de Ferramenta": [
@@ -2390,7 +2525,19 @@
             }
           }
         }
-      ]
+      ],
+      "descricoes": {
+        "pt-BR": "Caixa de metal contendo ferramentas em más condições que podem quebrar a qualquer momento. Mesmo sem treinamento, pode ser usada para consertar ou quebrar diversos componentes mecânicos.<br><li><b>16 cargas</b>.</li><li><b>Aumenta</b> em <b>50%</b> a velocidade de reparo.</li><li><b>Diminui</b> em <b>10%</b> a zona de sucesso do Teste de Perícia.</li><li>Libera a ação de <b>sabotagem</b>.</li><br><span class=\"ReminderText\">São necessárias <b>90</b> cargas para reparar um gerador.</span><br><span class=\"ReminderText\">São necessárias <b>6</b> cargas para sabotar um gancho.</span><br><br><span class=\"FlavorText\">\"Você chama isso de ferramentas? Sério mesmo?\"</span><br><br><i>Botão de Usar Item:</i> Conserta Geradores <span class=\"Highlight1\">+50% mais rápido</span> ou Sabota Ganchos em até <span class=\"Highlight2\">16 s</span>. <b>-10% de tamanho do Teste de Perícia</b>",
+        "en": "Metal box containing out of condition tools that could break at any moment. Even without training, can be used to repair or break various mechanical components.<br><li><b>16 charges</b>.</li><li><b>Increases</b> repair speed by <b>50%</b>.</li><li><b>Decreases</b> Skill Check success zone size by <b>10%</b>.</li><li>Unlocks the <b>sabotage</b> action.</li><br><span class=\"ReminderText\">Repairing a generator requires <b>90</b> charges.</span><br><span class=\"ReminderText\">Sabotaging a hook requires <b>6</b> charges.</span><br><br><span class=\"FlavorText\">\"You call these tools?… Really?\"</span><br><br><i>Use Item button:</i> Repair Generators <span class=\"Highlight1\">+50% faster</span> or Sabotage Hooks for up to <span class=\"Highlight2\">16s</span>.  <b>-10% Skill Check size</b>",
+        "es": "Caja de metal que contiene herramientas en malas condiciones que podrían romperse en cualquier momento. Incluso siendo profano en la materia, se puede usar para reparar o romper diferentes componentes mecánicos.<br><li><b>16 cargas</b>.</li><li><b>Aumenta</b> la velocidad de reparación un <b>50 %</b>.</li><li><b>Reduce</b> el tamaño de las áreas de éxito en pruebas de habilidad un <b>10 %</b>.</li><li>Permite usar <b>Sabotaje</b>.</li><br><span class=\"ReminderText\">Hacen falta <b>90</b> cargas para reparar un generador.</span><br><span class=\"ReminderText\">Hacen falta <b>6</b> cargas para sabotear un gancho.</span><br><br><span class=\"FlavorText\">\"¿Llamas herramientas a esto?... ¿En serio?\".</span><br><br><i>Usar el botón de objeto:</i> Repara generadores un <span class=\"Highlight1\">+50 % más rápido</span> o sabotea ganchos durante un máximo de <span class=\"Highlight2\">16 segundos</span>. <b>-10 % en el tamaño de la prueba de habilidad</b>."
+      },
+      "descricao_localizacao": {
+        "namespace": "",
+        "chaves": [
+          "1909D8A7472ABAE80AE672A48446185B",
+          "858FB8E5472DAC23106D3489B3BEBAFE"
+        ]
+      }
     },
     {
       "nome": "Caixa de Ferramentas",
@@ -2587,7 +2734,12 @@
             }
           }
         }
-      ]
+      ],
+      "descricoes": {
+        "pt-BR": "Use a caixa de ferramentas para acelerar o reparo de geradores ou sabotar ganchos.",
+        "en": "Use the toolbox to repair Generators faster or sabotage Hooks.",
+        "es": "Usa la caja de herramientas para reparar generadores más rápido o sabotear ganchos."
+      }
     },
     {
       "nome": "Caixa de Ferramentas Espaçosa",
@@ -2784,7 +2936,19 @@
             }
           }
         }
-      ]
+      ],
+      "descricoes": {
+        "pt-BR": "Uma caixa de metal grande com ferramentas básicas e peças mecânicas extras. Mesmo sem treinamento, pode ser usada para consertar ou quebrar diversos componentes mecânicos.<br><li><b>32 cargas</b>.</li><li><b>Aumenta</b> em <b>50%</b> a velocidade de reparo.</li><li>Libera a ação de <b>sabotagem</b>.</li><li><b>Aumenta</b> em <b>50%</b> a velocidade de sabotagem.</li><br><span class=\"ReminderText\">São necessárias <b>90</b> cargas para reparar um gerador.</span><br><span class=\"ReminderText\">São necessárias <b>6</b> cargas para sabotar um gancho.</span><br><br><i>Botão de Usar Item:</i> Conserta Geradores <span class=\"Highlight1\">+50% mais rápido</span> ou Sabota Ganchos em até <span class=\"Highlight2\">32 s</span>. <b>+50% de velocidade de sabotagem.</b>",
+        "en": "A large metal box containing basic tools and extra mechanical parts. Even without training, can be used to repair or break various mechanical components.<br><li><b>32 charges</b>.</li><li><b>Increases</b> repair speed by <b>50%</b>.</li><li>Unlocks the <b>sabotage</b> action.</li><li><b>Increases</b> sabotage speed by <b>50%</b>.</li><br><span class=\"ReminderText\">Repairing a generator requires <b>90</b> charges.</span><br><span class=\"ReminderText\">Sabotaging a hook requires <b>6</b> charges.</span><br><br><i>Use Item button:</i> Repair Generators <span class=\"Highlight1\">+50% faster</span> or Sabotage Hooks for up to <span class=\"Highlight2\">32s</span>. <b>+50% Sabotage speed.</b>",
+        "es": "Una caja grande de metal que contiene herramientas básicas y recambios mecánicos. Incluso siendo profano en la materia, se puede usar para reparar o romper diferentes componentes mecánicos.<br><li><b>32 cargas</b>.</li><li><b>Aumenta</b> la velocidad de reparación un <b>50 %</b>.</li><li>Permite usar <b>Sabotaje</b>.</li><li><b>Aumenta</b> la velocidad de sabotaje un <b>50 %</b>.</li><br><span class=\"ReminderText\">Hacen falta <b>90</b> cargas para reparar un generador.</span><br><span class=\"ReminderText\">Hacen falta <b>6</b> cargas para sabotear un gancho.</span><br><br><i>Usar el botón de objeto:</i> Repara generadores un <span class=\"Highlight1\">50 % más rápido</span> o sabotea ganchos durante un máximo de <span class=\"Highlight2\">32 segundos</span>. <b>+50 % de velocidad de sabotaje.</b>"
+      },
+      "descricao_localizacao": {
+        "namespace": "",
+        "chaves": [
+          "07EDC1F94E8F72D8B04313B607C750D2",
+          "CFBF61A046F1096DACDCDF84414A38DB"
+        ]
+      }
     },
     {
       "nome": "Caixa de Ferramentas de Mecânico",
@@ -2981,7 +3145,19 @@
             }
           }
         }
-      ]
+      ],
+      "descricoes": {
+        "pt-BR": "Caixa de metal com ferramentas mecânicas especializadas. Mesmo sem treinamento, pode ser usada para consertar ou quebrar diversos componentes mecânicos.<br><li><b>16 cargas</b>.</li><li><b>Aumenta</b> em <b>75%</b> a velocidade de reparo.</li><li>Libera a ação de <b>sabotagem</b>.</li><li><b>Aumenta</b> em <b>25%</b> a velocidade de sabotagem.</li><br><span class=\"ReminderText\">São necessárias <b>90</b> cargas para reparar um gerador.</span><br><span class=\"ReminderText\">São necessárias <b>6</b> cargas para sabotar um gancho.</span><br><br><br><i>Botão de Usar Item:</i> Conserta Geradores <span class=\"Highlight1\">+75% mais rápido</span> ou Sabota Ganchos em até <span class=\"Highlight2\">16 s</span>. <b>+25% de velocidade de sabotagem.</b>",
+        "en": "Metal box with specialized mechanics tools. Even without training, can be used to repair or break various mechanical components.<br><li><b>16 charges</b>.</li><li><b>Increases</b> repair speed by <b>75%</b>.</li><li>Unlocks the <b>sabotage</b> action.</li><li><b>Increases</b> sabotage speed by <b>25%</b>.</li><br><span class=\"ReminderText\">Repairing a generator requires <b>90</b> charges.</span><br><span class=\"ReminderText\">Sabotaging a hook requires <b>6</b> charges.</span><br><br><br><i>Use Item button:</i> Repair Generators <span class=\"Highlight1\">+75% faster</span> or Sabotage Hooks for up to <span class=\"Highlight2\">16s</span>. <b>+25% Sabotage speed.</b>",
+        "es": "Caja de metal que contiene herramientas mecánicas especializadas. Incluso siendo profano en la materia, se puede usar para reparar o romper diferentes componentes mecánicos.<br><li><b>16 cargas</b>.</li><li><b>Aumenta</b> la velocidad de reparación un <b>75 %</b>.</li><li>Permite usar <b>Sabotaje</b>.</li><li><b>Aumenta</b> la velocidad de sabotaje un <b>25 %</b>.</li><br><span class=\"ReminderText\">Hacen falta <b>90</b> cargas para reparar un generador.</span><br><span class=\"ReminderText\">Hacen falta <b>6</b> cargas para sabotear un gancho.</span><br><br><br><i>Usar el botón de objeto:</i> Repara generadores un <span class=\"Highlight1\">+75 % más rápido</span> o sabotea ganchos durante un máximo de <span class=\"Highlight2\">16 segundos</span>. <b>+25 % de velocidad de sabotaje.</b>"
+      },
+      "descricao_localizacao": {
+        "namespace": "",
+        "chaves": [
+          "058E8AB443E4147320F3909F167400A5",
+          "279E1F49493B9CA19C4DC587B8493439"
+        ]
+      }
     },
     {
       "nome": "Caixa de Ferramentas de Engenheiro",
@@ -3178,7 +3354,19 @@
             }
           }
         }
-      ]
+      ],
+      "descricoes": {
+        "pt-BR": "Caixa de metal com ferramentas de engenharia altamente especializadas. A maioria das ferramentas ainda pode ser usada por leigos para fazer consertos rápidos ou quebrar diferentes componentes mecânicos.<br><li><b>16 cargas</b>.</li><li><b>Aumenta</b> em <b>100%</b> a velocidade de reparo.</li><li>Libera a ação de <b>sabotagem</b>.</li><li><b>Aumenta</b> em <b>10%</b> a velocidade de sabotagem.</li><br><span class=\"ReminderText\">São necessárias <b>90</b> cargas para reparar um gerador.</span><br><span class=\"ReminderText\">São necessárias <b>6</b> cargas para sabotar um gancho.</span><br><br><span class=\"FlavorText\">\"Criei ferramentas incomparáveis e fiquei paralisado quando foram roubadas de mim. Essas são apenas réplicas fajutas, cuspidas pela Névoa.\" — Diário de Vigo</span><br><br><i>Botão de Usar Item:</i> Conserta Geradores <span class=\"Highlight1\">+100% mais rápido</span> ou Sabota Ganchos em até <span class=\"Highlight2\">16 s</span>. <b>+10% de velocidade de sabotagem.</b>",
+        "en": "Metal box with highly specialized tools meant for engineering. Most of the tools can still be used by neophytes to make fast repairs or break various mechanical components.<br><li><b>16 charges</b>.</li><li><b>Increases</b> repair speed by <b>100%</b>.</li><li>Unlocks the <b>sabotage</b> action.</li><li><b>Increases</b> sabotage speed by <b>10%</b>.</li><br><span class=\"ReminderText\">Repairing a generator requires <b>90</b> charges.</span><br><span class=\"ReminderText\">Sabotaging a hook requires <b>6</b> charges.</span><br><br><span class=\"FlavorText\">\"I've created tools beyond compare and stood paralyzed as they were stolen from me. These are but a poor replica, spat out by The Fog.\" –Vigo's Journal</span><br><br><i>Use Item button:</i> Repair Generators <span class=\"Highlight1\">+100% faster</span> or Sabotage Hooks for up to <span class=\"Highlight2\">16s</span>. <b>+10% Sabotage speed.</b>",
+        "es": "Una caja de metal con herramientas altamente especializadas de ingeniería. Aun así, los neófitos todavía se las pueden apañar para llevar a cabo reparaciones rápidas de diversos componentes mecánicos con ellas.<br><li><b>16 cargas</b>.</li><li><b>Aumenta</b> la velocidad de reparación un <b>100 %</b>.</li><li>Permite usar <b>Sabotaje</b>.</li><li><b>Aumenta</b> la velocidad de sabotaje un <b>10 %</b>.</li><br><span class=\"ReminderText\">Hacen falta <b>90</b> cargas para reparar un generador.</span><br><span class=\"ReminderText\">Hacen falta <b>6</b> cargas para sabotear un gancho.</span><br><br><span class=\"FlavorText\">\"He creado herramientas incomparables y me quedé paralizado mientras me las robaban. Estas no son más que pobres réplicas, escupidas por la niebla\". (Diario de Vigo)</span><br><br><i>Usar el botón de objeto:</i> Repara generadores un <span class=\"Highlight1\">+100 % más rápido</span> o sabotea ganchos durante un máximo de <span class=\"Highlight2\">16 segundos</span>. <b>+10 % de velocidad de sabotaje.</b>"
+      },
+      "descricao_localizacao": {
+        "namespace": "",
+        "chaves": [
+          "BC73528E415A5B8A023A80BD84B56F3C",
+          "61284BAF4EF21D2A1D926EA561E6DADD"
+        ]
+      }
     },
     {
       "nome": "Caixa de Ferramentas do Alex",
@@ -3375,7 +3563,19 @@
             }
           }
         }
-      ]
+      ],
+      "descricoes": {
+        "pt-BR": "Uma caixa de metal que contém principalmente serras e alicates de pressão de vários tamanhos, mas também outras ferramentas. Ainda que a função dos objetos dessa caixa seja claramente destrutiva, eles também podem ser usados para reparar diversos componentes mecânicos.<br><li><b>18 cargas</b>.</li><li><b>Aumenta</b> em <b>10%</b> a velocidade de reparo.</li><li>Libera a ação de <b>sabotagem</b>.</li><li><b>Aumenta</b> em <b>100%</b> a velocidade de sabotagem.</li><br><span class=\"ReminderText\">São necessárias <b>90</b> cargas para reparar um gerador.</span><br><span class=\"ReminderText\">São necessárias <b>6</b> cargas para sabotar um gancho.</span><br><br><span class=\"FlavorText\">\"A maioria das ferramentas está indicada como 'Propriedade do Alex'.\"</span><br><br><i>Botão de Usar Item:</i> Conserta Geradores <span class=\"Highlight1\">+10% mais rápido</span> ou Sabota Ganchos em até <span class=\"Highlight2\">18 s</span>. <b>+100% de velocidade de sabotagem.</b>",
+        "en": "A metal box containing mainly saws and vice grips of varying sizes but also other tools. Even though the content of this Toolbox is clearly aimed at destructive deeds, it can be used to repair various mechanical components as well.<br><li><b>18 charges</b>.</li><li><b>Increases</b> repair speed by <b>10%</b>.</li><li>Unlocks the <b>sabotage</b> action.</li><li><b>Increases</b> sabotage speed by <b>100%</b>.</li><br><span class=\"ReminderText\">Repairing a generator requires <b>90</b> charges.</span><br><span class=\"ReminderText\">Sabotaging a hook requires <b>6</b> charges.</span><br><br><span class=\"FlavorText\">\"Most of the tools are identified as 'owned by Alex'.\"</span><br><br><i>Use Item button:</i> Repair Generators <span class=\"Highlight1\">+10% faster</span> or Sabotage Hooks for up to <span class=\"Highlight2\">18s</span>. <b>+100% Sabotage speed.</b>",
+        "es": "Una caja de metal que contiene principalmente serruchos y alicates de presión de diferentes tamaños, pero también otras herramientas. Aunque el contenido de esta caja de herramientas está destinado sin duda a fines destructivos, también sirve para reparar diversos componentes mecánicos.<br><li><b>18 cargas</b>.</li><li><b>Aumenta</b> la velocidad de reparación un <b>10 %</b>.</li><li>Permite usar <b>Sabotaje</b>.</li><li><b>Aumenta</b> la velocidad de sabotaje un <b>100 %</b>.</li><br><span class=\"ReminderText\">Hacen falta <b>90</b> cargas para reparar un generador.</span><br><span class=\"ReminderText\">Hacen falta <b>6</b> cargas para sabotear un gancho.</span><br><br><span class=\"FlavorText\">\"En la mayoría de las herramientas pone: 'Propiedad de Alex'\".</span><br><br><i>Usar el botón de objeto:</i> Repara generadores un <span class=\"Highlight1\">+10 % más rápido</span> o sabotea ganchos durante un máximo de <span class=\"Highlight2\">18 segundos</span>. <b>+100 % de velocidad de sabotaje.</b>"
+      },
+      "descricao_localizacao": {
+        "namespace": "",
+        "chaves": [
+          "1A2A23064982CC6113EFF9B68D252175",
+          "C98134914304293D83F0E4A2EBD9DF87"
+        ]
+      }
     }
   ],
   "Frasco de Névoa": [
@@ -3472,7 +3672,19 @@
             }
           }
         }
-      ]
+      ],
+      "descricoes": {
+        "pt-BR": "Criação feita pelas mãos de uma pessoa novata, dedicada e tímida.<br><li>Solta Névoa concentrada.</li><li>Ela dura <b>8 s</b></li><li>A Nuvem de Névoa se expande até um máximo de <b>8 m</b>.</li><li>Dentro de uma Nuvem de Névoa, auras são suprimidas e os Sobreviventes não deixam marcas ou fazem barulho.</li><li>Tem 4 cargas.</li><li>Recarrega em <b>70 s</b>.</li><br><br><i>Botão Usar Item:</i>: solta Névoa concentrada. Ela dura <b>8 s</b> e se expande até um máximo de <b>8 m</b>. Oculta auras, marcas e suprime os sons do Sobrevivente.<br><br>Tem 4 cargas. Recarrega em <b>70 s</b>.",
+        "en": "Made by the hands of a diligent but timid novice.<br><li>Releases concentrated Fog.</li><li>Fog Cloud lasts for <b>8 seconds</b></li><li>Fog Cloud expands to a maximum of <b>8 meters</b>.</li><li>While inside a Fog Cloud, auras are suppressed, and Survivors leave no scratch marks and make no sound.</li><li>Has 4 charges.</li><li>Recharges over <b>70 seconds</b>.</li><br><br><i>Use Item button:</i> Releases concentrated Fog. Fog Cloud lasts for <b>8 seconds</b> and expands to a maximum of <b>8 meters</b>. It hides auras, scratch marks, and suppresses Survivor sounds.<br><br>Has 4 charges. Recharges over <b>70 seconds</b>.",
+        "es": "Hecho con las manos de un aprendiz tímido, pero diligente.<br><li> Libera niebla concentrada.</li><li>La nube de niebla dura <b>8 segundos</b>.</li><li>La niebla se expande hasta un máximo de <b>8 metros</b>.</li><li>Dentro de una nube de niebla, las auras se eliminan, y los supervivientes no dejan marcas de arañazos ni hacen ruido.</li><li>Tiene 4 cargas.</li><li>Se recarga durante <b>70 segundos</b>.</li><br><br><i>Usar el botón de objeto:</i> Libera niebla concentrada. La nube de niebla dura <b>8 segundos</b> y se expande hasta un máximo de <b>8 metros</b>. Oculta las auras y las marcas de arañazos, y elimina los sonidos de los supervivientes.<br><br>Tiene 4 cargas. Se recarga durante <b>70 segundos</b>."
+      },
+      "descricao_localizacao": {
+        "namespace": "",
+        "chaves": [
+          "7B16C9214023CD8E7CEDB2BF53CF0340",
+          "2FC9168D4C57C9BF7BBEB2959120CFB6"
+        ]
+      }
     },
     {
       "nome": "Frasco de Névoa de Artesão",
@@ -3567,7 +3779,19 @@
             }
           }
         }
-      ]
+      ],
+      "descricoes": {
+        "pt-BR": "Criação de uma vidraceira experiente que ama o que faz.<li>Solta Névoa concentrada.</li><li>Ela dura <b>10 s</b></li><li>A Nuvem de Névoa se expande até um máximo de <b>8 m</b>.</li><li>Dentro de uma Nuvem de Névoa, auras são suprimidas e os Sobreviventes não deixam marcas ou fazem barulho.</li><li>Tem 4 cargas.</li><li>Recarrega em <b>65 s</b>.</li><br><br><i>Botão Usar Item:</i>: solta Névoa concentrada. Ela dura <b>10 s</b> e se expande até um máximo de <b>8 m</b>. Oculta auras, marcas e suprime os sons do Sobrevivente.<br><br>Tem 4 cargas. Recarrega em <b>65 s</b>.",
+        "en": "Crafted by an experienced glazier with a love for her craft.<li>Releases concentrated Fog.</li><li>Fog Cloud lasts for <b>10 seconds</b></li><li>Fog Cloud expands to a maximum of <b>8 meters</b>.</li><li>While inside a Fog Cloud, auras are suppressed, and Survivors leave no scratch marks and make no sound.</li><li>Has 4 charges.</li><li>Recharges over <b>65 seconds</b>.</li><br><br><i>Use Item button:</i> Releases concentrated Fog. Fog Cloud lasts for <b>10 seconds</b> and expands to a maximum of <b>8 meters</b>. It hides auras, scratch marks, and suppresses Survivor sounds.<br><br>Has 4 charges. Recharges over <b>65 seconds</b>.",
+        "es": "Elaborado por una vidriera experimentada que amaba su oficio.<li>Libera niebla concentrada.</li><li>La nube de niebla dura <b>10 segundos</b>.</li><li>La niebla se expande hasta un máximo de <b>8 metros</b>.</li><li>Dentro de una nube de niebla, las auras se eliminan, y los supervivientes no dejan marcas de arañazos ni hacen ruido.</li><li>Tiene 4 cargas.</li><li>Se recarga durante <b>65 segundos</b>.</li><br><br><i>Usar el botón de objeto:</i> Libera niebla concentrada. La nube de niebla dura <b>10 segundos</b> y se expande hasta un máximo de <b>8 metros</b>. Oculta las auras y las marcas de arañazos, y elimina los sonidos de los supervivientes.<br><br>Tiene 4 cargas. Se recarga durante <b>65 segundos</b>."
+      },
+      "descricao_localizacao": {
+        "namespace": "",
+        "chaves": [
+          "DA0BBDBC4871CA40C3A0928935908E6D",
+          "F7ABA0944E4F07786E9FA5824C258E82"
+        ]
+      }
     },
     {
       "nome": "Frasco de Névoa de Vigo",
@@ -3662,7 +3886,19 @@
             }
           }
         }
-      ]
+      ],
+      "descricoes": {
+        "pt-BR": "Da coleção particular do homem. Inigualável.<li>Solta Névoa concentrada.</li><li>Ela dura <b>12 s</b></li><li>A Nuvem de Névoa se expande até um máximo de <b>8 m</b>.</li><li>Dentro de uma Nuvem de Névoa, auras são suprimidas e os Sobreviventes não deixam marcas ou fazem barulho.</li><li>Tem 4 cargas.</li><li>Recarrega em <b>60 s</b>.</li><br><br><i>Botão Usar Item:</i>: solta Névoa concentrada. Ela dura <b>12 s</b> e se expande até um máximo de <b>8 m</b>. Oculta auras, marcas e suprime os sons do Sobrevivente.<br><br>Tem 4 cargas. Recarrega em <b>60 s</b>.",
+        "en": "From the man’s own collection. Impeccable. Unparalleled.<li>Releases concentrated Fog.</li><li>Fog Cloud lasts for <b>12 seconds</b></li><li>Fog Cloud expands to a maximum of <b>8 meters</b>.</li><li>While inside a Fog Cloud, auras are suppressed, and Survivors leave no scratch marks and make no sound.</li><li>Has 4 charges.</li><li>Recharges over <b>60 seconds</b>.</li><br><br><i>Use Item button:</i> Releases concentrated Fog. Fog Cloud lasts for <b>12 seconds</b> and expands to a maximum of <b>8 meters</b>. It hides auras, scratch marks, and suppresses Survivor sounds.<br><br>Has 4 charges. Recharges over <b>60 seconds</b>.",
+        "es": "Un objeto de la colección del hombre. Impecable y único.<li> Libera niebla concentrada.</li><li>La nube de niebla dura <b>12 segundos</b>.</li><li>La niebla se expande hasta un máximo de <b>8 metros</b>.</li><li>Dentro de una nube de niebla, las auras se eliminan, y los supervivientes no dejan marcas de arañazos ni hacen ruido.</li><li>Tiene 4 cargas.</li><li>Se recarga durante <b>60 segundos</b>.</li><br><br><i>Usar el botón de objeto:</i> Libera niebla concentrada. La nube de niebla dura <b>12 segundos</b> y se expande hasta un máximo de <b>8 metros</b>. Oculta las auras y las marcas de arañazos, y elimina los sonidos de los supervivientes.<br><br>Tiene 4 cargas. Se recarga durante <b>60 segundos</b>."
+      },
+      "descricao_localizacao": {
+        "namespace": "",
+        "chaves": [
+          "E7523D2844C22153E13715897EE387A8",
+          "582049F648F974B5CE72809476134E08"
+        ]
+      }
     }
   ]
 }
