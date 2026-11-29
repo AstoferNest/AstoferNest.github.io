@@ -298,6 +298,9 @@ const i18n = {
         navBuilder: "Criar Build",
         navPool: "Acervo de Conteúdo",
         navPerks: "Todos os Perks",
+        navAddons: "Add-ons por Killer",
+        agTitle: "Add-ons por Killer",
+        agSearchLabel: "Buscar killer ou add-on",
         pgTitle: "Todos os Perks",
         pgSub: "Todos os perks do jogo dentro da moldura roxa, separados por lado.",
         navSaved: "Builds Salvas",
@@ -412,6 +415,9 @@ const i18n = {
         navBuilder: "Create Build",
         navPool: "Content Pool",
         navPerks: "All Perks",
+        navAddons: "Add-ons by Killer",
+        agTitle: "Add-ons by Killer",
+        agSearchLabel: "Search killers or add-ons",
         pgTitle: "All Perks",
         pgSub: "Every perk in the game inside the purple frame, split by side.",
         navSaved: "Saved Builds",
@@ -522,6 +528,9 @@ const i18n = {
         navBuilder: "Crear configuración",
         navPool: "Contenido",
         navPerks: "Todas las habilidades",
+        navAddons: "Accesorios por asesino",
+        agTitle: "Accesorios por asesino",
+        agSearchLabel: "Buscar asesino o accesorio",
         pgTitle: "Todas las habilidades",
         pgSub: "Explora las habilidades del juego por rol.",
         navSaved: "Configuraciones guardadas",
@@ -651,6 +660,7 @@ document.addEventListener('DOMContentLoaded', async () => {
         await loadData();
         populateThumbSelectors();
         renderDailyTab();
+        if (currentTab === 'addons') renderAddonGallery();
         renderPool();
         populateBuilder();
         renderPerkGallery();
@@ -711,6 +721,7 @@ function setLanguage(lang) {
     populateBuilder();
     populateThumbSelectors();
     renderPerkGallery();
+    if (currentTab === 'addons') renderAddonGallery();
     renderDailyTab();
     renderSquad(isSquadSpinning);
     renderSquadHistory();
@@ -886,6 +897,7 @@ function updateLanguageUI() {
     }
     const placeholders = {
         inputSearch: ['Buscar...', 'Search...', 'Buscar...'],
+        agSearch: ['Buscar killer ou add-on', 'Search killers or add-ons', 'Buscar asesino o accesorio'],
         pgSearch: ['Buscar perk...', 'Search perks...', 'Buscar habilidad...'],
         featuredSearch: ['Nome, perk, fonte...', 'Name, perk, source...', 'Nombre, habilidad, fuente...'],
         bldPerk0: ['Digite para buscar...', 'Type to search...', 'Escribe para buscar...'],
@@ -971,7 +983,56 @@ document.addEventListener('DOMContentLoaded', () => {
     if (s) s.addEventListener('input', e => { perkGalleryText = e.target.value; renderPerkGallery(); });
 });
 
-const TABS = ['main', 'daily', 'squad', 'featured', 'builder', 'pool', 'perks', 'saved', 'thumb'];
+function renderAddonGallery() {
+    const grid = $('addonGalleryGrid');
+    const query = norm($('agSearch').value);
+    const matches = ({ namePt, nameEn, nameEs, localizedNamePt }) =>
+        [namePt, nameEn, nameEs, localizedNamePt].some(name => norm(name).includes(query));
+    const rows = initialData.killers.flatMap(killer => {
+        const prefix = 'itens/kill/' + fmt(killer.namePt) + '/';
+        const addons = addonPairs(getKillerPower(killer) || {}).map(pair => addonEntry(pair, prefix));
+        const visible = matches(killer) ? addons : addons.filter(matches);
+        return visible.length ? [{ killer, addons: visible }] : [];
+    }).sort((a, b) => nm(a.killer).localeCompare(nm(b.killer), languageCodes[currentLang]));
+
+    $('agStatus').textContent = _L(
+        `${rows.length} killers com resultados`,
+        `${rows.length} killers with results`,
+        `${rows.length} asesinos con resultados`
+    );
+    if (!rows.length) {
+        grid.innerHTML = `<p class="bd-hint">${_L('Nenhum add-on encontrado.', 'No add-ons found.', 'No se encontraron accesorios.')}</p>`;
+        return;
+    }
+
+    const entries = [];
+    grid.innerHTML = rows.map(({ killer, addons }) => `
+        <section class="addon-gallery-row">
+            <div class="addon-gallery-killer">
+                <div class="addon-gallery-portrait">
+                    ${imgTag(entryImgs(killer), 'addon-gallery-image', killer.icon || 'fa-skull', 'text-2xl')}
+                </div>
+                <h3>${esc(nm(killer))}</h3>
+            </div>
+            <div class="addon-gallery-icons">
+                ${addons.map(addon => {
+                    entries.push(addon);
+                    return `<button type="button" class="addon-gallery-button" data-addon-tooltip aria-label="${esc(nm(addon))}">
+                        ${imgTag(entryImgs(addon), 'addon-gallery-image', 'fa-puzzle-piece', 'text-lg')}
+                    </button>`;
+                }).join('')}
+            </div>
+        </section>`).join('');
+    grid.querySelectorAll('[data-addon-tooltip]').forEach((button, index) => {
+        button.addonDetails = entries[index];
+    });
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+    $('agSearch').addEventListener('input', renderAddonGallery);
+});
+
+const TABS = ['main', 'daily', 'squad', 'featured', 'builder', 'pool', 'perks', 'addons', 'saved', 'thumb'];
 const TAB_BTN_OFF = "dbd-tab";
 const TAB_BTN_ON = "dbd-tab is-active";
 
@@ -992,6 +1053,7 @@ function switchTab(tab) {
         activeBtn.className = TAB_BTN_ON;
     }
     currentTab = tab;
+    if (tab === 'addons') renderAddonGallery();
     updateTagDrawerForTab();
     syncTabA11y();
 }
@@ -2875,6 +2937,7 @@ async function copyObsLink(which) {
     const tip = document.createElement('div');
     tip.id = 'perkTip';
     tip.className = 'perk-tip';
+    tip.setAttribute('role', 'tooltip');
     document.body.appendChild(tip);
     let cur = null;
 
@@ -2892,10 +2955,16 @@ async function copyObsLink(which) {
                 <div class="perk-tip-sub"><span>${esc(owner)}</span><span>${addon ? _L('Complemento', 'Add-on', 'Accesorio') : p.ptb ? 'PTB' : currentLang === 'es' ? 'Muy rara' : _L('Muito raro', 'Very rare', "Muy rara")}</span></div>
             </div>
             <div class="perk-tip-body">${desc ? descToHtml(desc) : `<p>${currentLang === 'es' ? 'Sin descripción.' : _L('Sem descrição.', 'No description.', "Sin descripción.")}</p>`}</div>`;
+        if (cur && cur !== el) cur.removeAttribute('aria-describedby');
         tip.classList.add('show');
+        if (addon) el.setAttribute('aria-describedby', tip.id);
         cur = el;
     }
-    function hide() { tip.classList.remove('show'); cur = null; }
+    function hide() {
+        if (cur) cur.removeAttribute('aria-describedby');
+        tip.classList.remove('show');
+        cur = null;
+    }
     function place(e) {
         const pad = 16, w = tip.offsetWidth, h = tip.offsetHeight;
         let x = e.clientX + pad, y = e.clientY + pad;
@@ -2926,6 +2995,14 @@ async function copyObsLink(which) {
         place({ clientX: rect.right, clientY: rect.top });
     });
     document.addEventListener('focusout', e => { if (e.target === cur) hide(); });
+    document.addEventListener('click', e => {
+        const button = e.target.closest?.('.addon-gallery-button');
+        if (!button) return;
+        show(button);
+        const rect = button.getBoundingClientRect();
+        place({ clientX: rect.right, clientY: rect.top });
+    });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && cur) hide(); });
     document.addEventListener('scroll', hide, true);
 })();
 
