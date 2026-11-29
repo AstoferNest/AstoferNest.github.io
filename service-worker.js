@@ -1,4 +1,4 @@
-const CACHE_NAME = 'roleta-perks-v5';
+const CACHE_NAME = 'roleta-perks-v6';
 const ASSETS = [
   './',
   './index.html',
@@ -8,6 +8,7 @@ const ASSETS = [
   './css/classes.css',
   './css/builds.css',
   './css/theme-pro.css',
+  './js/app/roulette-rules.js',
   './js/app/randomizer.js',
   './js/app/class-roulette.js',
   './json/survivor-perks.json',

@@ -226,6 +226,7 @@
     <div id="err"></div>
     <div id="stage"></div>
 
+<script src="js/app/roulette-rules.js"></script>
 <script>
 (function () {
     // ---------- Parâmetros ----------
@@ -264,8 +265,7 @@
     const cleanChar = c => c.replace(/Perk ensinável de /gi, '').trim();
     const norm = s => (s || '').toString().toLowerCase().normalize('NFD').replace(/\p{Diacritic}/gu, '').trim();
     const GENERAL_NAME = 'perk ensinável geral';
-    const pick = a => a[Math.floor(Math.random() * a.length)];
-    const shuffle = a => { const r = [...a]; for (let i = r.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [r[i], r[j]] = [r[j], r[i]]; } return r; };
+    const { pick, shuffle } = RouletteRules;
     const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
     const imgs = rel => IMG_REMOTE ? [encodeURI(IMG_LOCAL + rel), encodeURI(IMG_REMOTE + rel)] : [encodeURI(IMG_LOCAL + rel)];
 
@@ -307,33 +307,32 @@
     }
 
     function rollItem(character) {
-        if (ROLE === 'survivor') {
-            const tipos = Object.keys(data.itemsSurv);
-            if (!tipos.length) return null;
-            const item = pick(data.itemsSurv[pick(tipos)]);
-            return {
-                name: label(item.nome, item.nome_en, item.nome_es), rel: 'itens/surv/' + fmt(item.nome) + '.png',
-                addons: shuffle(item.complementos.map((a, i) => ({ name: label(a, item.complementos_en?.[i], item.complementos_es?.[i]), rel: 'itens/surv/complementos/' + fmt(a) + '.png' }))).slice(0, 2)
-            };
-        }
-        const entry = data.itemsKill[character.namePt.toLowerCase().trim()];
-        const poder = entry && entry[0];
-        if (!poder) return null;
+        const key = character?.namePt.toLowerCase().trim();
+        const draw = RouletteRules.drawItem(ROLE, key, data.itemsSurv, data.itemsKill);
+        if (!draw) return null;
+        const { item, addonIndices } = draw;
+        const survivor = ROLE === 'survivor';
+        const prefix = survivor ? 'itens/surv/complementos/' : 'itens/kill/' + fmt(character.namePt) + '/';
         return {
-            name: label(poder.nome, poder.nome_en, poder.nome_es), rel: 'itens/kill/poderes/' + fmt(poder.nome) + '.png',
-            addons: shuffle(poder.complementos.map((a, i) => {
-                const translations = poder.complementos_traducoes?.[i]?.traducoes;
-                return { name: label(translations?.['pt-BR']?.nome || a, translations?.en?.nome || poder.complementos_en?.[i], translations?.es?.nome), rel: 'itens/kill/' + fmt(character.namePt) + '/' + fmt(a) + '.png' };
-            })).slice(0, 2)
+            name: label(item.nome, item.nome_en, item.nome_es),
+            rel: (survivor ? 'itens/surv/' : 'itens/kill/poderes/') + fmt(item.nome) + '.png',
+            addons: addonIndices.map(i => {
+                const original = item.complementos[i];
+                const texts = item.complementos_traducoes?.[i]?.traducoes;
+                return {
+                    name: label(texts?.['pt-BR']?.nome || original, texts?.en?.nome || item.complementos_en?.[i], texts?.es?.nome || item.complementos_es?.[i]),
+                    rel: prefix + fmt(original) + '.png'
+                };
+            })
         };
     }
 
     function rollPerks() {
         if (MODE === 'classes') {
             const slots = SLOTS[ROLE];
-            const pools = slots.map(cls => data.perks.filter(p => norm(p.classe) === norm(cls)));
+            const pools = RouletteRules.classPools(data.perks, slots.map(norm), perk => norm(perk.classe));
             if (pools.every(pool => pool.length > 0)) {
-                return slots.map((cls, i) => ({ ...pick(pools[i]), slotClass: cls }));
+                return RouletteRules.drawClassPerks(pools, slots.map(() => true)).map((perk, i) => ({ ...perk, slotClass: slots[i] }));
             }
         }
         return shuffle(data.perks).slice(0, 4);
