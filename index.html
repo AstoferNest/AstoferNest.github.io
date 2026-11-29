@@ -77,6 +77,9 @@
                 <button onclick="switchTab('perks')" id="tabPerksBtn" class="dbd-tab">
                     <i class="fa-solid fa-gem"></i> <span id="navPerks">Todos os Perks</span>
                 </button>
+                <button type="button" onclick="switchTab('addons')" id="tabAddonsBtn" class="dbd-tab">
+                    <i class="fa-solid fa-puzzle-piece" aria-hidden="true"></i> <span id="navAddons">Add-ons por Killer</span>
+                </button>
                 <button onclick="switchTab('saved')" id="tabSavedBtn" class="dbd-tab">
                     <i class="fa-solid fa-bookmark"></i> <span id="navSaved">Builds Salvas</span>
                     <span id="savedCountBadge" class="dbd-tab-badge">0</span>
@@ -959,6 +962,21 @@
         <!-- ======================================================== -->
         <!-- TAB 3: SAVED BUILDS MANAGEMENT                           -->
         <!-- ======================================================== -->
+        <div id="tabAddons" class="hidden">
+            <div class="bg-dbd-card p-4 sm:p-6 rounded-xl border border-neutral-800 space-y-4 shadow-2xl">
+                <div class="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-800 pb-4">
+                    <h2 id="agTitle" class="text-lg font-black text-white uppercase tracking-wider">Add-ons por Killer</h2>
+                    <label>
+                        <span id="agSearchLabel" class="sr-only">Buscar killer ou add-on</span>
+                        <input id="agSearch" type="search" autocomplete="off" aria-labelledby="agSearchLabel"
+                            placeholder="Buscar killer ou add-on" class="bd-field">
+                    </label>
+                </div>
+                <p id="agStatus" class="sr-only" role="status"></p>
+                <div id="addonGalleryGrid" class="addon-gallery"></div>
+            </div>
+        </div>
+
         <div id="tabSaved" class="hidden space-y-6">
             <div class="bg-dbd-card p-6 rounded-xl border border-neutral-800 space-y-4">
                 <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-neutral-800 pb-4">
