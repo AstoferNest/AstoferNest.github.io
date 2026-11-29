@@ -227,7 +227,7 @@
 
                     <div class="dbd-items-zone">
                         <div class="flex items-center gap-4">
-                            <div id="crItemBox" class="w-20 h-20 rounded-lg bg-neutral-900 border border-neutral-800 flex items-center justify-center text-dbd-cyan overflow-hidden p-1.5 shrink-0">
+                            <div id="crItemBox" data-item-tooltip class="w-20 h-20 rounded-lg bg-neutral-900 border border-neutral-800 flex items-center justify-center text-dbd-cyan overflow-hidden p-1.5 shrink-0">
                                 <img id="crItemImg" src="" class="w-full h-full object-contain hidden">
                                 <i id="crItemIcon" class="fa-solid fa-toolbox text-3xl"></i>
                             </div>
@@ -377,18 +377,22 @@
         });
 
         // item / poder + addons
-        $('crItemBox').classList.toggle('spinning-reel', !!(spinning && parts && parts.items));
-        $('crItemName').textContent = res ? nm(item) : t('Nenhum', 'None', "Ninguno");
-        setImg($('crItemImg'), res ? entryImgs(item) : [], item.icon || 'fa-toolbox', 'text-4xl text-dbd-cyan');
-        [1, 2].forEach(n => {
-            const a = addonDetailsFor((item.addons || [])[n - 1], res?.character);
-            const box = $('crAddon' + n), nameEl = $('crAddonName' + n);
-            box.addonDetails = a;
-            box.tabIndex = a && descriptionFor(a) ? 0 : -1;
-            nameEl.textContent = a ? nm(a) : t('Complemento', 'Add-on', 'Accesorio') + ' ' + n;
-            box.title = a && descriptionFor(a) ? '' : a ? nm(a) : t('Complemento', 'Add-on', 'Accesorio') + ' ' + n;
-            setImg($('crAddonImg' + n), a ? entryImgs(a) : [], 'fa-puzzle-piece', 'text-xl text-neutral-400');
-        });
+        const itemBox = $('crItemBox');
+        itemBox.classList.toggle('is-item-drawing', Boolean(spinning && parts?.items));
+        if (!spinning) {
+            bindItemDetails(itemBox, res ? item : null, res?.role, res?.character);
+            $('crItemName').textContent = res ? nm(item) : t('Nenhum', 'None', "Ninguno");
+            setImg($('crItemImg'), res ? entryImgs(item) : [], item.icon || 'fa-toolbox', 'text-4xl text-dbd-cyan');
+            [1, 2].forEach(n => {
+                const a = addonDetailsFor((item.addons || [])[n - 1], res?.character);
+                const box = $('crAddon' + n), nameEl = $('crAddonName' + n);
+                box.addonDetails = a;
+                box.tabIndex = a && descriptionFor(a) ? 0 : -1;
+                nameEl.textContent = a ? nm(a) : t('Complemento', 'Add-on', 'Accesorio') + ' ' + n;
+                box.title = a && descriptionFor(a) ? '' : a ? nm(a) : t('Complemento', 'Add-on', 'Accesorio') + ' ' + n;
+                setImg($('crAddonImg' + n), a ? entryImgs(a) : [], 'fa-puzzle-piece', 'text-xl text-neutral-400');
+            });
+        }
 
         updateLocks();
     }
@@ -485,7 +489,7 @@
         } else {
             const f = itemRerollFactory(role, cur.character, cur.item || EMPTY_ITEM, kind, idx);
             if (f.error) { showToast(f.error, 'error'); return; }
-            parts.items = kind === 'item';
+            parts.items = true;
             candidate = () => ({ ...cur, item: f.make() });
         }
 
