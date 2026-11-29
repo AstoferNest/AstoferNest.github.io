@@ -139,8 +139,8 @@ function buildCharacters(perks, role) {
         return hit ? cleanCharEn(hit.character_en) : n;
     };
     return Object.keys(own).sort((a, b) => a.localeCompare(b)).map(n => ({
-        id: fmt(n), namePt: n, nameEn: enName(n), nameEs: own[n].find(p => p.character_es)?.character_es || n,
-        rel: 'personagens/' + charPhotoSlug(n) + '.png',
+        id: own[n][0].character_id || fmt(n), namePt: n, nameEn: enName(n), nameEs: own[n].find(p => p.character_es)?.character_es || n,
+        rel: own[n][0].character_imagem || 'personagens/' + charPhotoSlug(n) + '.png',
         icon: role === 'survivor' ? 'fa-user' : 'fa-skull',
         // PTB se algum perk marcar character_ptb, ou se TODOS os perks dele forem PTB
         ptb: own[n].some(p => p.character_ptb === true) || own[n].every(p => p.ptb === true)
@@ -152,11 +152,11 @@ function buildPerks(perks, role) {
     const seen = new Set();
     return [...perks].sort((a, b) => a.perk_name.localeCompare(b.perk_name)).map(p => {
         const c = cleanChar(p.character);
-        let id = type + '_' + perkSlug(p.perk_name);
+        let id = p.id || type + '_' + perkSlug(p.perk_name);
         while (seen.has(id)) id += '_';
         seen.add(id);
         return {
-            id, ownerId: c.toLowerCase() === GENERAL_NAME ? 'geral' : fmt(c),
+            id, ownerId: p.character_id || (c.toLowerCase() === GENERAL_NAME ? 'geral' : fmt(c)),
             namePt: p.perk_name,
             nameEn: p.perk_name_en || p.perk_name,
             charName: c,
@@ -169,7 +169,7 @@ function buildPerks(perks, role) {
             ptb: p.ptb === true,     
             classe: p.classe_rpg || '',
             tags: Array.isArray(p.tags) ? p.tags : null,   // opcional: sobrescreve a detecção automática de tags
-            rel: type + '/iconperks-' + perkSlug(p.perk_name) + '.png',
+            rel: p.imagem || type + '/iconperks-' + perkSlug(p.perk_name) + '.png',
             icon: role === 'survivor' ? 'fa-shield-halved' : 'fa-skull'
         };
     });
@@ -211,34 +211,30 @@ const ITEM_TYPE_EN = {
     'Kit Médico': 'Med-Kits', 'Caixa de Ferramenta': 'Toolboxes', 'Frasco de Névoa': 'Fog Vials'
 };
 const itemLabel = it => _L(it.nome, it.nome_en || it.nome, it.nome_es || it.nome_en || it.nome);
-const addonPairs = it => (it.complementos || []).map((pt, i) => ({
-    pt,
-    en: it.complementos_en?.[i] || pt,
-    es: it.complementos_es?.[i],
-    translations: it.complementos_traducoes?.[i]?.traducoes
-}));
+const { addonPairs, killerItemKey } = RouletteData;
 
 function addonEntry(pair, prefix) {
     const texts = pair.translations;
     return {
-        namePt: pair.pt, localizedNamePt: texts?.['pt-BR']?.nome, nameEn: texts?.en?.nome || pair.en,
+        id: pair.id, legacySlug: pair.legacySlug, namePt: pair.pt, localizedNamePt: texts?.['pt-BR']?.nome, nameEn: texts?.en?.nome || pair.en,
         nameEs: texts?.es?.nome || pair.es,
         desc: texts?.['pt-BR']?.descricao,
         descEn: texts?.en?.descricao,
         descEs: texts?.es?.descricao,
-        rel: prefix + fmt(pair.pt) + '.png'
+        rel: pair.rel || prefix + fmt(pair.pt) + '.png'
     };
 }
 
 function addonDetailsFor(addon, character) {
     if (!addon || addon.descEs || !character) return addon;
-    const pair = addonPairs(getKillerPower(character) || {}).find(a => norm(a.pt) === norm(addon.namePt));
-    return pair ? { ...addon, ...addonEntry(pair, ''), rel: addon.rel } : addon;
+    const pair = addonPairs(getKillerPower(character) || {}).find(a =>
+        (addon.id && a.id === addon.id) || norm(a.pt) === norm(addon.namePt));
+    return pair ? { ...addon, ...addonEntry(pair, ''), rel: pair.rel || addon.rel } : addon;
 }
 
 // Sobrevivente: item aleatório + 2 addons. Killer: poder do personagem sorteado + 2 addons dele.
 function rollItem(role, character) {
-    const key = character?.namePt.toLowerCase().trim();
+    const key = killerItemKey(itemsData.kill, character?.id, character?.namePt);
     const draw = RouletteRules.drawItem(role, key, itemsData.surv, itemsData.kill);
     if (!draw) return null;
     const { item, type, addonIndices } = draw;
@@ -246,10 +242,10 @@ function rollItem(role, character) {
     const pairs = addonPairs(item);
     const prefix = survivor ? 'itens/surv/complementos/' : 'itens/kill/' + fmt(character.namePt) + '/';
     return {
-        namePt: item.nome,
+        id: item.id, legacySlug: item.slug_legado, namePt: item.nome,
         nameEn: item.nome_en || item.nome,
         nameEs: item.nome_es,
-        rel: (survivor ? 'itens/surv/' : 'itens/kill/poderes/') + fmt(item.nome) + '.png',
+        rel: item.imagem || (survivor ? 'itens/surv/' : 'itens/kill/poderes/') + fmt(item.nome) + '.png',
         icon: survivor ? ITEM_TYPE_ICON[type] || 'fa-toolbox' : 'fa-skull',
         addons: addonIndices.map(i => addonEntry(pairs[i], prefix))
     };
@@ -1007,10 +1003,8 @@ function renderAddonGallery() {
     const entries = [];
     grid.innerHTML = rows.map(({ killer, addons }) => `
         <section class="addon-gallery-row">
-            <div class="addon-gallery-killer">
-                <div class="addon-gallery-portrait">
-                    ${imgTag(entryImgs(killer), 'addon-gallery-image', killer.icon || 'fa-skull', 'text-2xl')}
-                </div>
+            <div class="addon-gallery-portrait">
+                ${imgTag(entryImgs(killer), 'addon-gallery-portrait-image', killer.icon || 'fa-skull', 'text-3xl')}
                 <h3>${esc(nm(killer))}</h3>
             </div>
             <div class="addon-gallery-icons">
@@ -1800,14 +1794,14 @@ const perksByRole = r => [...(r === 'survivor' ? initialData.survivorPerks : ini
 function findByName(list, name) {
     const n = norm(name);
     if (!n) return null;
-    return list.find(x => norm(x.namePt) === n || norm(x.nameEn) === n || norm(x.nameEs || '') === n) || null;
+    return list.find(x => x.id === name) || list.find(x => norm(x.namePt) === n || norm(x.nameEn) === n || norm(x.nameEs || '') === n) || null;
 }
 
 function findSurvItem(name) {
     const n = norm(name);
     if (!n) return null;
     for (const tipo of Object.keys(itemsData.surv)) {
-        const found = itemsData.surv[tipo].find(it => norm(it.nome) === n);
+        const found = itemsData.surv[tipo].find(it => it.id === name || norm(it.nome) === n || norm(it.nome_en) === n || norm(it.nome_es) === n);
         if (found) return { tipo, found };
     }
     return null;
@@ -1815,7 +1809,7 @@ function findSurvItem(name) {
 
 function getKillerPower(character) {
     if (!character) return null;
-    const entry = itemsData.kill[character.namePt.toLowerCase().trim()];
+    const entry = itemsData.kill[killerItemKey(itemsData.kill, character.id, character.namePt)];
     return (entry && entry[0]) || null;
 }
 
@@ -1825,7 +1819,7 @@ function makeItemObj(role, character, itemName, addonNames) {
     const resolveAddons = (it, relPrefix) => {
         const pairs = addonPairs(it);
         return wanted.map(n => {
-            const hit = pairs.find(a => norm(a.pt) === norm(n) || norm(a.en) === norm(n) || norm(a.translations?.es?.nome || '') === norm(n));
+            const hit = pairs.find(a => a.id === n || norm(a.pt) === norm(n) || norm(a.en) === norm(n) || norm(a.translations?.en?.nome) === norm(n) || norm(a.es || a.translations?.es?.nome) === norm(n));
             return addonEntry(hit || { pt: n, en: n }, relPrefix);
         });
     };
@@ -1835,9 +1829,9 @@ function makeItemObj(role, character, itemName, addonNames) {
         if (!hit) return { ...EMPTY_ITEM };
         const { tipo, found } = hit;
         return {
-            namePt: found.nome, nameEs: found.nome_es,
+            id: found.id, legacySlug: found.slug_legado, namePt: found.nome, nameEs: found.nome_es,
             nameEn: found.nome_en || found.nome,
-            rel: 'itens/surv/' + fmt(found.nome) + '.png',
+            rel: found.imagem || 'itens/surv/' + fmt(found.nome) + '.png',
             icon: ITEM_TYPE_ICON[tipo] || 'fa-toolbox',
             addons: resolveAddons(found, 'itens/surv/complementos/')
         };
@@ -1845,9 +1839,9 @@ function makeItemObj(role, character, itemName, addonNames) {
     const poder = getKillerPower(character);
     if (!poder) return { ...EMPTY_ITEM };
     return {
-        namePt: poder.nome, nameEs: poder.nome_es,
+        id: poder.id, legacySlug: poder.slug_legado, namePt: poder.nome, nameEs: poder.nome_es,
         nameEn: poder.nome_en || poder.nome,
-        rel: 'itens/kill/poderes/' + fmt(poder.nome) + '.png',
+        rel: poder.imagem || 'itens/kill/poderes/' + fmt(poder.nome) + '.png',
         icon: 'fa-skull',
         addons: resolveAddons(poder, 'itens/kill/' + fmt(character.namePt) + '/')
     };
@@ -2996,7 +2990,9 @@ async function copyObsLink(which) {
         place({ clientX: rect.right, clientY: rect.top });
     });
     document.addEventListener('keydown', e => { if (e.key === 'Escape' && cur) hide(); });
-    document.addEventListener('scroll', hide, true);
+    document.addEventListener('scroll', () => {
+        if (cur && (!cur.isConnected || !cur.matches(':hover'))) hide();
+    }, true);
 })();
 
 
@@ -3970,9 +3966,9 @@ function buildDailyLoadout(role, dateKey) {
                 const pairs = addonPairs(chosen);
                 const chosenAddons = seededShuffle(pairs, rng).slice(0, 2).map(a => addonEntry(a, 'itens/surv/complementos/'));
                 item = {
-                    namePt: chosen.nome, nameEs: chosen.nome_es,
+                    id: chosen.id, legacySlug: chosen.slug_legado, namePt: chosen.nome, nameEs: chosen.nome_es,
                     nameEn: chosen.nome_en || chosen.nome,
-                    rel: 'itens/surv/' + fmt(chosen.nome) + '.png',
+                    rel: chosen.imagem || 'itens/surv/' + fmt(chosen.nome) + '.png',
                     icon: ITEM_TYPE_ICON[tipo] || 'fa-toolbox',
                     addons: chosenAddons
                 };
@@ -3984,9 +3980,9 @@ function buildDailyLoadout(role, dateKey) {
             const pairs = addonPairs(poder);
             const chosenAddons = seededShuffle(pairs, rng).slice(0, 2).map(a => addonEntry(a, 'itens/kill/' + fmt(character.namePt) + '/'));
             item = {
-                namePt: poder.nome, nameEs: poder.nome_es,
+                id: poder.id, legacySlug: poder.slug_legado, namePt: poder.nome, nameEs: poder.nome_es,
                 nameEn: poder.nome_en || poder.nome,
-                rel: 'itens/kill/poderes/' + fmt(poder.nome) + '.png',
+                rel: poder.imagem || 'itens/kill/poderes/' + fmt(poder.nome) + '.png',
                 icon: 'fa-skull',
                 addons: chosenAddons
             };

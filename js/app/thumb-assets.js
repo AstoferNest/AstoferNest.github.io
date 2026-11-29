@@ -97,7 +97,7 @@
             (itemsData.surv[tipo] || []).forEach(it => out.push({
                 kind: 'item', key: 'si:' + it.nome, name: itemLabel(it), alt: '',
                 group: survTypeLabel(tipo),
-                cands: imgPaths('itens/surv/' + fmt(it.nome) + '.png'),
+                cands: imgPaths(it.imagem || 'itens/surv/' + fmt(it.nome) + '.png'),
                 fa: ITEM_TYPE_ICON[tipo] || 'fa-toolbox'
             }));
         });
@@ -116,7 +116,7 @@
             (itemsData.kill[key] || []).forEach(p => out.push({
                 kind: 'item', key: 'kp:' + key + ':' + p.nome, name: itemLabel(p), alt: '',
                 group: killerDisplayName(key),
-                cands: imgPaths('itens/kill/poderes/' + fmt(p.nome) + '.png'),
+                cands: imgPaths(p.imagem || 'itens/kill/poderes/' + fmt(p.nome) + '.png'),
                 fa: 'fa-skull'
             }));
         });
@@ -128,7 +128,7 @@
         Object.keys(itemsData.surv || {}).forEach(tipo => {
             (itemsData.surv[tipo] || []).forEach(it => {
                 addonPairs(it).forEach(a => {
-                    const rel = 'itens/surv/complementos/' + fmt(a.pt) + '.png';
+                    const rel = a.rel || 'itens/surv/complementos/' + fmt(a.pt) + '.png';
                     if (seen.has(rel)) return;
                     seen.add(rel);
                     out.push({
@@ -147,7 +147,7 @@
             const killerName = killerDisplayName(key);
             (itemsData.kill[key] || []).forEach(p => {
                 addonPairs(p).forEach(a => {
-                    const rel = 'itens/kill/' + fmt(key) + '/' + fmt(a.pt) + '.png';
+                    const rel = a.rel || 'itens/kill/' + fmt(key) + '/' + fmt(a.pt) + '.png';
                     if (seen.has(rel)) return;
                     seen.add(rel);
                     out.push({

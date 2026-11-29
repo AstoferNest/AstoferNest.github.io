@@ -34,7 +34,7 @@
             item = killerItems[characterKey]?.[0];
         }
         if (!item) return null;
-        const addonIndices = shuffle((item.complementos || []).map((_, i) => i), rng).slice(0, 2);
+        const addonIndices = shuffle((item.addons || item.complementos || []).map((_, i) => i), rng).slice(0, 2);
         return { item, type, addonIndices };
     }
 
