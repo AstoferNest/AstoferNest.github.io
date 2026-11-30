@@ -25,10 +25,12 @@ function renderPerkGallery() {
     kBtn.classList.toggle('active', perkGalleryRole === 'killer');
     sBtn.classList.toggle('active', perkGalleryRole === 'survivor');
 
-    const q = norm(perkGalleryText);
+    const searchText = text => norm(String(text || '').replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' '));
+    const q = searchText(perkGalleryText);
     const roleList = perkGalleryRole === 'survivor' ? survAll : killAll;
     const list = roleList
-        .filter(p => !q || norm(p.namePt).includes(q) || norm(p.nameEn).includes(q) || norm(p.nameEs || '').includes(q))
+        .filter(p => !q || [p.namePt, p.nameEn, p.nameEs, p.desc, p.descEn, p.descEs]
+            .some(text => searchText(text).includes(q)))
         .filter(matchesTags);
     renderTagChips();   // atualiza contagens do menu lateral para o lado da galeria
     $('pgCount').textContent = list.length;

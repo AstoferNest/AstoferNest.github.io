@@ -554,7 +554,7 @@ function updateLanguageUI() {
     const placeholders = {
         inputSearch: ['Buscar...', 'Search...', 'Buscar...'],
         agSearch: ['Buscar grupo ou add-on', 'Search groups or add-ons', 'Buscar grupo o accesorio'],
-        pgSearch: ['Buscar perk...', 'Search perks...', 'Buscar habilidad...'],
+        pgSearch: ['Nome ou descrição...', 'Name or description...', 'Nombre o descripción...'],
         featuredSearch: ['Nome, perk, fonte...', 'Name, perk, source...', 'Nombre, habilidad, fuente...'],
         bldPerk0: ['Digite para buscar...', 'Type to search...', 'Escribe para buscar...'],
         bldPerk1: ['Digite para buscar...', 'Type to search...', 'Escribe para buscar...'],
